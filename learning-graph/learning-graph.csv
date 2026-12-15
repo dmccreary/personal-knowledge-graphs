@@ -1,0 +1,362 @@
+ConceptID,ConceptLabel,Dependencies,TaxonomyID
+1,Data,,FOUND
+2,Information,1,FOUND
+3,Knowledge,2,FOUND
+4,Tacit Knowledge,3,FOUND
+5,Explicit Knowledge,3,FOUND
+6,Knowledge Worker,3,FOUND
+7,Personal Knowledge Management,3|6,FOUND
+8,Personal Information Management,2|7,FOUND
+9,Information Overload,2|6,FOUND
+10,Mental Model,3,FOUND
+11,Memex,7,FOUND
+12,Extended Mind,10|3,FOUND
+13,Second Brain,7|12,FOUND
+14,Note,2,FOUND
+15,Note-Taking,14,FOUND
+16,Capture,15,FOUND
+17,Retrieval,2,FOUND
+18,Personal Knowledge Base,15|17,FOUND
+19,Zettelkasten,15|28,METH
+20,Atomic Note,41,METH
+21,Fleeting Note,16|14,METH
+22,Literature Note,14|5,METH
+23,Permanent Note,21|22,METH
+24,Evergreen Note,20|28,METH
+25,Inbox,16,METH
+26,Folder,14,METH
+27,Tag,14,METH
+28,Link,14,METH
+29,Backlink,28,METH
+30,Daily Note,14|16,METH
+31,Index Note,28|14,METH
+32,Map of Content,31,METH
+33,Template,14,METH
+34,Progressive Summarization,15|17,METH
+35,PARA Method,26|7,METH
+36,Spaced Repetition,17|14,METH
+37,Weekly Review,16,METH
+38,Inbox Processing,25|37,METH
+39,Folder Versus Tag Versus Link,26|27|28,METH
+40,Naming Convention,14|26,METH
+41,Note Granularity,14,METH
+42,Graph,,GRAPH
+43,Vertex,42,GRAPH
+44,Edge,42,GRAPH
+45,Directed Edge,44,GRAPH
+46,Undirected Edge,44,GRAPH
+47,Edge Label,44,GRAPH
+48,Path,43|44,GRAPH
+49,Neighbor,43|44,GRAPH
+50,Degree,49,GRAPH
+51,Subgraph,42,GRAPH
+52,Connected Component,48|51,GRAPH
+53,Directed Acyclic Graph,45|48,GRAPH
+54,Hierarchy,45|48,GRAPH
+55,Network,42,GRAPH
+56,Graph View,42|28,GRAPH
+57,Orphan Note,28|50,GRAPH
+58,Hub Note,50|28,GRAPH
+59,Graph Traversal,48|49,GRAPH
+60,Shortest Path,59,GRAPH
+61,Graph Query,59|17,GRAPH
+62,Entity,2,GRAPH
+63,Relationship,62|44,GRAPH
+64,Attribute,62,GRAPH
+65,Entity Type,62,GRAPH
+66,Instance,65,GRAPH
+67,Class,65,GRAPH
+68,Knowledge Graph,42|3|62|63,KR
+69,Personal Knowledge Graph,68|18,KR
+70,Enterprise Knowledge Graph,68,KR
+71,Knowledge Base,3|17,KR
+72,Knowledge Repository,71,KR
+73,Knowledge Registry,76|71,KR
+74,Registry Versus Repository,73|72,KR
+75,Data Model,62|64,KR
+76,Metadata,1,KR
+77,Property,64,KR
+78,Typed Link,28|47|65,KR
+79,Untyped Link,28,KR
+80,Identifier,62,KR
+81,Provenance,76,KR
+82,Schema,75,KR
+83,Taxonomy,54|65,KR
+84,Controlled Vocabulary,76|27,KR
+85,Thesaurus,84,KR
+86,Ontology,83|67|63,KR
+87,Vocabulary Reuse,84|82,KR
+88,Schema.org,87,KR
+89,Wikidata,68|80,KR
+90,Entity Resolution,80|62,KR
+91,Two Meanings of PKG,69|7,KR
+92,Spiderweb Shape,69|55,KR
+93,User-Centered Graph,92,KR
+94,Semantic Web,68|97,SEM
+95,Legacy Semantic Web Stack,94,SEM
+96,Linked Data,94|97,SEM
+97,URI,80,SEM
+98,Namespace,97,SEM
+99,Triple,63|97,SEM
+100,Subject Predicate Object,99,SEM
+101,RDF Graph,99|42,SEM
+102,SKOS,85|101,SEM
+103,Triple Store,101,SEM
+104,Labeled Property Graph,77|47,SEM
+105,Node Label,104|65,SEM
+106,Relationship Type,104|47,SEM
+107,Cypher,104|61,SEM
+108,GQL,109|107,SEM
+109,Graph Pattern Matching,61|105|106,SEM
+110,Query Library,108|107,SEM
+111,Graph Database,104|75,SEM
+112,RDF Versus Property Graph,101|104,SEM
+113,Reification,99|77,SEM
+114,Reification Problems,113|112,SEM
+115,Markdown,116,FORM
+116,Plain Text,1,FORM
+117,Frontmatter,115|76,FORM
+118,YAML,116,FORM
+119,JSON,116,FORM
+120,JSON Canvas,119|130,FORM
+121,Wiki Link,28|115,FORM
+122,Alias,121|80,FORM
+123,Transclusion,121|124,FORM
+124,Block,14|115,FORM
+125,Block Reference,124|80,FORM
+126,Outline,127|124,FORM
+127,Heading,115,FORM
+128,Property Field,117|77,FORM
+129,Database View,128|17,FORM
+130,Canvas,14|56,FORM
+131,Callout,115,FORM
+132,Query Block,124|61,FORM
+133,Attachment,14,FORM
+134,Open Format,116|115,FORM
+135,Local-First Software,134|345,FORM
+136,Vendor Lock-In,134|156,FORM
+137,Vault,26|115|14,FORM
+138,Workspace,14|344,FORM
+139,Plugin,295,FORM
+140,Web Clipper,16|115,FORM
+141,Version History,14,FORM
+142,Sync,344|141,FORM
+143,Obsidian,137|121|29|56,TOOL
+144,Roam Research,152|153,TOOL
+145,Notion,138|129,TOOL
+146,Bases,143|129,TOOL
+147,Early Access Release,149,TOOL
+148,Changelog,149,TOOL
+149,Release Note,2,TOOL
+150,Notion Database,145|128,TOOL
+151,Notion Relation,150|63,TOOL
+152,Block-Based Graph,124|125|42,TOOL
+153,Bidirectional Link,29|28,TOOL
+154,Tool Comparison,143|144|145,TOOL
+155,Freemium,156,TOOL
+156,Proprietary Software,2,TOOL
+157,Default Note Template,33|143,TOOL
+158,Tag Renaming,27|143,TOOL
+159,Kanban View,146|129,TOOL
+160,Tool Release Cadence,149|148,TOOL
+161,Feature Versus Adoption,149|255,TOOL
+162,Type,65|128,TOOL
+163,Object-Based Notes,162|14,TOOL
+164,Whiteboard Canvas,130,TOOL
+165,Source-Grounded Chat,180|174,TOOL
+166,Temporal Knowledge Graph,68|81|141,TOOL
+167,Agent Memory,182|166,TOOL
+168,Local API,295|345,TOOL
+169,Bring Your Own Agent,182|185,TOOL
+170,Source-Available License,156|134,TOOL
+171,Service Shutdown Risk,136|344,TOOL
+172,Tool Continuity Plan,171|272|346|350|276,TOOL
+173,Large Language Model,1,AI
+174,AI Assistant,173|175,AI
+175,Prompt,173,AI
+176,Context Window,173,AI
+177,Embedding,173,AI
+178,Semantic Search,177|17,AI
+179,Retrieval-Augmented Generation,178|173,AI
+180,Grounding,179,AI
+181,Hallucination,173,AI
+182,AI Agent,174|188,AI
+183,Agent Skill,182|184,AI
+184,Agent Instruction File,182|115,AI
+185,Model Context Protocol,188|295,AI
+186,MCP Server,185,AI
+187,MCP Client,185,AI
+188,Tool Calling,173|295,AI
+189,Command-Line Interface,116,AI
+190,URI Scheme,97,AI
+191,LLM Wiki,182|121|184,AI
+192,Raw Source,2,AI
+193,Wiki Schema,191|82,AI
+194,Ingest Operation,191|192,AI
+195,Query Operation,191|17,AI
+196,Lint Operation,191|57,AI
+197,Index File,191|31,AI
+198,Log File,116|191,AI
+199,Link Suggestion,174|28,AI
+200,Automatic Summarization,173|2,AI
+201,Meeting Transcription,173,AI
+202,Action Item Extraction,204|200,AI
+203,AI Meeting Notetaker,201|200,AI
+204,Meeting Transcript,201,AI
+205,Meeting Summary,204|200,AI
+206,Follow-Up Draft,205|202,AI
+207,Meeting Brief,205|17,AI
+208,Bot-Free Capture,203,AI
+209,Summary Verification,205|204,AI
+210,Recording Consent,341|203,AI
+211,Model Router,173,AI
+212,Bring Your Own AI,174|295,AI
+213,AI Credits,173,AI
+214,Agent Write Access,182|327,AI
+215,Read-Only Access,327,AI
+216,Edit Corruption,214|124,AI
+217,Human in the Loop,182,AI
+218,Portable Skill,183|134,AI
+219,Decision Record,14|65,DEC
+220,Decision History,219|78,DEC
+221,Decision Prediction,220|232,DEC
+222,Decision Context,219,DEC
+223,Options Considered,219,DEC
+224,Decision Rationale,219,DEC
+225,Decision Owner,219|62,DEC
+226,Decision Status,219|77,DEC
+227,Superseding Link,78|219,DEC
+228,Decision Outcome,219|226,DEC
+229,Decision Log,220|219,DEC
+230,Decision Timeline,220,DEC
+231,Decision Query,220|108,DEC
+232,Prediction Baseline,220,DEC
+233,Prediction Evaluation,221|232,DEC
+234,Prediction Explanation,221|224,DEC
+235,Decision Template,219|33,DEC
+236,Evidence,2,EVID
+237,Primary Source,236,EVID
+238,Secondary Source,237,EVID
+239,Unverified Claim,236,EVID
+240,Source Grading,237|238|239,EVID
+241,Vendor Claim,236,EVID
+242,Case Study,236,EVID
+243,Interview Study,242,EVID
+244,Survey Research,236,EVID
+245,Sample Size,236,EVID
+246,Self-Selection Bias,245,EVID
+247,Generalizability,245|246,EVID
+248,Qualitative Analysis,243,EVID
+249,Content Analysis,248,EVID
+250,Preprint,236,EVID
+251,Peer Review,236|250,EVID
+252,Replication,247|242,EVID
+253,Study Limitations,247,EVID
+254,User Count Estimate,255|241,EVID
+255,Adoption,236,EVID
+256,Retrieval Route,17|28|27,EVID
+257,Retrieval Strategy,256,EVID
+258,Search Field,256,EVID
+259,Tag List,256|27,EVID
+260,In-Note Link,256|28,EVID
+261,Position Paper,236,EVID
+262,Workshop Report,261,EVID
+263,Research Agenda,261,EVID
+264,Evidence Table,240,EVID
+265,Evidence Checklist,240|253,EVID
+266,Self-Reported Data,244,EVID
+267,Telemetry,255|1,EVID
+268,Controlled Study,252|245,EVID
+269,Evidence Gap,264|253,EVID
+270,Integration,1,INTEG
+271,Data Import,270,INTEG
+272,Data Export,270,INTEG
+273,Flat File,116|272,INTEG
+274,CSV,273,INTEG
+275,Batch Conversion,271|273,INTEG
+276,Round Trip,271|272,INTEG
+277,Link Integrity,28|271,INTEG
+278,Broken Link,277,INTEG
+279,Duplicate Detection,271|80,INTEG
+280,Data Mapping,75|270,INTEG
+281,Schema Mapping,280|82,INTEG
+282,ETL,280|275,INTEG
+283,Markdown to RDF,280|101|115,INTEG
+284,Markdown to LPG,280|104|115,INTEG
+285,Property Mapping,280|77,INTEG
+286,Vocabulary Mapping,280|84,INTEG
+287,NLP Service,297|290,INTEG
+288,Named Entity Recognition,287|62,INTEG
+289,Entity Linking,288|90,INTEG
+290,Text Extraction,116,INTEG
+291,Autocomplete,287|17,INTEG
+292,Suggestion Acceptance Rate,291,INTEG
+293,Response Time,295,INTEG
+294,Cost per Request,295,INTEG
+295,API,270,INTEG
+296,REST API,295,INTEG
+297,Web Service,295,INTEG
+298,Plugin Integration,139|270,INTEG
+299,Data Pipeline,282,INTEG
+300,Webhook,295,INTEG
+301,Personal Knowledge Graph API,295|69,INTEG
+302,Enterprise Integration,270|70,ENT
+303,PKG to EKG Integration,302|69,ENT
+304,Chief Knowledge Officer,305,ENT
+305,Knowledge Management Program,7|310,ENT
+306,Executive Sponsor,305,ENT
+307,Business Value,305,ENT
+308,Return on Investment,307,ENT
+309,Success Metrics,307,ENT
+310,Knowledge Sharing,3,ENT
+311,Knowledge Silo,310,ENT
+312,Employee Turnover,314,ENT
+313,Onboarding,310,ENT
+314,Tribal Knowledge,4|311,ENT
+315,Enterprise Search,17|70,ENT
+316,Merge Problem,303|90,ENT
+317,Conflict Resolution,316,ENT
+318,Canonical Entity,90|80,ENT
+319,Master Data,318,ENT
+320,Data Stewardship,321|319,ENT
+321,Governance,305,ENT
+322,Pilot Project,309|306,ENT
+323,Change Management,322|324,ENT
+324,Adoption Barrier,255|311,ENT
+325,Incentive,324,ENT
+326,Work Versus Personal Notes,303|332|342,ENT
+327,Access Control,1,SEC
+328,Role-Based Access Control,327,SEC
+329,Authentication,327,SEC
+330,Authorization,329|327,SEC
+331,Least Privilege,330,SEC
+332,Data Ownership,1,SEC
+333,Data Privacy,332,SEC
+334,Personally Identifiable Info,333,SEC
+335,Encryption,333,SEC
+336,Data Leakage,333|327,SEC
+337,Third-Party Processor,333|344,SEC
+338,Data Residency,344|333,SEC
+339,Audit Log,327,SEC
+340,Revocation,330,SEC
+341,Consent,333,SEC
+342,Employer Policy,332|343,SEC
+343,Intellectual Property,332,SEC
+344,Cloud Storage,1,SEC
+345,Local Storage,1,SEC
+346,Backup and Restore,345|344,SEC
+347,Column-Level Permission,328|77,SEC
+348,Sharing Permission,330|310,SEC
+349,Terms of Service,332|337,SEC
+350,Export Right,332|272,SEC
+351,Typed-Link Convention,78|40|121,PRAC
+352,Vault Design,137|351|39|154|170,PRAC
+353,Starter Vault,352|33,PRAC
+354,Note Quality Review,41|20|277,PRAC
+355,Study Protocol,242|245,PRAC
+356,Interview Protocol,243|355,PRAC
+357,Integration Plan,303|322|309|316|326|323|320|348|347|301|299|315|325,PRAC
+358,Prototype,357|111|167|185|216,PRAC
+359,Capstone Project,358|264|220|110|172|209|235|354|353|233|217|210,PRAC
+360,Replication Study,252|355|356|249|269|266|267,PRAC
+361,Source-Graded Evidence Table,264|240,PRAC

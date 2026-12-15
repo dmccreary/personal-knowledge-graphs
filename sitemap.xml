@@ -25,11 +25,103 @@
          <lastmod>2026-12-15</lastmod>
     </url>
     <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/appendices/chapter-14/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/</loc>
          <lastmod>2026-12-15</lastmod>
     </url>
     <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/01-foundations-of-pkm/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/02-note-taking-methods/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/03-graph-foundations/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/04-knowledge-graphs/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/05-property-graphs-queries/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/06-open-formats-storage/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/07-links-blocks-properties/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/08-obsidian-roam-notion/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/09-import-export-mapping/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/10-apis-nlp-autocomplete/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/11-security-privacy-ownership/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/12-llms-agents-mcp/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/13-agent-access-llm-wiki/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/14-ai-meeting-notetakers/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/15-decision-records/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/16-evidence-source-grading/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/17-study-methods-retrieval/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/18-km-programs-change/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/19-enterprise-integration/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/chapters/20-practice-capstone/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://dmccreary.github.io/personal-knowledge-graphs/concepts/registry-vs-repository/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/evidence/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/img/mascot/character-sheet/</loc>
          <lastmod>2026-12-15</lastmod>
     </url>
     <url>
@@ -89,7 +181,55 @@
          <lastmod>2026-12-15</lastmod>
     </url>
     <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/learning-graph/concept-list/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/learning-graph/concept-taxonomy/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/learning-graph/course-description-assessment/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/learning-graph/quality-metrics/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/learning-graph/taxonomy-distribution/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
          <loc>https://dmccreary.github.io/personal-knowledge-graphs/sims/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/sims/graph-viewer/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/tools/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/tools/newer-tools/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/tools/notion/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/tools/obsidian/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/tools/roam-research/</loc>
+         <lastmod>2026-12-15</lastmod>
+    </url>
+    <url>
+         <loc>https://dmccreary.github.io/personal-knowledge-graphs/trends/</loc>
          <lastmod>2026-12-15</lastmod>
     </url>
 </urlset>

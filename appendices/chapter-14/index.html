@@ -1,0 +1,1680 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Dan McCreary. Chapter 14 of Personal Knowledge Graphs (PKGs): Methodology, Tools and Applications. How to integrate personal knowledge graphs into a large enterprise, and how to control access to them.">
+      
+      
+        <meta name="author" content="Dan McCreary">
+      
+      
+        <link rel="canonical" href="https://dmccreary.github.io/personal-knowledge-graphs/appendices/chapter-14/">
+      
+      
+        <link rel="prev" href="../../sims/graph-viewer/">
+      
+      
+        <link rel="next" href="../../glossary/">
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.43">
+    
+    
+      
+        <title>Chapter 14: Integrating personal knowledge graphs into the enterprise - Personal Knowledge Graphs</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.0253249f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../css/extra.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="deep-purple" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#chapter-14-integrating-personal-knowledge-graphs-into-the-enterprise" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="Personal Knowledge Graphs" class="md-header__button md-logo" aria-label="Personal Knowledge Graphs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Personal Knowledge Graphs
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Chapter 14: Integrating personal knowledge graphs into the enterprise
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/dmccreary/personal-knowledge-graphs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Personal Knowledge Graphs" class="md-nav__button md-logo" aria-label="Personal Knowledge Graphs" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Personal Knowledge Graphs
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/dmccreary/personal-knowledge-graphs" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc.--><path d="M439.55 236.05 244 40.45a28.87 28.87 0 0 0-40.81 0l-40.66 40.63 51.52 51.52c27.06-9.14 52.68 16.77 43.39 43.68l49.66 49.66c34.23-11.8 61.18 31 35.47 56.69-26.49 26.49-70.21-2.87-56-37.34L240.22 199v121.85c25.3 12.54 22.26 41.85 9.08 55a34.34 34.34 0 0 1-48.55 0c-17.57-17.6-11.07-46.91 11.25-56v-123c-20.8-8.51-24.6-30.74-18.64-45L142.57 101 8.45 235.14a28.86 28.86 0 0 0 0 40.81l195.61 195.6a28.86 28.86 0 0 0 40.8 0l194.69-194.69a28.86 28.86 0 0 0 0-40.81"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub Repo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../course-description/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Course Description
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../intro/about/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Introduction
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../concepts/registry-vs-repository/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Key Concepts
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../trends/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Trends and Evidence
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../tools/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Tools
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../integration/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Integration
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../chapters/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Chapters
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../learning-graph/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    Learning Graph
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+          
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../sims/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    MicroSims
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+    
+    
+    
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="./" class="md-nav__link md-nav__link--active">
+              
+  
+  <span class="md-ellipsis">
+    Appendices
+  </span>
+  
+
+            </a>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            Appendices
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../glossary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Glossary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../references/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    References
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../license/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    License
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../contact/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#141-introduction-of-pkgs" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.1 Introduction of PKGs
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14.1 Introduction of PKGs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#combining-hyperlinks-markdown-and-graphs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Combining hyperlinks, Markdown, and graphs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#why-are-pkgs-so-popular" class="md-nav__link">
+    <span class="md-ellipsis">
+      Why are PKGs so popular?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advantage-1-quickly-organize-thoughts" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advantage 1: Quickly organize thoughts
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advantage-2-lowers-your-cognitive-load" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advantage 2: Lowers your cognitive load
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advantage-3-promotes-non-linear-thinking" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advantage 3: Promotes non-linear thinking
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advantage-4-long-term-persistence" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advantage 4: Long-term persistence
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#advantage-5-breaks-writers-block" class="md-nav__link">
+    <span class="md-ellipsis">
+      Advantage 5: Breaks writers’ block
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#challenges-with-pkg-tools" class="md-nav__link">
+    <span class="md-ellipsis">
+      Challenges with PKG tools
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#impact-on-the-enterprise-knowledge-graph-market" class="md-nav__link">
+    <span class="md-ellipsis">
+      Impact on the enterprise knowledge graph market
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#legal-question-who-owns-your-pkg" class="md-nav__link">
+    <span class="md-ellipsis">
+      Legal question: Who owns your PKG?
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#section-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Section summary
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#142-the-challenges-of-integrating-pkgs-into-the-enterprise" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.2 The challenges of integrating PKGs into the enterprise
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14.2 The challenges of integrating PKGs into the enterprise">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#how-ai-is-driving-pkg-technology" class="md-nav__link">
+    <span class="md-ellipsis">
+      How AI is driving PKG technology
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-personal-vs-organizational-reuse-tension" class="md-nav__link">
+    <span class="md-ellipsis">
+      The personal vs. organizational reuse tension
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#basic-terminology" class="md-nav__link">
+    <span class="md-ellipsis">
+      Basic terminology
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#untyped-vs-typed-systems" class="md-nav__link">
+    <span class="md-ellipsis">
+      Untyped vs. typed systems
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#forcing-name-uniqueness" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forcing name uniqueness
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#applying-typed-systems-to-notetaking-event-loops" class="md-nav__link">
+    <span class="md-ellipsis">
+      Applying typed systems to notetaking event loops
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#adding-custom-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      Adding custom types
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#acceptance-rate-monitoring" class="md-nav__link">
+    <span class="md-ellipsis">
+      Acceptance rate monitoring
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#permalinks-and-purls" class="md-nav__link">
+    <span class="md-ellipsis">
+      Permalinks and PURLs
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#integration-with-nlp-frameworks" class="md-nav__link">
+    <span class="md-ellipsis">
+      Integration with NLP frameworks
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#143-steps-in-building-an-integrating-personal-knowledge-graphs-into-the-enterprise" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.3 Steps in building an integrating personal knowledge graphs into the enterprise
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14.3 Steps in building an integrating personal knowledge graphs into the enterprise">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#align-your-ipkg-benefits-with-organization-strategy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Align your IPKG benefits with organization strategy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#find-and-executive-sponsor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Find and executive sponsor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#define-metrics-for-success" class="md-nav__link">
+    <span class="md-ellipsis">
+      Define metrics for success
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#example-customize-spell-checking" class="md-nav__link">
+    <span class="md-ellipsis">
+      Example: customize spell checking
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#automatic-hyperlinking" class="md-nav__link">
+    <span class="md-ellipsis">
+      Automatic hyperlinking
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#144-controlling-access-to-ipkgs" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.4 Controlling access to IPKGs
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="14.4 Controlling access to IPKGs">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#basic-graph-security-terminology" class="md-nav__link">
+    <span class="md-ellipsis">
+      Basic graph security terminology
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#user-authentication" class="md-nav__link">
+    <span class="md-ellipsis">
+      User authentication
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#leveraging-named-groups" class="md-nav__link">
+    <span class="md-ellipsis">
+      Leveraging named groups
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#merging-challenges" class="md-nav__link">
+    <span class="md-ellipsis">
+      Merging challenges
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#security-summary" class="md-nav__link">
+    <span class="md-ellipsis">
+      Security summary
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#145-conclusion" class="md-nav__link">
+    <span class="md-ellipsis">
+      14.5 Conclusion
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+  
+    <a href="https://github.com/dmccreary/personal-knowledge-graphs/blob/master/docs/appendices/chapter-14/index.md" title="Edit this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+
+
+<h1 id="chapter-14-integrating-personal-knowledge-graphs-into-the-enterprise">Chapter 14: Integrating personal knowledge graphs into the enterprise<a class="headerlink" href="#chapter-14-integrating-personal-knowledge-graphs-into-the-enterprise" title="Permanent link">&para;</a></h1>
+<p><strong>Dan McCreary</strong><sup id="fnref:affiliation"><a class="footnote-ref" href="#fn:affiliation">25</a></sup></p>
+<div class="admonition note">
+<p class="admonition-title">About this appendix</p>
+<p>This page is the full text of Chapter 14 of <em>Personal Knowledge Graphs (PKGs): Methodology, Tools and Applications</em> (The Institution of Engineering and Technology), converted from the author's PDF with its figures. The chapter is reproduced as published, including its original wording. The original PDF is available as <a href="../../pdf/PKG-Chapter-14.pdf">PKG-Chapter-14.pdf</a>. The chapter was adapted from the four blog posts listed on the <a href="../../references/">References</a> page.</p>
+</div>
+<p>This chapter covers the topic of integrating personal knowledge graphs (PKGs) into a large enterprise. When the term refers to a personal knowledge graph (PKG) that is integrated into the enterprise, it is used as integrated personal knowledge graph (IPKG). The proposed chapter consists of four parts: <strong>Background</strong> on PKGs to explore about the fundamentals of PKGs; <strong>IPKG challenges</strong> to explore the challenges of integrating PKGs into an enterprise knowledge graph and the role that machine learning can play in the future; <strong>IPKG steps</strong> to show the flow of steps in performing the integration; <strong>Security</strong> to find grain access control – using role and authorization.</p>
+<h2 id="141-introduction-of-pkgs">14.1 Introduction of PKGs<a class="headerlink" href="#141-introduction-of-pkgs" title="Permanent link">&para;</a></h2>
+<p>A new generation of note-taking tools helps us quickly organize thoughts as knowledge graphs. The concept of a PKG goes back to 2019,<sup id="fnref:1"><a class="footnote-ref" href="#fn:1">1</a></sup> the term has recently become popular because of a new generation of note-taking software that uses knowledge graph representations. This chapter will introduce you to PKGs and then discuss how PKGs might impact overall corporate knowledge management strategy and how they might eventually work with enterprise knowledge graphs.<sup id="fnref:2"><a class="footnote-ref" href="#fn:2">2</a></sup></p>
+<p><strong>What is a PKG?</strong> A PKG is a new class of software that allows you to efficiently take notes in the form of flexible non-linear knowledge graphs. PKGs have evolved from older linear note-taking and outlining software as presented in Figure 14.1. PKGs are quickly gaining popularity among students, researchers, software developers, bloggers, and creative content authors.</p>
+<p><strong>A brief history of note-taking using linked notecards.</strong> Back in the 1500s, researchers in Germany developed a knowledge capture system called Zettelkasten.<sup id="fnref:3"><a class="footnote-ref" href="#fn:3">3</a></sup> It was essentially a way of putting ideas on index cards that showed how ideas or concepts were related to other concepts. The ideas around One-Concept-Per-Card and Concept-Linking developed in Zettlekasten were then transferred to electronic form in the 1960s through the concept of HyperMedia,<sup id="fnref:4"><a class="footnote-ref" href="#fn:4">4</a></sup> where any part of a document could be linked to any other part of that document or any other document. HyperMedia evolved into hypertext which became the basis of the Hypertext Markup Language (HTML). In 2001, the authors of the worldwide web (Tim Berners-Lee) also attempted adding relationship types to these links, which became the basis for the Semantic Web.<sup id="fnref:5"><a class="footnote-ref" href="#fn:5">5</a></sup> The semantic web was an attempt to make it easier to store distributed but still connected information on web pages.</p>
+<figure>
+<p><img alt="Figure 14.1 The evolution of PKGs" src="figure-14-1.png" />
+  </p>
+<figcaption><strong>Figure 14.1</strong> The evolution of PKGs</figcaption>
+</figure>
+<p>In parallel to the evolution of concept linking, we saw the growth of the personal note-taking<sup id="fnref:6"><a class="footnote-ref" href="#fn:6">6</a></sup> software industry. These electronic tools, such as outlining tools, mindmapping tools, and cross-platform tools such as Evernote,<sup id="fnref:7"><a class="footnote-ref" href="#fn:7">7</a></sup> allowed individuals to create and retain their notes on many different devices such as their cell phones and tablets. These disparate devices were all tied to a cloud-connected storage system so all your notes on all your devices could stay in sync.</p>
+<p><strong>The rise of Markdown for knowledge capture and knowledge interchange</strong>: Although note-taking tools were handy, they lacked a simple way to capture and interchange linked knowledge between systems. Markup syntax such as HTML is portable, yet most users did not want to capture their notes in hypertext because it required too much work to format things such as links to other concepts. What was needed was a “lightweight” version of HTML that was easier to type in. In 2004, the Markdown<sup id="fnref:8"><a class="footnote-ref" href="#fn:8">8</a></sup> format was created to be just that as discussed in Figure 14.2. A lightweight way for users to quickly enter knowledge without requiring them to create highly structured markup. Any text editor such as Notepad can be used to create markup, and a few hundred lines of Python code are all that is needed to convert Markdown into HTML.</p>
+<figure>
+<p><img alt="Figure 14.2 Sample cheat sheet showing common markdown syntax" src="figure-14-2.png" />
+  </p>
+<figcaption><strong>Figure 14.2</strong> Sample cheat sheet showing common markdown syntax</figcaption>
+</figure>
+<p><strong>Since 2004, Markdown has steadily grown to be the number one way software</strong></p>
+<p><strong>engineers and data scientists, create documentation about their code</strong>. It is now the default way to capture documentation on GitHub,<sup id="fnref:9"><a class="footnote-ref" href="#fn:9">9</a></sup> in Data Science with Jupyter Notebooks,<sup id="fnref:10"><a class="footnote-ref" href="#fn:10">10</a></sup> and create project documentation with Microsites.<sup id="fnref:11"><a class="footnote-ref" href="#fn:11">11</a></sup> Even traditional products such as Google Docs<sup id="fnref:12"><a class="footnote-ref" href="#fn:12">12</a></sup> are adding Markdown features. Adding “smart auto-complete” into IDEs such as VisualStudio makes it easier to create and edit markup. Want to point to an image in your repo? Just type a ‘![](“and VisualStudio will start to suggest path image files!</p>
+<h3 id="combining-hyperlinks-markdown-and-graphs">Combining hyperlinks, Markdown, and graphs<a class="headerlink" href="#combining-hyperlinks-markdown-and-graphs" title="Permanent link">&para;</a></h3>
+<p>Another generation of personal note-taking tools has been explored to combine concept linking, Markdown, and knowledge graphs. These new tools are quickly evolving, and existing note-taking tools are beginning to add more graph-aware features. This new process and software category is called the personal knowledge graph (PKG) space. It started with innovative projects such as Roam Research<sup id="fnref:13"><a class="footnote-ref" href="#fn:13">13</a></sup> and the open-source Obsidian<sup id="fnref:14"><a class="footnote-ref" href="#fn:14">14</a></sup> product.</p>
+<h3 id="why-are-pkgs-so-popular">Why are PKGs so popular?<a class="headerlink" href="#why-are-pkgs-so-popular" title="Permanent link">&para;</a></h3>
+<p>The amount of new information about almost any field of study grows exponentially. Doing a simple Google search on a topic is like drinking out of a firehose – it is hard to figure out what is essential in this continual stream of incoming information. PKG community often repeated a word “second brain” as presented in Figure 14.3. The idea of retaining this knowledge over time is a popular selling point.<sup id="fnref:15"><a class="footnote-ref" href="#fn:15">15</a></sup></p>
+<figure>
+<p><img alt="Figure 14.3 “A second brain” in the PKG community" src="figure-14-3.png" />
+  </p>
+<figcaption><strong>Figure 14.3</strong> “A second brain” in the PKG community</figcaption>
+</figure>
+<p>This section covers a few common reasons people tell why people love their PKGs.</p>
+<h3 id="advantage-1-quickly-organize-thoughts">Advantage 1: Quickly organize thoughts<a class="headerlink" href="#advantage-1-quickly-organize-thoughts" title="Permanent link">&para;</a></h3>
+<p>PKGs allow you to quickly organize the information coming out of these streams to figure out what is important, make new connections between existing topics, and create your insights. You can import any text, and just by highlighting a word or phrase and typing “[[” it magically turns into a vertex in the concept graph! As anyone type, the “autocomplete” can tell if they already have it in their PKG, and you can thus quickly link items together.</p>
+<h3 id="advantage-2-lowers-your-cognitive-load">Advantage 2: Lowers your cognitive load<a class="headerlink" href="#advantage-2-lowers-your-cognitive-load" title="Permanent link">&para;</a></h3>
+<p>Before using PKGs, it was possible to frequently get stressed during and after constant back-to-back meeting schedules. In this situation, rarely had time between meetings to write down thoughts and try to re-prioritize tasks as user learned new content. Now user can both take notes during meetings and link the notes to my existing knowledge base. User stress levels have come way down! The problem is that our brain’s short-term memory can only hold a fixed number of things. If we do not get them committed to documents, they disappear. User recall user neglected to write down these new ideas only days or weeks later. Many of these are related to the “offloading” of the task of remembering concepts and their relationships to another system. These are often referred to as the “Second Brain” arguments on why PKGs are useful. The PKG becomes a “persistent shadow” of real brain – it stores the key concepts and their relationships in a non-linear structure – a graph – similar to how our brain works.</p>
+<h3 id="advantage-3-promotes-non-linear-thinking">Advantage 3: Promotes non-linear thinking<a class="headerlink" href="#advantage-3-promotes-non-linear-thinking" title="Permanent link">&para;</a></h3>
+<p>The third thing, noticed often is that PKGs help us break away from the “Tyranny of Linear Thinking.” The order of traversal is usually fixed. This contrasts with traditional note-taking using documents that contain a fixed order of items lists. Document order requires us to have a series of sections and subsections. But the inherent order you encounter information while taking notes might not be the real way that you have insights into the world. Outlining tools can allow you to rearrange the order of topics and pop down and pop up the order of sections. Still, it is nowhere near as flexible and powerful as connecting each topic to an existing knowledge graph!</p>
+<h3 id="advantage-4-long-term-persistence">Advantage 4: Long-term persistence<a class="headerlink" href="#advantage-4-long-term-persistence" title="Permanent link">&para;</a></h3>
+<p>It seems like companies change the way they store knowledge every few months. It might be MS Word stored in file folders one year, a wiki the following year, then perhaps Microsoft SharePoint™, and now we are seeing a shift to microsites on GitHub. Every time an organization changes its tools, the knowledge is lost. Because they are built around standards like easy-to-edit Markdown, we now have hope that this data can persist for a long time. Although things like concept links, tags, and aliases are not yet standardized across platforms, our hope is that lightweight PKI inoperability standards without the need to implement a complete DocBook<sup id="fnref:16"><a class="footnote-ref" href="#fn:16">16</a></sup> compatibility check-list.</p>
+<h3 id="advantage-5-breaks-writers-block">Advantage 5: Breaks writers’ block<a class="headerlink" href="#advantage-5-breaks-writers-block" title="Permanent link">&para;</a></h3>
+<p>One of our goals is to try to write a blog every other week. Sometimes we have an idea, write the first paragraph, and we get blocked. We cannot figure out how to organize our thoughts in any way that will be somewhat coherent to our readers. If we keep lots of little graphs around for ideas, we can see them grow over time. The metaphor is to plant your “Digital Garden of Ideas” and let them grow naturally. When we have about a dozen good ideas in a subgraph it might be time to make it an actual blog. These advantages are their own personal view on how we use PKGs. If anyone searches on Google, it can be found that students, researchers, creative writers, and bloggers are all using PKGs in different ways.</p>
+<h3 id="challenges-with-pkg-tools">Challenges with PKG tools<a class="headerlink" href="#challenges-with-pkg-tools" title="Permanent link">&para;</a></h3>
+<p>Although the PKG tools such as Roam Research<sup id="fnref:17"><a class="footnote-ref" href="#fn:17">17</a></sup> and Obsidian<sup id="fnref:18"><a class="footnote-ref" href="#fn:18">18</a></sup> are relatively new, they are adding new features (both free and for fee) quickly. My biggest challenge has been trying to share sub-sections of my PKG with others and publishing subgraph layouts on microsites. Right now, we need to do crude import/export operations to combine our knowledge graphs to a place where we can collaborate. However, it is suspected that these new features are coming quickly.</p>
+<p>Our biggest challenge with the current generation of tools is the limited ways, we can generate visualizations of subgraphs. Like using the powerful GraphViz<sup id="fnref:19"><a class="footnote-ref" href="#fn:19">19</a></sup> libraries, we are able to try multiple constrained layout algorithms and play with top-down and left-to-right layouts. These layout rules are specified in a dot<sup id="fnref:20"><a class="footnote-ref" href="#fn:20">20</a></sup>-like language. Figure 14.4 shows that this rendering is “flat” and does not show how the concepts on the bottom are interrelated. It is planned to “pin” the arrangement of various nodes in the layout so they do not randomly change as we add new items. Definitely all these features will come with time. For now, we can write Python scripts that take the Markdown and convert them into Mermaid<sup id="fnref:21"><a class="footnote-ref" href="#fn:21">21</a></sup> structures for automatic layouts in our published microsites. These tools also do not allow us to add types or attributes to our relationships. That might also come in a future release. Remember that a little bit of semantics goes a long way!</p>
+<figure>
+<p><img alt="Figure 14.4 A screen image of an early graph on PKGs" src="figure-14-4.png" />
+  </p>
+<figcaption><strong>Figure 14.4</strong> A screen image of an early graph on PKGs</figcaption>
+</figure>
+<h3 id="impact-on-the-enterprise-knowledge-graph-market">Impact on the enterprise knowledge graph market<a class="headerlink" href="#impact-on-the-enterprise-knowledge-graph-market" title="Permanent link">&para;</a></h3>
+<p>Vertex-level Role-based Access Control (RBAC) is a hallmark of enterprise-grade knowledge sharing systems like TigerGraph or Smartlogic’s Ontology Editing tools. Right now, these PKG systems are all cloud-backed desktop tools or websites. They do not have fine-grain role-based access control rules so we can grant our teams read or write access to a subset of my PKG. However, it cannot be believed that the quickly growing PKG market will not find customers who want to combine note-taking’s free-flowing nature and formal curated and approved knowledge graph systems. As APIs evolve, it could easily see functions such as “Publish this subgraph to the corporate ontology server for review.”</p>
+<h3 id="legal-question-who-owns-your-pkg">Legal question: Who owns your PKG?<a class="headerlink" href="#legal-question-who-owns-your-pkg" title="Permanent link">&para;</a></h3>
+<p>It cannot help but think how the complexity of people building their super-high-quality PKGs will overlap with the concerns of the intellectual property of organizations. During AT&amp;T Bell Labs in the 1980s, all our written engineering notes were required to be done using the standardized AT&amp;T Bell Laboratories blue-lined notebooks with individual page numbers. We were required to date each entry so that we could defend our intellectual property and patents carefully using these formal note-taking systems. We were told that adding a date, a few lines of text, and simple diagrams could save the company millions of dollars. Yet the word “Personal” implies that you own your own second brain. This will run against the concerns of corporate legal staff protecting their intellectual property.</p>
+<h3 id="section-summary">Section summary<a class="headerlink" href="#section-summary" title="Permanent link">&para;</a></h3>
+<p>We have found it may take teams a while to get used to these new tools. They are a bit rough around the edges and do not yet have the same presentation and flexibility as more mature note-taking tools. My suggestion is to be patient and give yourself a few days/weeks to adjust the tool to meet your style of notetaking and publishing. Try out different ways of organizing concepts and see if you can find a pattern that works.</p>
+<h2 id="142-the-challenges-of-integrating-pkgs-into-the-enterprise">14.2 The challenges of integrating PKGs into the enterprise<a class="headerlink" href="#142-the-challenges-of-integrating-pkgs-into-the-enterprise" title="Permanent link">&para;</a></h2>
+<p>This section will focus on the challenges of integrating PKGs into larger knowledge ecosystems such as your company’s enterprise knowledge graph (EKG) or your college and universities knowledge management system.</p>
+<h3 id="how-ai-is-driving-pkg-technology">How AI is driving PKG technology<a class="headerlink" href="#how-ai-is-driving-pkg-technology" title="Permanent link">&para;</a></h3>
+<p>The intended perspective of this section is a solution architect that has been asked to understand the trade-offs between many isolated PKG silos and more integrated company knowledge graphs that share knowledge and avoids knowledge duplication and inconsistency. We look at the limited integration options available today and forecast large return-on-investments as PKG products integrate the latest recommendations of large machine learning models. Figure 14.5 shows that adding a new concept to a small PKG is much simpler than adding a new concept to a large complex EKG. If you are new to the area of PKGs, we strongly recommend reading the prior articles on PKGs, EKGs, and knowledge management to fully understand these concepts.</p>
+<h3 id="the-personal-vs-organizational-reuse-tension">The personal vs. organizational reuse tension<a class="headerlink" href="#the-personal-vs-organizational-reuse-tension" title="Permanent link">&para;</a></h3>
+<p>Before we dive into terminology, let us remember that there are always two opposing forces driving PKGs in an organization. The first force is the need for each person to quickly capture notes that are consistent with their personal knowledge base. As you type, auto suggest lists allow you to quickly connect to your own personal concepts in your own PKG. When you type “[[” in the text editor, a list of existing concepts is presented. As you type, the list is automatically narrowed to match the prefix you have already started. The second force is the desire of many companies to capture this knowledge in a way that can be used by others in the company. This means that big organizations will often put in additional rules that prevent quick knowledge capture. Do you want to issue a ticket in the helpdesk system? You must tell us about your computer, what you are trying to do, what application you are using, and some information about how to reproduce the error. Without these required fields filled in, the Save button is disabled. Figure 14.6 shows a gap between free form of knowledge and structured knowledge. Our experiences are that we will always see trade-offs. Who pays for the software, how the knowledge is captured, and how knowledge-sharing MBOs are written is often driving concern. There is no one-size-fits-all solution here, and the use of large machine-learning Natural Language Processing (NLP) tools is only making the decisions more complex. We will discuss this topic more later in the blog.</p>
+<figure>
+<p><img alt="Figure 14.5 Integration of concept" src="figure-14-5.png" />
+  </p>
+<figcaption><strong>Figure 14.5</strong> Integration of concept</figcaption>
+</figure>
+<figure>
+<p><img alt="Figure 14.6 The inherent tension between free-form personal notetaking and the need for consistent structure across similarly typed knowledge" src="figure-14-6.png" />
+  </p>
+<figcaption><strong>Figure 14.6</strong> The inherent tension between free-form personal notetaking and the need for consistent structure across similarly typed knowledge</figcaption>
+</figure>
+<figure>
+<p><img alt="Figure 14.7 This chart shows a spectrum of tools for taking notes and collecting linked knowledge" src="figure-14-7.png" />
+  </p>
+<figcaption><strong>Figure 14.7</strong> This chart shows a spectrum of tools for taking notes and collecting linked knowledge</figcaption>
+</figure>
+<p>To begin our discussion, consider two desktop tools. The first is a standalone editing tool such as Microsoft Notepad™, which comes with your Windows™ desktop applications. Think of this as adding a new leaf of knowledge to a small new sapling of a tree. This tool allows you to type in any text from your keyboard and save it to your local file system. A Notepad is ideal for capturing new information that is disconnected from the rest of the world. You do not even need to be connected to your corporate network to use it. Figure 14.7 presents a spectrum of tools for taking notes and acquiring knowledge. Wikis also allow you to enter freeform text, but always within a page that has a unique name. Your text may contain references to other named pages. Some Wiki pages can contain structured key-value pairs often called Infoboxes. The key difference between Notepad and Wiki is that Wiki pages are stored on a server and converted to web pages with links.</p>
+<p>Now let us consider a PKG editor such as Roam or Obsidian. They are always connected to an existing knowledge base, and the focus is creating quick links to your internal personal graph. Here is a metaphor we want to understand clearly from Figure 14.1. PKGs are useful when we also want to capture new information that is an extension of the existing knowledge structure. For example, when you enter a simple concept name, the system checks to verify that it is a new concept and not a duplicate of an existing concept or an alias for an existing concept.</p>
+<p>On the lower right corner of the chart are formal ontology editing tools such as Protege and graph databases such as Neo4j or TigerGraph. These graph databases have many constraints, such as formal types for every vertex and edge and strict rules about what types of vertices can connect to each other. Edges also must have a type.</p>
+<p>The last box in Figure 14.7 is the Machine-Learning assisted PKG (ML-PKG), where NLP tools are used to automatically suggest text within your PKG editor. These tools do not exist yet, but with the fast evolution of large-language models such as BERT and GPT-3, we expect them to be available soon.</p>
+<p>In summary, there are going to be lots of rules in an integrated Enterprise PKG. Many of these rules can be helpful. They can accelerate your work by adding knowledge using intelligent contextual autocomplete. Some of these rules will get in the way and slow down your knowledge capture rate.</p>
+<h3 id="basic-terminology">Basic terminology<a class="headerlink" href="#basic-terminology" title="Permanent link">&para;</a></h3>
+<p>Let us start our discussion with some basic terms and concepts. In a PKG, the goal is to efficiently allow a typed stream of characters to efficiently capture knowledge concepts and make connections to prior concepts. In a PKG, we use a data structure called a knowledge graph. A graph stores not just a flat list of concepts but also the relationship between these concepts. The technical term we use for concept storage is a vertex, and the term for relationships is called an edge.</p>
+<h3 id="untyped-vs-typed-systems">Untyped vs. typed systems<a class="headerlink" href="#untyped-vs-typed-systems" title="Permanent link">&para;</a></h3>
+<p>Many of us are familiar with the concept of a Wiki. The word “wiki” is a Hawaiian term for “quick.” These were created so that the user could minimize the number of keystrokes that connect wiki “pages” to each other. In the Wiki data model, all concepts are stored on a wiki page, and the design goal is to follow the one-page-per-concept rule so that the concepts can be easily linked together. If you put two or more concepts on a page, a link to that page would not clearly show a single-concept-to-single-concept pattern.</p>
+<p>Wiki’s were a wonderful step forward in notetaking because the concept pages or concept cards were shared in a web server. As your peers added new concepts, you could create links to these concepts. As you added new concepts, your peers could also link to them. It was a huge breakthrough in shared knowledge management, and it is the basis for systems such as Wikipedia.</p>
+<p>However, most people do not think of a Wiki as true “knowledge graphs” because they really are just collections of linked untyped documents, just like the world wide web. The designers of wiki wanted to extend the concept of “hyperlinks” and make the links easier to type than remembering the complex syntax of HTML anchor references. The fundamental difference between a wiki and a true knowledge graph is the fact that wiki pages are all of the same “type” (a document/card/concept type), and the relationships also all have a single type (is-related-to).</p>
+<p>True knowledge graphs allow each vertex and edge to have a specific type. The list of possible types is often configured by a centralized department. For example, some vertices might represent an employee, some might represent products you sell, and some might describe business events such as a call made to your company helpdesk. The key thing about types is that we can associate rules with types, and these rules force consistency that makes knowledge graphs easy to query, just like we query a traditional database using SQL.</p>
+<p>If you are adding a new city to a PKG, you can tell the system the vertex is of type “city” and also add a “located-in” relationship to a “state” vertex. Both vertices and relationships have typ</p>
+<p>In the field of enterprise knowledge graph strategy, we use the Jim Hendler hypothesis “A little semantics goes a long way.”<sup id="fnref:22"><a class="footnote-ref" href="#fn:22">22</a></sup> Adding a few simple types to both vertices and edges is the principal way to add meaning (semantics) to PKGs to supercharge their quearability and reuse. Many organizations have found that shared wikis are an ideal system for storing and linking knowledge. However, most organizations do not query the wikis because they put a priority on free-form editing over strict rules. You can always try to impose structure on a wiki page, but these structures are often optional, and few wiki systems prevent you from saving a wiki page if the required fields are missing. Wikipedia’s Infoboxes<sup id="fnref:23"><a class="footnote-ref" href="#fn:23">23</a></sup> are an example of how wikis can be retrofitted to add structured data that can be queried.</p>
+<h3 id="forcing-name-uniqueness">Forcing name uniqueness<a class="headerlink" href="#forcing-name-uniqueness" title="Permanent link">&para;</a></h3>
+<p>Although most wikis do not allow you to assign types to new pages at creation time, they do have some other rules that knowledge graphs do not have. When you create a new page, you need to give it a name. This name serves as the page identifier with a wiki. Now two pages can have the same name. In most PKGs, we have a similar rule. If you try to enter a new page with the same name, the software will tell you the page already exists. If you rename a page to be the same name as an existing concept, the system will ask you if you want to merge the names. Adding aliases (one or more labels for the same concept) is another challenge many PKGs do not do well.</p>
+<h3 id="applying-typed-systems-to-notetaking-event-loops">Applying typed systems to notetaking event loops<a class="headerlink" href="#applying-typed-systems-to-notetaking-event-loops" title="Permanent link">&para;</a></h3>
+<p>Now that we have an idea of the critical difference between wikis and knowledge graphs, let us ask the question, how can we accelerate the ability to make connections as we enter text into a PKG page? We will start with some simple examples and then do a deeper dive into some more complex topics. The general pattern we use is to visualize characters typed on a keyboard. As the user types each new character, we apply a set of rules to assist the user in making the decision if there is an opportunity to add an edge to an existing concept. If there is, the users will use a character, such as a tab key, to confirm the relationships and auto-complete the remaining characters for the edge. If they do not want to accept the suggestion, they can just keep typing.</p>
+<p>The key is that when the user is typing, they often want to signal that a link to a specific typed concept is needed. You might already be familiar with this process if you use social media and want to reference a person or a concept using “” to reference a person or a Twitter account. You might add hashtags using a “#” character at the end of your blog post to let recommender systems tie your blog post to people interested in a specific concept. Once you signal to the authoring system you want to reference an existing node with a type, it confirms this as you type or suggest a list of auto-completions.</p>
+<p>The key is that organizations have many types of data that you want to include in your edge recommendation. Our focus is finding ways to integrate these organization-specific types into the as-you-type loop in the text editors for our PKG tools. If you want to reference employees in your company, the “@” might pull a list from your list of company employee names. Clicking on the link for that employee will allow the user to go to the PKG page for that employee.</p>
+<p>Another common integration point is linking to a standard company glossary of terms and acronyms. Instead of using a special keyboard symbol, we can add a colon-separated prefix to a vertex name. For example, if we have a company glossary of terms, we can have your users use “g:” as a prefix, and the autocomplete will match those terms. If you are using an industry-specific glossary, we can reference those terminology standards in the prefix. For example, in healthcare, we use the “Just Plain Clear” glossary so that the prefix “jpc:” will auto-fill terms from that system.</p>
+<h3 id="adding-custom-types">Adding custom types<a class="headerlink" href="#adding-custom-types" title="Permanent link">&para;</a></h3>
+<p>My suggestion when we are creating a PKG integration strategy, start small and build on your successes based on the value each integration adds to our user community. Start with simple employee lists and company glossary terms that are commonly referenced. Try experiments with things such as “g:” for a company glossary or “w:” for a Wikipedia term and see how frequently they are referenced. If there is low adoption of these suggestions, then they should be removed. Remember, people can always add external links to Wikipedia.</p>
+<h3 id="acceptance-rate-monitoring">Acceptance rate monitoring<a class="headerlink" href="#acceptance-rate-monitoring" title="Permanent link">&para;</a></h3>
+<p>There have now been extensive studies about how large-language NLP models such as BERT and GPT-3 can be used to aid software developers by suggesting code. When a system makes recommendations to a user about a suggested autocompletion, if the user accepts the suggestion, this is logged in an event log. The parent of suggestions that a user accepts, called the acceptance rate, is critical for their adoption of these tools. In general, if your users do not accept around one-third of the autocomplete suggestions, the tools will become more annoying than helpful. Users will disable the tools, and you will not get the feedback you need to be successful. So it is critical to aim for a 30% or higher acceptance rate before you roll these tools out into production.</p>
+<h3 id="permalinks-and-purls">Permalinks and PURLs<a class="headerlink" href="#permalinks-and-purls" title="Permanent link">&para;</a></h3>
+<p>Adding full URL links from your notes to any internal corporate resources is also something to be wary of. Many internal document management systems, such as Sharepoint (TM), depend on the links to specific files within a hierarchical file system. When the permissions to these folders change, or the documents are moved, these links will no longer work. A better choice is to only make links in your PKGs to locations that your organization has made commitments to not changing – ever. We call these links Permalinks or PURLs. This can be done by careful management of your internal domain-name system so that a link to http://glossary.mycompany.com/#term will always work, even if the servers the glossary is hosted on changes.</p>
+<p>The next step is to ensure that your PKG integration team has tools that can monitor broken links and work proactively to prevent links from being broken as content moves around your organization’s servers. Consider creating a “value” of one dollar for a working link and help people under the knowledge value that is lost as links break and the time it takes to update broken links.</p>
+<p>Most knowledge graphs support bidirectional links. If you change the name of a concept page, all the links to that page will automatically be updated. This is a HUGE win and amounts to super-consistent and low-cost relationship management. As a general rule of thumb, 60% of the value of a knowledge graph is the nodes, and 40% of the value is the relationships. Broken links discourage authors from making future links, and users are more reluctant to trust systems with many broken links.</p>
+<h3 id="integration-with-nlp-frameworks">Integration with NLP frameworks<a class="headerlink" href="#integration-with-nlp-frameworks" title="Permanent link">&para;</a></h3>
+<p>One of the key developments is the rise of low-cost real-time tools that can analyze incoming text and look for keywords and phrases that are relevant to an organization. These processes include automatic classification, named entity extraction, and fact extraction. For example, if we typed in the term “yesterday,” a system could detect the current date and insert a link to yesterday’s date in your timeline so that you could see what notes referenced that date.</p>
+<p>When the NLP integration occurs in the editing workflow is also relevant. Real-time inferences over large NLP models can be very expensive. As-you-type checks need to execute quickly. Adding keywords to a document at the end of the day is a much lower cost. In general, real-time autosuggest services need to run in the 1/10th of a second range. These are 100 ms response times, and organizations that provide service-level agreements might have onerous charge-back fees that your user does not want to pay for.</p>
+<p><strong>Other integration points</strong> Integration with the in-charter-stream autosuggest and integration with real-time NLP analytics are the two areas that will dominate your PKG integration architectures and drive your PKG product decision points. However, there are a few other areas to consider.</p>
+<p><strong>Converting Markdown extensions</strong> Almost all PKGs today center on extending standard Markdown formats. Unfortunately, different vendors have picked different formats for these extensions. When you import or export Markdown between systems, you may need to add converters between these formats. For example, converting from Obsidian to Roam or vice versa will require you to load converter extensions to do this work. Fortunately, the conversion scripts are pretty simple syntax changes and are well documented. Many small Python programs are already available to do these conversions. Things to check for include external links, image links, metadata tags, text highlighting, and aliases.</p>
+<p><strong>Section summary</strong> There will always be a natural tension between quick free-form notetaking unencumbered by rules and the desire for the organization to reuse knowledge and make it consistent. PKGs, wikis, and enterprise knowledge graphs are all evolving in conjunction with the explosion of NLP tools and the growth of large-language models that suggest text within the context of a text editor.</p>
+<h2 id="143-steps-in-building-an-integrating-personal-knowledge-graphs-into-the-enterprise">14.3 Steps in building an integrating personal knowledge graphs into the enterprise<a class="headerlink" href="#143-steps-in-building-an-integrating-personal-knowledge-graphs-into-the-enterprise" title="Permanent link">&para;</a></h2>
+<p>In Section 14.3, the key concepts and challenges used in an integrated personal knowledge graph (IPKG), this section will explore the steps to build the integrated system into a large organization. Let us examine how these concepts impact your PKG roll-out plan.</p>
+<p><strong>The IPKG hypothesis</strong> The basis for much of the logic around these IPKGs efforts is the following hypothesis:</p>
+<blockquote>
+<p><em>IPKGs will allow users of PKGs to create more valuable and helpful knowledge than if note-taking is done with siloed tools.</em></p>
+</blockquote>
+<p>The key to this hypothesis is to quantify what valuable and helpful means in metrics that even a finance person with no background in formal knowledge management can understand.</p>
+<h3 id="align-your-ipkg-benefits-with-organization-strategy">Align your IPKG benefits with organization strategy<a class="headerlink" href="#align-your-ipkg-benefits-with-organization-strategy" title="Permanent link">&para;</a></h3>
+<p>There will undoubtedly be many individuals that will be ultra-enthusiastic about finally having an excellent note-taking tool. And integrating PKG with company entity type systems is a huge bonus. However, companies rarely spend millions of dollars to make their employee happy. Employee happiness is a pleasant side effect but should never be considered a primary driver for corporate PKG initiatives. Here are just a few of the benefits IPKGs can bring to an organization:</p>
+<ol>
+<li>sharing knowledge</li>
+<li>avoiding duplication of knowledge</li>
+<li>making knowledge consistent</li>
+<li>improving collaboration between teams within a department</li>
+<li>improving collaboration between departments or business units</li>
+<li>streamlining communication</li>
+<li>increasing knowledge worker productivity</li>
+<li>improving search results and search ranking</li>
+</ol>
+<p>The key is not just to state these benefits but to specifically tie these objectives to your organization’s annual business strategy.</p>
+<h3 id="find-and-executive-sponsor">Find and executive sponsor<a class="headerlink" href="#find-and-executive-sponsor" title="Permanent link">&para;</a></h3>
+<p>My experience is that most successful IPKG projects are driven by empowered staff with formal training in enterprise knowledge management strategies. Not all organizations have these teams, or if they do have them, they do not have the enterprise mandate or sponsorship of an influential executive. But to be successful, you will need this long-term sponsorship and funding. Integration takes time and money. You will need to find staff with the right skills and the ability to get access to essential data services. Your business alignment document will help you convince executives that your Integrated PKG project will help them achieve their strategic objectives.</p>
+<h3 id="define-metrics-for-success">Define metrics for success<a class="headerlink" href="#define-metrics-for-success" title="Permanent link">&para;</a></h3>
+<p>One of the critical challenges of integrating organization knowledge with any text editor is to agree on standard measures of productivity improvement. Let us take a simple example: adding a list of industry-specific terms or company product names to an individual spell checker.</p>
+<p>We all know how annoying it is to “train” every new text editor you use to recognize company-specific terms for the correct spelling. The methods for modifying the dictionaries are often hidden or unavailable to the user. For example, the chat feature on your Zoom or Teams program might not allow you to add custom terms. Some people with dyslexia or where English is not their native language depend on good spelling checks. They might be reluctant to engage in any chat when they are not confident the tools will help them look professional.</p>
+<p>For example, you open the “compose” window in your e-mail editor. You start writing and using terms specific to your industry and organization are all marked as misspellings. These words can be the names of products you use or products you sell. For each word, you need to find a way to add this term to your dictionary. But what if the text editor could automatically be updated with words that your peers have already confirmed are correct spellings or valid acronyms for systems you work with daily?</p>
+<h3 id="example-customize-spell-checking">Example: customize spell checking<a class="headerlink" href="#example-customize-spell-checking" title="Permanent link">&para;</a></h3>
+<p>The key is to capture the small productivity gains if your word processor is smart enough to gather terms from the IPKGs of your peers. It takes only a few seconds to add a word to the dictionary of a local word processor. But if you have thousands of terms and each of your 10,000 employees needs to add these words, then lost productivity is measured. You will need to estimate the cost/hour of your knowledge workers and use the best estimates of the increased productivity without the distractions of your text editor constantly telling you there are terms that it needs to understand. These are the types of metrics that can help you build a business case for IPKGs.</p>
+<p>We can also extend this checking to include the correct use of the case in an official term. For example, we use “Facebook” but not “FaceBook” and “LinkedIn,” not “Linkedin.”</p>
+<h3 id="automatic-hyperlinking">Automatic hyperlinking<a class="headerlink" href="#automatic-hyperlinking" title="Permanent link">&para;</a></h3>
+<p>Let us take this one step further. What if the first time we created a document, and a highly technical term was used, the word processor would automatically add a link to your company business glossary? Then your new employees could quickly jump to the right place to find that term and understand the definition of that term and related terms.</p>
+<p>An excellent example is an ability to reference individuals directly on social media sites such as Facebook, Twitter, and LinkedIn. A confirmation list is presented by referencing a person starting with an “@” character. After you click on that item on the list, a link to that person’s home page is automatically inserted into the text.</p>
+<p>The key to making these features useful is to limit the scope of these selection lists. You might only refer to people in your social network and rank-order the list based on criteria such as if they are on the current discussion or how often you have mentioned them in the past. The scope and sorting rules can be contextual and complex. The scope and sorting rules illustrate the effort required to build scalable IPKG autosuggest algorithms.</p>
+<p>Integrating simple productivity features into any note-taking tool and tracking the measurable productivity gains is often the first step in your IPKG journey. Once you have done this alignment and got a sign-off from an executive sponsor, you are ready to create a formal PKG integration plan.</p>
+<p><strong>Create an inventory of current knowledge repositories</strong> One of the critical challenges of building good IPKGs is understanding where related information and knowledge exist within your organization today. Once we have an inventory of these knowledge stores, we can ask what autosuggest-related services could be designed using existing APIs. You will also need to estimate how frequently a note-taker will want to reference these concepts in their documents and prioritize the most commonly used terms. Here is an example of some of the knowledge sources within a large organization:</p>
+<ol>
+<li>Approved business terms from a centralized glossary of terms.</li>
+<li>List of industry-specific words or phrases from medical or legal dictionaries.</li>
+<li>Names of wiki pages that are the most frequently referenced in other wiki pages or tagged with a specific label.</li>
+<li>List of products and product attributes in a product catalog.</li>
+<li>List of the approved desktop applications or tools that employees are using.</li>
+<li>List of computer systems or databases.</li>
+<li>List of employee names (both first and last names), including familiar person names from other countries and languages used in your organization.</li>
+</ol>
+<p>In summary, anytime your users add new terms to their local spell checkers, you can monitor them and look for trends. Keeping quality levels high is key to building trust in your IPKG initiatives. Add a human-centric quality-checking process whenever you see quality issues enter a system. Sometimes common misspellings can creep into a list of approved terms. A subject–matter expert should review new terms. Ideally, any incorrect business terms are removed before other teams use them. Make sure that users can quickly provide feedback to the team if they dispute the correctness of a word or phrase.</p>
+<p><strong>Building a reference architecture diagram</strong> After your IPKG team starts to inventory knowledge sources, you should create a single-page “map” showing how knowledge flows into your IPKG system and its new services. These data flow diagrams start with a list of input sources on the left, your IPKG in the center, and consumers of this data on the right side.</p>
+<figure>
+<p><img alt="Figure 14.8 A high-level model of how roles are associated with permission assignments with a graph or vertex of a PKG" src="figure-14-8.png" />
+  </p>
+<figcaption><strong>Figure 14.8</strong> A high-level model of how roles are associated with permission assignments with a graph or vertex of a PKG</figcaption>
+</figure>
+<h2 id="144-controlling-access-to-ipkgs">14.4 Controlling access to IPKGs<a class="headerlink" href="#144-controlling-access-to-ipkgs" title="Permanent link">&para;</a></h2>
+<p>Granting the proper access to knowledge to the right roles. Access control in a single person’s PKG is simple. We have full rights to everything in our PKG; by default, no one else can see anything. This strategy makes the security design of most PKGs simple. Our PKG can easily link to external public knowledge and will be internally consistent. Figure 14.8 shows a high-level model of roles with permission assignment. The audience for your PKG is just yourself. You may not care about formatting rules, spelling checks, or consistency with organization standards. As you begin to share your knowledge with others, you may be more concerned with the spelling, formatting, and consistency with other knowledge. Before we dive into the security architecture, we need to define a few terms.</p>
+<h3 id="basic-graph-security-terminology">Basic graph security terminology<a class="headerlink" href="#basic-graph-security-terminology" title="Permanent link">&para;</a></h3>
+<p>Let us start out with some basic terms and then progress to the more complex concepts.</p>
+<ul>
+<li>Each individual person creates one or more PKGs. Users always have full access to their own PKGs.</li>
+<li>PKGs consist of a set of named concepts represented as documents with distinct names and, optionally, a type. Each concept is called a vertex.</li>
+<li>PKGs may not have two concepts with exactly the same name. If you enter a duplicate concept, they can be renamed or merged together.</li>
+<li>The entirety of all the personal knowledge graphs is called the enterprise graph.</li>
+<li>Any part of the enterprise graph is called a subgraph.</li>
+<li>The public graph is a portion of the enterprise graph that all users can read. All users can always link to concepts in the public graph.</li>
+<li>Each user in an organization will be associated with one or more access roles in your organization.</li>
+<li>Access roles have access types such as read, rename, move, update, and delete.</li>
+<li>Users may also be granted access to subsections of the enterprise graph based on their role. This access is called role-based access control<sup id="fnref:24"><a class="footnote-ref" href="#fn:24">24</a></sup> or RBAC.</li>
+<li>Granting access to any resources for a role is called authorization.</li>
+<li>Verifying that a user is whom they say they are is called authentication. Most PKGs use either single-factor (password) or multi-factor authentication.</li>
+<li>The default access is the permissions that are applied when a user creates a new vertex in a graph. The default access may be different based on the location of a vertex in a subgraph or business rules.</li>
+</ul>
+<h3 id="user-authentication">User authentication<a class="headerlink" href="#user-authentication" title="Permanent link">&para;</a></h3>
+<p>An enterprise will store a user’s login credentials and policy in a centralized database. Most graph products use a protocol called LDAP to verify the user’s credentials and, upon validation, send a list of the roles that users have to the application that logs them in. Because authentication processes are common to most databases, we do not spend much time on this topic here. Our focus is on granting access to the correct part of an enterprise group to a person.</p>
+<p><strong>Creation of shared subgraphs</strong>: Users may create a separate graph in their personal space and then grant access rights to individuals or roles within the organization. For example, you might create a subgraph for a specific project or team that works together. You can then grant full read and write permissions to other team members. This feature is easy to implement and available in most PKG products today, such as Roam Research. The challenge is, what if some of your knowledge is in your personal space, and you want to share a read-only copy with a group of peers? You want them to be able to add relationships to your knowledge base but keep your foundational graph the same.</p>
+<p><strong>The ontology management problem</strong>: The ontology management problem requires many users to be able to change low-level ontologies but restricts change control on the upper levels of the ontology to those that understand the impact that these changes have on consumers of the ontology as shown in Figure 14.9. This type of problem comes up frequently in linked ontology design. Ontologies have multiple levels, such as upper ontology, middle ontology, and lower ontology. The higher up we go, the more lower-level components our changes might impact. Many small changes are frequently made to the lowest levels of ontology because a mistake can have a limited scope. Adding a new term, renaming a term, or fixing a typo in a name are examples of small changes. Changes to higher levels may ripple through many business processes that depend on consistent structures. To get around change-control concerns, enterprise-scale ontology management tools must allow you to make changes in a controlled environment and then run consistent regression tests that simulate the graph queries that downstream consumers will also run. Significant changes in upper levels of ontologies require an entirely new version of the ontology and allow downstream consumers to hold off updating their systems until they have modified their business logic to accommodate these changes. We introduced this example to demonstrate that personal notetaking is far from formal ontology management. The same knowledge graph infrastructure can support both processes but having robust role-based access control is essential for high-stakes knowledge graph management.</p>
+<figure>
+<p><img alt="Figure 14.9 The ontology management problem" src="figure-14-9.png" />
+  </p>
+<figcaption><strong>Figure 14.9</strong> The ontology management problem</figcaption>
+</figure>
+<h3 id="leveraging-named-groups">Leveraging named groups<a class="headerlink" href="#leveraging-named-groups" title="Permanent link">&para;</a></h3>
+<p>A better way to handle access to a subgraph is to grant access to a named group name such as “Team47”. Then as individuals join or leave that team, we will not need to change our subgraph access permissions constantly. Because being able to modify the names in the group could impact access to the data, an approval process is often associated with adding new members to the group. Until now, the authorization problem has been similar to other database systems. What gets more complicated is when there are high-stakes vertices that need careful version control and testing.</p>
+<h3 id="merging-challenges">Merging challenges<a class="headerlink" href="#merging-challenges" title="Permanent link">&para;</a></h3>
+<p>A typical scenario in PKG to EKG workflows is when informal note-talking evolves into formal knowledge bases designed to be used by a larger audience. A series of “Merge Conflicts” will naturally arise when this happens. If an author simply copies and pastes their page content into a shared graph, the links that used to work within your PKG may stop working. Although the links were consistent in your original PKG, a shared graph may not have access to the private concepts in your PKG. After a user does the copy/paste, the editing tools might underline the broken links and suggest related links. If no matches are found, the user then has two options:</p>
+<ol>
+<li>Remove the link</li>
+<li>Copy the link destination page in your own personal graph</li>
+<li>The latter option results in another problem. What if the new page you copied also has a set of broken links?</li>
+</ol>
+<p>Moving knowledge from a private store to a shared subgraph is not trivial. It may be best to create the original document in the context of the shared group. Creating the new concept in a public subgraph avoids the broken links problem, but it adds a new challenge. What if your personal way of organizing knowledge diverges from how the group wants to organize knowledge?</p>
+<h3 id="security-summary">Security summary<a class="headerlink" href="#security-summary" title="Permanent link">&para;</a></h3>
+<p>The bottom line is that there are no easy answers to the private-to-public merge problems. Migration of knowledge between subgraphs with different access rules must always deal with the link consistency problems. Role-based access control is a mature design pattern that scales well over a large enterprise. The key is to avoid assigning permissions to individual users. Tying users directly to any resource results in much higher maintenance costs as users move around the organization.</p>
+<h2 id="145-conclusion">14.5 Conclusion<a class="headerlink" href="#145-conclusion" title="Permanent link">&para;</a></h2>
+<p>Although current PKG software is designed for individual notetaking, the potential for leveraging the collective knowledge of all your organization’s personal notes is immense. As these tools evolve with better APIs and robust role-based access control, the tools will be easier to integration into an enterprise knowledge management system.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:1">
+<p><a href="https://krisztianbalog.com/files/ictir2019-pkg.pdf">https://krisztianbalog.com/files/ictir2019-pkg.pdf</a>&#160;<a class="footnote-backref" href="#fnref:1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:2">
+<p><a href="https://dmccreary.medium.com/a-definition-of-enterprise-in-ekgs-561283d37deb">https://dmccreary.medium.com/a-definition-of-enterprise-in-ekgs-561283d37deb</a>&#160;<a class="footnote-backref" href="#fnref:2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:3">
+<p><a href="https://en.wikipedia.org/wiki/Zettelkasten">https://en.wikipedia.org/wiki/Zettelkasten</a>&#160;<a class="footnote-backref" href="#fnref:3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:4">
+<p><a href="https://en.wikipedia.org/wiki/Hypermedia">https://en.wikipedia.org/wiki/Hypermedia</a>&#160;<a class="footnote-backref" href="#fnref:4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:5">
+<p><a href="https://en.wikipedia.org/wiki/Semantic_Web">https://en.wikipedia.org/wiki/Semantic_Web</a>&#160;<a class="footnote-backref" href="#fnref:5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:6">
+<p><a href="https://en.wikipedia.org/wiki/Note-taking">https://en.wikipedia.org/wiki/Note-taking</a>&#160;<a class="footnote-backref" href="#fnref:6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:7">
+<p><a href="https://en.wikipedia.org/wiki/Evernote">https://en.wikipedia.org/wiki/Evernote</a>&#160;<a class="footnote-backref" href="#fnref:7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:8">
+<p><a href="https://en.wikipedia.org/wiki/Markdown">https://en.wikipedia.org/wiki/Markdown</a>&#160;<a class="footnote-backref" href="#fnref:8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:9">
+<p><a href="https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax">https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax</a>&#160;<a class="footnote-backref" href="#fnref:9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:10">
+<p><a href="https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html">https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html</a>&#160;<a class="footnote-backref" href="#fnref:10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:11">
+<p><a href="https://dmccreary.medium.com/auto-generating-ekg-documents-2c85f1e45f44">https://dmccreary.medium.com/auto-generating-ekg-documents-2c85f1e45f44</a>&#160;<a class="footnote-backref" href="#fnref:11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:12">
+<p><a href="https://support.google.com/docs/answer/12014036?hl=en">https://support.google.com/docs/answer/12014036?hl=en</a>&#160;<a class="footnote-backref" href="#fnref:12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:13">
+<p><a href="https://roamresearch.com/">https://roamresearch.com/</a>&#160;<a class="footnote-backref" href="#fnref:13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:14">
+<p><a href="https://obsidian.md/">https://obsidian.md/</a>&#160;<a class="footnote-backref" href="#fnref:14" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:15">
+<p><a href="https://obsidian.md">https://obsidian.md</a>&#160;<a class="footnote-backref" href="#fnref:15" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:16">
+<p><a href="https://en.wikipedia.org/wiki/DocBook">https://en.wikipedia.org/wiki/DocBook</a>&#160;<a class="footnote-backref" href="#fnref:16" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:17">
+<p><a href="https://roamresearch.com/">https://roamresearch.com/</a>&#160;<a class="footnote-backref" href="#fnref:17" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:18">
+<p><a href="https://obsidian.md/">https://obsidian.md/</a>&#160;<a class="footnote-backref" href="#fnref:18" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:19">
+<p><a href="https://graphviz.org/docs/layouts/">https://graphviz.org/docs/layouts/</a>&#160;<a class="footnote-backref" href="#fnref:19" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:20">
+<p><a href="https://graphviz.org/doc/info/lang.html">https://graphviz.org/doc/info/lang.html</a>&#160;<a class="footnote-backref" href="#fnref:20" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:21">
+<p><a href="https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage">https://squidfunk.github.io/mkdocs-material/reference/diagrams/#usage</a>&#160;<a class="footnote-backref" href="#fnref:21" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:22">
+<p><a href="https://www.cs.rpi.edu/~hendler/LittleSemanticsWeb.html">https://www.cs.rpi.edu/~hendler/LittleSemanticsWeb.html</a>&#160;<a class="footnote-backref" href="#fnref:22" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:23">
+<p><a href="https://en.wikipedia.org/wiki/Help:Infobox">https://en.wikipedia.org/wiki/Help:Infobox</a>&#160;<a class="footnote-backref" href="#fnref:23" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:24">
+<p><a href="https://en.wikipedia.org/wiki/Role-based_access_control">https://en.wikipedia.org/wiki/Role-based_access_control</a>&#160;<a class="footnote-backref" href="#fnref:24" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:affiliation">
+<p>Kelly-McCreary and Associates LLC, USA&#160;<a class="footnote-backref" href="#fnref:affiliation" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../../sims/graph-viewer/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Learning Graph Viewer">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Learning Graph Viewer
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../../glossary/" class="md-footer__link md-footer__link--next" aria-label="Next: Glossary">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Glossary
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.
+    </div>
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../..", "features": ["content.code.copy", "content.action.edit", "navigation.expand", "navigation.path", "navigation.prune", "navigation.indexes", "navigation.top", "navigation.footer", "toc.follow", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.83f73b43.min.js"></script>
+      
+    
+  </body>
+</html>
