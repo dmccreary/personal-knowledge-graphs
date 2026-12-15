@@ -70,6 +70,9 @@ nav:
   - MicroSims:
       - List of MicroSims: sims/index.md
 
+  - Appendices:
+      - 'Chapter 14: Integrating PKGs into the Enterprise': appendices/chapter-14/index.md
+
   - Glossary: glossary.md
   - References: references.md
   - License: license.md
