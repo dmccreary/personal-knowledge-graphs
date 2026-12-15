@@ -1,87 +1,56 @@
-# Welcome to The Personal Knowledge Graph Book
+---
+title: 'Personal Knowledge Graphs'
+description: 'An intelligent textbook on personal knowledge graphs: how modern note-taking tools store what we know as a graph, and how to integrate those graphs securely with enterprise knowledge graphs.'
+image: img/cover.png
+---
 
-## Book Outline
+# Personal Knowledge Graphs
 
-### Part 1: Introduction
+<!-- Once docs/img/cover.png is the real cover and shows the book title, hide
+     this duplicate h1 and start the image's alt text with the title. See the
+     "Landing Page Title Rule" in book-installer/references/home-page-template.md. -->
 
-1. Why this book - the vision of an intelligent assistant
-2. The popularity of PKGs - why the second brain is useful, personal knowledge management
-3. The popularity of EKGs - central repositories of knowledge, the value of connected information
-4. The business value of connected information
-5. Business value of PKG-EKG integration
-6. Autocomplete, APIs and Data Formats
-7. The role of the Chief Knowledge Officer - integration without restricting creativity
+<figure markdown>
+  ![Personal Knowledge Graphs cover](./img/cover.png){ width="100%" }
+</figure>
 
-### Part 2: Key Concepts
+A personal knowledge graph (PKG) stores your notes as connected concepts instead of a linear list of documents. Personal knowledge graphs can work fine on their own, but they gain real value for an organization when they connect to the other systems in a large enterprise. This book covers both sides: how PKGs work, and how to integrate them without restricting the creativity that makes them useful.
 
-1. The Knowledge Triangle: Data, Information and Knowledge
-2. Note-taking and the power of Autocomplete - enabling the intelligent assistant
-3. SKOS
-   1. Preferred labels
-   2. Alternate labels
-   3. Definitions
-   4. Descriptions
-   5. Rules
-   6. Relationships
-   7. Types Relationships
-4.  Adding structure rules to a subgraph
-5.  Registry vs. Repository
-6.  Canonical Schemas
+## Getting Started
 
-### Part 3: Case Studies
-    1. Students
-    2. Researchers
-    3. Writers
+Use the navigation sidebar on the left to explore the book, or start with one of these pages:
 
-#### Personal Note Taking
+- [About This Book](intro/about.md) - who the book is for and how to read it
+- [What is a PKG?](intro/what-is-a-pkg.md) - the history, the appeal, and the open problems
+- [Book Outline](intro/outline.md) - the full plan for all four parts of the book
 
-    1. The evolution of note and notes relationships
+## Front Matter
 
-### Part 4: Integration
+- **[Course Description](course-description.md)** - the seed document used to generate the learning graph
+- **[About This Book](intro/about.md)** - audience, prerequisites, and how to read the book
 
-#### Introduction to Integration
+## Key Concepts
 
-Personal Knowledge Graphs can work fine on their own.  But to gain real value to an organization we ask the question "How do PKGs integrate with other systems within a large enterprise?".
+[Key Concepts](concepts/registry-vs-repository.md) covers the ideas the integration chapters build on, starting with the difference between a metadata registry and a repository.
 
-#### The Integration Patterns Approach
+## Integration
 
-This section of the PKG book will focus on not just the integration features of one specific PKG tool, but it will introduce a general pattern language for approaching integration.  For an excellent reference to the use of integration patterns we suggest the [Enterprise Integration Patterns Book and Website](https://www.enterpriseintegrationpatterns.com/).
+The [Integration](integration/index.md) section is the heart of the book. It introduces an integration patterns approach and then works through each data format a PKG has to exchange with the rest of the enterprise:
+[Markdown](integration/markdown.md), [flat files](integration/flat-files.md), [RDF](integration/rdf.md), [labeled property graphs](integration/lpg.md), [formal ontologies](integration/formal-ontologies.md), [NLP tools](integration/nlp.md) and [autocomplete](integration/autocomplete.md).
 
-#### Interoperability Challenges with Markdown
+## Chapters
 
-The native format of most PKGs is Markdown.  But Markdown was not originally designed to store typed links between pages.  This section describes the additions we need to make to Markdown syntax to support typed links.
+The main body of the book will live under [Chapters](chapters/index.md). Each chapter has its own folder with a two-digit prefix (for example `01-introduction`).
 
-#### Importing Markdown into your PKG
-This section describes how you can take external Markdown files and import them into your PKG.  We cover the key challenges and patterns to address import consistency.
+## Learning Graph
 
-#### Exporting Markdown from your PKG
-Each PKG software system had different ways to export data.  We discuss the key export patterns and discuss how they might evolve in the future.
+The [Learning Graph](learning-graph/index.md) shows how concepts depend on each other. Concepts are introduced in dependency order so prerequisites are always covered before they are used.
 
-#### Integrating Flat Files - CSV and Spreadsheets
-In this section we will focus on the simplest form of integrating structured data into your PKG: the flat file.  Flat files are both familiar and ubiquitous in large organizations.  For simplicity, they are a great way to quickly get started.  But they also have drawbacks.  This section will cover both the pros and cons of integrating flat files, csv files and Spreadsheets into PKGs.
+## MicroSims
 
-#### Working with RDF
+Interactive simulations live under [MicroSims](sims/index.md). Each MicroSim focuses on one concept and can be embedded as an iframe inside chapter content.
 
-RDF is a standard way of representing graph-structured knowledge that can be shared.  In this section we will briefly describe RDF and the methods we use to import and export this format.
+## Reference
 
-#### Working with Labeled Property Graphs
-
-Labeled Property Graphs are a key method that large organizations store connected information.
-
-#### Working with Formal Taxonomies and Ontologies
-
-Many organizations start with simple flat business vocabularies.
-
-#### Working with SKOS
-
-SKOS is a universal way to represent glossaries, business vocabularies, taxonomies and ontologies.  In this section we will review how SKOS data can be represented in PKGs.
-
-#### Integrating NLP Tools
-
-Large language model tools such as BERT and GPT have revolutionized concept editing.  In this section we will review some of the ways that NLP tools can be integrated into PKGs.
-
-#### Integrating with Employee Data
-
-Your knowledge graph should be able to allow you to quickly reference individuals in your organization and your peer group.  Your note taking should work with your "autocomplete" just like when you type "to:" or "cc:" in your email.
-
-
+- [Glossary](glossary.md)
+- [References](references.md) - including Dan McCreary's earlier writing on PKGs
