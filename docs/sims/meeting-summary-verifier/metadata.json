@@ -1,0 +1,91 @@
+{
+  "title": "Meeting Summary Verifier",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Critique six statements from a generated meeting summary against the transcript, label each fault, then find what the summary left out.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/meeting-summary-verifier/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Verifying AI meeting summaries",
+    "learningObjectives": [
+      "The learner will critique six statements in a generated summary against the transcript, labeling each as supported or by its fault, and find one omission."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "critique",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Transcript, summary, decision, action item and open question, and the four summary faults, from Chapter 14."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 846
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Judge each summary statement against transcript evidence, then search the transcript for what no statement covers",
+    "keyQuestions": [
+      "Where does it say that?",
+      "Who said it, and how sure were they?",
+      "What did the meeting say that the summary does not?"
+    ],
+    "commonMisconceptions": [
+      "A well-written summary is an accurate one",
+      "Checking each summary line is enough to find omissions"
+    ],
+    "assessmentOpportunities": [
+      "Why is \"by Friday\" an invented item rather than a wrong attribution?",
+      "Why is statement 6 a change of certainty?",
+      "Why can't checking each statement find the omission?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Transcript lines",
+      "type": "click the line the summary leaves out.",
+      "description": "click to mark the lines that support the current statement. During the omission check"
+    },
+    {
+      "name": "Supported / Invented item / Wrong attribution / Changed certainty",
+      "type": "button",
+      "description": "label the current statement. One attempt each."
+    },
+    {
+      "name": "Next statement and Find the omission",
+      "type": "then to the omission check.",
+      "description": "move to the next statement"
+    },
+    {
+      "name": "Check line",
+      "type": "button",
+      "description": "checks the line you chose as the omission. Two attempts."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "starts again at statement 1."
+    }
+  ],
+  "chapter": "14-ai-meeting-notetakers",
+  "completion_status": "built"
+}

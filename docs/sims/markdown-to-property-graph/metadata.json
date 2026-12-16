@@ -1,0 +1,91 @@
+{
+  "title": "Markdown to Property Graph",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Apply a stated mapping to two Markdown notes, predict the vertices, edges and losses, then watch the graph build one rule at a time.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/markdown-to-property-graph/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Mapping Markdown notes into a property graph",
+    "learningObjectives": [
+      "The learner will apply a stated mapping table to two Markdown notes and predict the number of vertices and edges and the losses that result."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "apply",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Data mapping, typed links, wiki links and placeholder vertices, from Chapter 9."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 936
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict the output of a mapping by carrying it out by hand, then check the prediction against a step-by-step build",
+    "keyQuestions": [
+      "Which links resolve to a file, and which need a placeholder?",
+      "Which parts of a note have a place in the graph?"
+    ],
+    "commonMisconceptions": [
+      "Unresolved links disappear",
+      "The note body becomes edges"
+    ],
+    "assessmentOpportunities": [
+      "Why does the graph have four vertices from two files?",
+      "Why is the link inside the code span not an edge?",
+      "Where do aliases and tier go?",
+      "What is lost, and how could you keep it?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Vertices and Edges",
+      "type": "input",
+      "description": "number boxes for your predicted counts."
+    },
+    {
+      "name": "Lost checkboxes",
+      "type": "aliases",
+      "description": "tick each part you think the mapping loses - body prose"
+    },
+    {
+      "name": "Check prediction",
+      "type": "button",
+      "description": "scores all three parts. Two attempts."
+    },
+    {
+      "name": "Build and Next rule",
+      "type": "button",
+      "description": "apply the mapping one rule at a time after your prediction is checked."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "clears your prediction and the graph."
+    }
+  ],
+  "chapter": "09-import-export-mapping",
+  "completion_status": "built"
+}

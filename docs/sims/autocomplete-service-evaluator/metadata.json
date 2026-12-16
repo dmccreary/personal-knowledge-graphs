@@ -1,0 +1,92 @@
+{
+  "title": "Autocomplete Service Evaluator",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Assess four suggestion services against targets for acceptance rate, response time and weekly cost, and recommend a use for each.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/autocomplete-service-evaluator/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Evaluating autocomplete and suggestion services",
+    "learningObjectives": [
+      "The learner will assess four suggestion services against stated targets for acceptance rate, response time and weekly cost, and recommend a use for each."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Acceptance rate, response time and cost per request, from Chapter 10."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 662
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Recommend under several criteria at once, then test how a recommendation depends on one target",
+    "keyQuestions": [
+      "How often is the suggestion accepted?",
+      "Is it fast enough to type against?",
+      "What does it cost each week?"
+    ],
+    "commonMisconceptions": [
+      "The most accurate service is always best",
+      "A cheap service is worth running even if it is rarely accepted"
+    ],
+    "assessmentOpportunities": [
+      "A service is accepted 25% of the time, answers in 30 ms and costs 0.10 a week.",
+      "A service is accepted 60% of the time, answers in 400 ms and costs 0.50 a week.",
+      "Why does Web lookup stay at Do not use even with a 10% target?",
+      "What does a nightly batch give up?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Three recommendation buttons",
+      "type": "button",
+      "description": "choose a use for the service. The choice is final."
+    },
+    {
+      "name": "Show rate and cost",
+      "type": "checkbox",
+      "description": "checkbox that reveals each service's acceptance rate and weekly cost."
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next service."
+    },
+    {
+      "name": "Change the target",
+      "type": "opens a slider from 10% to 60% in steps of 5%.",
+      "description": "on the results screen"
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round."
+    }
+  ],
+  "chapter": "10-apis-nlp-autocomplete",
+  "completion_status": "built"
+}

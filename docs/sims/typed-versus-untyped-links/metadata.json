@@ -1,0 +1,97 @@
+{
+  "title": "Typed versus Untyped Links",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Differentiate questions that untyped links can answer from questions that need typed links, for six questions about one small graph.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/typed-versus-untyped-links/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Typed and untyped links",
+    "learningObjectives": [
+      "The learner will differentiate questions that untyped links can answer from questions that require typed links, for six questions about one small graph."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "differentiate",
+    "duration": "12 minutes",
+    "prerequisites": [
+      "Typed link, untyped link, entity type and edge label, from Chapter 4 and Chapter 3."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "9.1.9",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 770
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "vis-network",
+        "version": "9.1.9",
+        "url": "https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict which form of the graph a question needs, then query the graph in both forms and compare",
+    "keyQuestions": [
+      "Does the question ask whether things are connected, or how?",
+      "Where does the graph store the outcome of a check?"
+    ],
+    "commonMisconceptions": [
+      "A well-written sentence around a link lets software know the relationship",
+      "Typed links are needed for every question"
+    ],
+    "assessmentOpportunities": [
+      "Why can the untyped view say which vendors are connected to EU residency but not which fail it?",
+      "A note says \"Sam recommended [[Vendor A]]\". Can software tell this from \"Sam assessed [[Vendor B]]\" without types?",
+      "Do you need types for every question?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Untyped is enough / Needs types",
+      "type": "button",
+      "description": "your prediction for the current question. One prediction each."
+    },
+    {
+      "name": "Show the typed view / Show the untyped view",
+      "type": "button",
+      "description": "switches the edge labels after you predict. The answer panel updates to the view you are looking at."
+    },
+    {
+      "name": "Next question",
+      "type": "button",
+      "description": "moves on. After question 6 it shows your score."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "returns to question 1 in the untyped view."
+    },
+    {
+      "name": "Navigation buttons",
+      "type": "button",
+      "description": "pan and zoom the graph. Scrolling the page never zooms it."
+    }
+  ],
+  "chapter": "04-knowledge-graphs",
+  "completion_status": "built",
+  "canvasHeight": 770
+}

@@ -26,6 +26,9 @@ writing-style rules, the MicroSim expectations, and the Markdown formatting
 rules for this book. Content that ignores it produces broken layouts and an
 inconsistent student experience.
 
+Instructor-facing content, such as teacher or instructor guides, does not use
+the mascot described in that guide.
+
 ## Project facts
 
 | | |

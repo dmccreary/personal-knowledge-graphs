@@ -1,0 +1,82 @@
+{
+  "title": "Tool Continuity Plan Checker",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Assess whether four continuity situations can complete a move within a 60-day shutdown notice, and name the plan item that blocks each one.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/tool-continuity-plan-checker/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Tool continuity and shutdown risk",
+    "learningObjectives": [
+      "The learner will assess whether each of four continuity situations can complete a move within the notice period, and name the step that blocks it."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Export, round trip, backup, restore and service shutdown risk, from Chapter 20."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 730
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Judge whole situations against a checklist, with a hint after a first miss",
+    "keyQuestions": [
+      "Has the export been opened in another tool?",
+      "Is there a copy that does not depend on the service?",
+      "Does the work fit inside the notice period?"
+    ],
+    "commonMisconceptions": [
+      "Having an export button means the data is safe",
+      "Sync counts as backup"
+    ],
+    "assessmentOpportunities": [
+      "Notes in a hosted tool, exported every month, but the export has never been opened anywhere else.",
+      "Notes in a hosted tool, export tested, and a nightly copy on an external drive. Repair takes 10 days.",
+      "Why is sync not a backup?",
+      "The repair needs 90 working days and the notice is 60 days. Which item fails?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Six answer buttons",
+      "type": "button",
+      "description": "Safe or At risk with one of five blocking items."
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next situation after the answer is shown."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round. Previous missed and Next missed review your misses on the results screen."
+    }
+  ],
+  "chapter": "20-practice-capstone",
+  "completion_status": "built"
+}

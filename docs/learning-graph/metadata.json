@@ -1,0 +1,10 @@
+{
+  "title": "Personal Knowledge Graphs: Tools, Evidence, and Enterprise Integration",
+  "description": "A learning graph for a textbook on personal knowledge graphs: note-taking foundations, graph models and queries in Cypher and GQL, tools and AI agents as of December 2026, evidence about practice, decision records, and enterprise integration.",
+  "creator": "Dan McCreary",
+  "date": "2026-12-15",
+  "version": "1.0",
+  "format": "Learning Graph JSON v1.0",
+  "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+  "license": "CC BY-NC-SA 4.0 DEED"
+}

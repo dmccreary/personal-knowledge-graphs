@@ -1,0 +1,4768 @@
+{
+  "metadata": {
+    "title": "Personal Knowledge Graphs: Tools, Evidence, and Enterprise Integration",
+    "description": "A learning graph for a textbook on personal knowledge graphs: note-taking foundations, graph models and queries in Cypher and GQL, tools and AI agents as of December 2026, evidence about practice, decision records, and enterprise integration.",
+    "creator": "Dan McCreary",
+    "date": "2026-12-15",
+    "version": "1.0",
+    "format": "Learning Graph JSON v1.0",
+    "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
+    "license": "CC BY-NC-SA 4.0 DEED"
+  },
+  "groups": {
+    "FOUND": {
+      "classifierName": "Foundations of Personal Knowledge",
+      "color": "SteelBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "METH": {
+      "classifierName": "Note-Taking Methods and Practices",
+      "color": "LimeGreen",
+      "font": {
+        "color": "black"
+      }
+    },
+    "GRAPH": {
+      "classifierName": "Graph Foundations",
+      "color": "DarkSlateBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "KR": {
+      "classifierName": "Knowledge Representation",
+      "color": "DarkGreen",
+      "font": {
+        "color": "white"
+      }
+    },
+    "SEM": {
+      "classifierName": "Graph Models and Query Languages",
+      "color": "Gold",
+      "font": {
+        "color": "black"
+      }
+    },
+    "FORM": {
+      "classifierName": "Open Formats and Note Structure",
+      "color": "Teal",
+      "font": {
+        "color": "white"
+      }
+    },
+    "TOOL": {
+      "classifierName": "Tools and Releases",
+      "color": "DodgerBlue",
+      "font": {
+        "color": "white"
+      }
+    },
+    "AI": {
+      "classifierName": "AI and Agents over Notes",
+      "color": "Orange",
+      "font": {
+        "color": "black"
+      }
+    },
+    "DEC": {
+      "classifierName": "Decision Records and Decision History",
+      "color": "DarkOrchid",
+      "font": {
+        "color": "white"
+      }
+    },
+    "EVID": {
+      "classifierName": "Evidence and Source Grading",
+      "color": "Crimson",
+      "font": {
+        "color": "white"
+      }
+    },
+    "INTEG": {
+      "classifierName": "Integration Patterns",
+      "color": "MediumPurple",
+      "font": {
+        "color": "white"
+      }
+    },
+    "ENT": {
+      "classifierName": "Enterprise Integration",
+      "color": "OliveDrab",
+      "font": {
+        "color": "white"
+      }
+    },
+    "SEC": {
+      "classifierName": "Security, Privacy and Ownership",
+      "color": "DarkRed",
+      "font": {
+        "color": "white"
+      }
+    },
+    "PRAC": {
+      "classifierName": "Practice and Capstone Skills",
+      "color": "DimGray",
+      "font": {
+        "color": "white"
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": 1,
+      "label": "Data",
+      "group": "FOUND",
+      "shape": "box",
+      "cis": 1522
+    },
+    {
+      "id": 2,
+      "label": "Information",
+      "group": "FOUND",
+      "cis": 1006
+    },
+    {
+      "id": 3,
+      "label": "Knowledge",
+      "group": "FOUND",
+      "cis": 188
+    },
+    {
+      "id": 4,
+      "label": "Tacit Knowledge",
+      "group": "FOUND",
+      "cis": 3
+    },
+    {
+      "id": 5,
+      "label": "Explicit Knowledge",
+      "group": "FOUND",
+      "cis": 3
+    },
+    {
+      "id": 6,
+      "label": "Knowledge Worker",
+      "group": "FOUND",
+      "cis": 38
+    },
+    {
+      "id": 7,
+      "label": "Personal Knowledge Management",
+      "group": "FOUND",
+      "cis": 36
+    },
+    {
+      "id": 8,
+      "label": "Personal Information Management",
+      "group": "FOUND",
+      "cis": 1
+    },
+    {
+      "id": 9,
+      "label": "Information Overload",
+      "group": "FOUND",
+      "cis": 1
+    },
+    {
+      "id": 10,
+      "label": "Mental Model",
+      "group": "FOUND",
+      "cis": 3
+    },
+    {
+      "id": 11,
+      "label": "Memex",
+      "group": "FOUND",
+      "cis": 1
+    },
+    {
+      "id": 12,
+      "label": "Extended Mind",
+      "group": "FOUND",
+      "cis": 2
+    },
+    {
+      "id": 13,
+      "label": "Second Brain",
+      "group": "FOUND",
+      "cis": 1
+    },
+    {
+      "id": 14,
+      "label": "Note",
+      "group": "FOUND",
+      "cis": 290
+    },
+    {
+      "id": 15,
+      "label": "Note-Taking",
+      "group": "FOUND",
+      "cis": 34
+    },
+    {
+      "id": 16,
+      "label": "Capture",
+      "group": "FOUND",
+      "cis": 9
+    },
+    {
+      "id": 17,
+      "label": "Retrieval",
+      "group": "FOUND",
+      "cis": 72
+    },
+    {
+      "id": 18,
+      "label": "Personal Knowledge Base",
+      "group": "FOUND",
+      "cis": 22
+    },
+    {
+      "id": 19,
+      "label": "Zettelkasten",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 20,
+      "label": "Atomic Note",
+      "group": "METH",
+      "cis": 4
+    },
+    {
+      "id": 21,
+      "label": "Fleeting Note",
+      "group": "METH",
+      "cis": 2
+    },
+    {
+      "id": 22,
+      "label": "Literature Note",
+      "group": "METH",
+      "cis": 2
+    },
+    {
+      "id": 23,
+      "label": "Permanent Note",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 24,
+      "label": "Evergreen Note",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 25,
+      "label": "Inbox",
+      "group": "METH",
+      "cis": 2
+    },
+    {
+      "id": 26,
+      "label": "Folder",
+      "group": "METH",
+      "cis": 24
+    },
+    {
+      "id": 27,
+      "label": "Tag",
+      "group": "METH",
+      "cis": 18
+    },
+    {
+      "id": 28,
+      "label": "Link",
+      "group": "METH",
+      "cis": 105
+    },
+    {
+      "id": 29,
+      "label": "Backlink",
+      "group": "METH",
+      "cis": 16
+    },
+    {
+      "id": 30,
+      "label": "Daily Note",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 31,
+      "label": "Index Note",
+      "group": "METH",
+      "cis": 3
+    },
+    {
+      "id": 32,
+      "label": "Map of Content",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 33,
+      "label": "Template",
+      "group": "METH",
+      "cis": 6
+    },
+    {
+      "id": 34,
+      "label": "Progressive Summarization",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 35,
+      "label": "PARA Method",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 36,
+      "label": "Spaced Repetition",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 37,
+      "label": "Weekly Review",
+      "group": "METH",
+      "cis": 2
+    },
+    {
+      "id": 38,
+      "label": "Inbox Processing",
+      "group": "METH",
+      "cis": 1
+    },
+    {
+      "id": 39,
+      "label": "Folder Versus Tag Versus Link",
+      "group": "METH",
+      "cis": 4
+    },
+    {
+      "id": 40,
+      "label": "Naming Convention",
+      "group": "METH",
+      "cis": 5
+    },
+    {
+      "id": 41,
+      "label": "Note Granularity",
+      "group": "METH",
+      "cis": 7
+    },
+    {
+      "id": 42,
+      "label": "Graph",
+      "group": "GRAPH",
+      "shape": "box",
+      "cis": 291
+    },
+    {
+      "id": 43,
+      "label": "Vertex",
+      "group": "GRAPH",
+      "cis": 44
+    },
+    {
+      "id": 44,
+      "label": "Edge",
+      "group": "GRAPH",
+      "cis": 167
+    },
+    {
+      "id": 45,
+      "label": "Directed Edge",
+      "group": "GRAPH",
+      "cis": 5
+    },
+    {
+      "id": 46,
+      "label": "Undirected Edge",
+      "group": "GRAPH",
+      "cis": 1
+    },
+    {
+      "id": 47,
+      "label": "Edge Label",
+      "group": "GRAPH",
+      "cis": 55
+    },
+    {
+      "id": 48,
+      "label": "Path",
+      "group": "GRAPH",
+      "cis": 22
+    },
+    {
+      "id": 49,
+      "label": "Neighbor",
+      "group": "GRAPH",
+      "cis": 21
+    },
+    {
+      "id": 50,
+      "label": "Degree",
+      "group": "GRAPH",
+      "cis": 4
+    },
+    {
+      "id": 51,
+      "label": "Subgraph",
+      "group": "GRAPH",
+      "cis": 2
+    },
+    {
+      "id": 52,
+      "label": "Connected Component",
+      "group": "GRAPH",
+      "cis": 1
+    },
+    {
+      "id": 53,
+      "label": "Directed Acyclic Graph",
+      "group": "GRAPH",
+      "cis": 1
+    },
+    {
+      "id": 54,
+      "label": "Hierarchy",
+      "group": "GRAPH",
+      "cis": 3
+    },
+    {
+      "id": 55,
+      "label": "Network",
+      "group": "GRAPH",
+      "cis": 3
+    },
+    {
+      "id": 56,
+      "label": "Graph View",
+      "group": "GRAPH",
+      "cis": 13
+    },
+    {
+      "id": 57,
+      "label": "Orphan Note",
+      "group": "GRAPH",
+      "cis": 2
+    },
+    {
+      "id": 58,
+      "label": "Hub Note",
+      "group": "GRAPH",
+      "cis": 1
+    },
+    {
+      "id": 59,
+      "label": "Graph Traversal",
+      "group": "GRAPH",
+      "cis": 16
+    },
+    {
+      "id": 60,
+      "label": "Shortest Path",
+      "group": "GRAPH",
+      "cis": 1
+    },
+    {
+      "id": 61,
+      "label": "Graph Query",
+      "group": "GRAPH",
+      "cis": 14
+    },
+    {
+      "id": 62,
+      "label": "Entity",
+      "group": "GRAPH",
+      "cis": 333
+    },
+    {
+      "id": 63,
+      "label": "Relationship",
+      "group": "GRAPH",
+      "cis": 62
+    },
+    {
+      "id": 64,
+      "label": "Attribute",
+      "group": "GRAPH",
+      "cis": 73
+    },
+    {
+      "id": 65,
+      "label": "Entity Type",
+      "group": "GRAPH",
+      "cis": 65
+    },
+    {
+      "id": 66,
+      "label": "Instance",
+      "group": "GRAPH",
+      "cis": 1
+    },
+    {
+      "id": 67,
+      "label": "Class",
+      "group": "GRAPH",
+      "cis": 2
+    },
+    {
+      "id": 68,
+      "label": "Knowledge Graph",
+      "group": "KR",
+      "cis": 49
+    },
+    {
+      "id": 69,
+      "label": "Personal Knowledge Graph",
+      "group": "KR",
+      "cis": 21
+    },
+    {
+      "id": 70,
+      "label": "Enterprise Knowledge Graph",
+      "group": "KR",
+      "cis": 19
+    },
+    {
+      "id": 71,
+      "label": "Knowledge Base",
+      "group": "KR",
+      "cis": 5
+    },
+    {
+      "id": 72,
+      "label": "Knowledge Repository",
+      "group": "KR",
+      "cis": 2
+    },
+    {
+      "id": 73,
+      "label": "Knowledge Registry",
+      "group": "KR",
+      "cis": 2
+    },
+    {
+      "id": 74,
+      "label": "Registry Versus Repository",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 75,
+      "label": "Data Model",
+      "group": "KR",
+      "cis": 20
+    },
+    {
+      "id": 76,
+      "label": "Metadata",
+      "group": "KR",
+      "cis": 31
+    },
+    {
+      "id": 77,
+      "label": "Property",
+      "group": "KR",
+      "cis": 52
+    },
+    {
+      "id": 78,
+      "label": "Typed Link",
+      "group": "KR",
+      "cis": 22
+    },
+    {
+      "id": 79,
+      "label": "Untyped Link",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 80,
+      "label": "Identifier",
+      "group": "KR",
+      "cis": 47
+    },
+    {
+      "id": 81,
+      "label": "Provenance",
+      "group": "KR",
+      "cis": 5
+    },
+    {
+      "id": 82,
+      "label": "Schema",
+      "group": "KR",
+      "cis": 5
+    },
+    {
+      "id": 83,
+      "label": "Taxonomy",
+      "group": "KR",
+      "cis": 2
+    },
+    {
+      "id": 84,
+      "label": "Controlled Vocabulary",
+      "group": "KR",
+      "cis": 6
+    },
+    {
+      "id": 85,
+      "label": "Thesaurus",
+      "group": "KR",
+      "cis": 2
+    },
+    {
+      "id": 86,
+      "label": "Ontology",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 87,
+      "label": "Vocabulary Reuse",
+      "group": "KR",
+      "cis": 2
+    },
+    {
+      "id": 88,
+      "label": "Schema.org",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 89,
+      "label": "Wikidata",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 90,
+      "label": "Entity Resolution",
+      "group": "KR",
+      "cis": 13
+    },
+    {
+      "id": 91,
+      "label": "Two Meanings of PKG",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 92,
+      "label": "Spiderweb Shape",
+      "group": "KR",
+      "cis": 2
+    },
+    {
+      "id": 93,
+      "label": "User-Centered Graph",
+      "group": "KR",
+      "cis": 1
+    },
+    {
+      "id": 94,
+      "label": "Semantic Web",
+      "group": "SEM",
+      "cis": 3
+    },
+    {
+      "id": 95,
+      "label": "Legacy Semantic Web Stack",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 96,
+      "label": "Linked Data",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 97,
+      "label": "URI",
+      "group": "SEM",
+      "cis": 17
+    },
+    {
+      "id": 98,
+      "label": "Namespace",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 99,
+      "label": "Triple",
+      "group": "SEM",
+      "cis": 10
+    },
+    {
+      "id": 100,
+      "label": "Subject Predicate Object",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 101,
+      "label": "RDF Graph",
+      "group": "SEM",
+      "cis": 6
+    },
+    {
+      "id": 102,
+      "label": "SKOS",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 103,
+      "label": "Triple Store",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 104,
+      "label": "Labeled Property Graph",
+      "group": "SEM",
+      "cis": 26
+    },
+    {
+      "id": 105,
+      "label": "Node Label",
+      "group": "SEM",
+      "cis": 6
+    },
+    {
+      "id": 106,
+      "label": "Relationship Type",
+      "group": "SEM",
+      "cis": 6
+    },
+    {
+      "id": 107,
+      "label": "Cypher",
+      "group": "SEM",
+      "cis": 7
+    },
+    {
+      "id": 108,
+      "label": "GQL",
+      "group": "SEM",
+      "cis": 4
+    },
+    {
+      "id": 109,
+      "label": "Graph Pattern Matching",
+      "group": "SEM",
+      "cis": 5
+    },
+    {
+      "id": 110,
+      "label": "Query Library",
+      "group": "SEM",
+      "cis": 2
+    },
+    {
+      "id": 111,
+      "label": "Graph Database",
+      "group": "SEM",
+      "cis": 3
+    },
+    {
+      "id": 112,
+      "label": "RDF Versus Property Graph",
+      "group": "SEM",
+      "cis": 2
+    },
+    {
+      "id": 113,
+      "label": "Reification",
+      "group": "SEM",
+      "cis": 2
+    },
+    {
+      "id": 114,
+      "label": "Reification Problems",
+      "group": "SEM",
+      "cis": 1
+    },
+    {
+      "id": 115,
+      "label": "Markdown",
+      "group": "FORM",
+      "cis": 101
+    },
+    {
+      "id": 116,
+      "label": "Plain Text",
+      "group": "FORM",
+      "cis": 132
+    },
+    {
+      "id": 117,
+      "label": "Frontmatter",
+      "group": "FORM",
+      "cis": 17
+    },
+    {
+      "id": 118,
+      "label": "YAML",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 119,
+      "label": "JSON",
+      "group": "FORM",
+      "cis": 2
+    },
+    {
+      "id": 120,
+      "label": "JSON Canvas",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 121,
+      "label": "Wiki Link",
+      "group": "FORM",
+      "cis": 23
+    },
+    {
+      "id": 122,
+      "label": "Alias",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 123,
+      "label": "Transclusion",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 124,
+      "label": "Block",
+      "group": "FORM",
+      "cis": 20
+    },
+    {
+      "id": 125,
+      "label": "Block Reference",
+      "group": "FORM",
+      "cis": 7
+    },
+    {
+      "id": 126,
+      "label": "Outline",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 127,
+      "label": "Heading",
+      "group": "FORM",
+      "cis": 2
+    },
+    {
+      "id": 128,
+      "label": "Property Field",
+      "group": "FORM",
+      "cis": 16
+    },
+    {
+      "id": 129,
+      "label": "Database View",
+      "group": "FORM",
+      "cis": 11
+    },
+    {
+      "id": 130,
+      "label": "Canvas",
+      "group": "FORM",
+      "cis": 3
+    },
+    {
+      "id": 131,
+      "label": "Callout",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 132,
+      "label": "Query Block",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 133,
+      "label": "Attachment",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 134,
+      "label": "Open Format",
+      "group": "FORM",
+      "cis": 11
+    },
+    {
+      "id": 135,
+      "label": "Local-First Software",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 136,
+      "label": "Vendor Lock-In",
+      "group": "FORM",
+      "cis": 4
+    },
+    {
+      "id": 137,
+      "label": "Vault",
+      "group": "FORM",
+      "cis": 13
+    },
+    {
+      "id": 138,
+      "label": "Workspace",
+      "group": "FORM",
+      "cis": 8
+    },
+    {
+      "id": 139,
+      "label": "Plugin",
+      "group": "FORM",
+      "cis": 2
+    },
+    {
+      "id": 140,
+      "label": "Web Clipper",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 141,
+      "label": "Version History",
+      "group": "FORM",
+      "cis": 6
+    },
+    {
+      "id": 142,
+      "label": "Sync",
+      "group": "FORM",
+      "cis": 1
+    },
+    {
+      "id": 143,
+      "label": "Obsidian",
+      "group": "TOOL",
+      "cis": 9
+    },
+    {
+      "id": 144,
+      "label": "Roam Research",
+      "group": "TOOL",
+      "cis": 5
+    },
+    {
+      "id": 145,
+      "label": "Notion",
+      "group": "TOOL",
+      "cis": 7
+    },
+    {
+      "id": 146,
+      "label": "Bases",
+      "group": "TOOL",
+      "cis": 2
+    },
+    {
+      "id": 147,
+      "label": "Early Access Release",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 148,
+      "label": "Changelog",
+      "group": "TOOL",
+      "cis": 2
+    },
+    {
+      "id": 149,
+      "label": "Release Note",
+      "group": "TOOL",
+      "cis": 6
+    },
+    {
+      "id": 150,
+      "label": "Notion Database",
+      "group": "TOOL",
+      "cis": 2
+    },
+    {
+      "id": 151,
+      "label": "Notion Relation",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 152,
+      "label": "Block-Based Graph",
+      "group": "TOOL",
+      "cis": 6
+    },
+    {
+      "id": 153,
+      "label": "Bidirectional Link",
+      "group": "TOOL",
+      "cis": 6
+    },
+    {
+      "id": 154,
+      "label": "Tool Comparison",
+      "group": "TOOL",
+      "cis": 4
+    },
+    {
+      "id": 155,
+      "label": "Freemium",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 156,
+      "label": "Proprietary Software",
+      "group": "TOOL",
+      "cis": 10
+    },
+    {
+      "id": 157,
+      "label": "Default Note Template",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 158,
+      "label": "Tag Renaming",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 159,
+      "label": "Kanban View",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 160,
+      "label": "Tool Release Cadence",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 161,
+      "label": "Feature Versus Adoption",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 162,
+      "label": "Type",
+      "group": "TOOL",
+      "cis": 2
+    },
+    {
+      "id": 163,
+      "label": "Object-Based Notes",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 164,
+      "label": "Whiteboard Canvas",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 165,
+      "label": "Source-Grounded Chat",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 166,
+      "label": "Temporal Knowledge Graph",
+      "group": "TOOL",
+      "cis": 4
+    },
+    {
+      "id": 167,
+      "label": "Agent Memory",
+      "group": "TOOL",
+      "cis": 3
+    },
+    {
+      "id": 168,
+      "label": "Local API",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 169,
+      "label": "Bring Your Own Agent",
+      "group": "TOOL",
+      "cis": 1
+    },
+    {
+      "id": 170,
+      "label": "Source-Available License",
+      "group": "TOOL",
+      "cis": 4
+    },
+    {
+      "id": 171,
+      "label": "Service Shutdown Risk",
+      "group": "TOOL",
+      "cis": 3
+    },
+    {
+      "id": 172,
+      "label": "Tool Continuity Plan",
+      "group": "TOOL",
+      "cis": 2
+    },
+    {
+      "id": 173,
+      "label": "Large Language Model",
+      "group": "AI",
+      "cis": 146
+    },
+    {
+      "id": 174,
+      "label": "AI Assistant",
+      "group": "AI",
+      "cis": 34
+    },
+    {
+      "id": 175,
+      "label": "Prompt",
+      "group": "AI",
+      "cis": 35
+    },
+    {
+      "id": 176,
+      "label": "Context Window",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 177,
+      "label": "Embedding",
+      "group": "AI",
+      "cis": 5
+    },
+    {
+      "id": 178,
+      "label": "Semantic Search",
+      "group": "AI",
+      "cis": 4
+    },
+    {
+      "id": 179,
+      "label": "Retrieval-Augmented Generation",
+      "group": "AI",
+      "cis": 3
+    },
+    {
+      "id": 180,
+      "label": "Grounding",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 181,
+      "label": "Hallucination",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 182,
+      "label": "AI Agent",
+      "group": "AI",
+      "cis": 30
+    },
+    {
+      "id": 183,
+      "label": "Agent Skill",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 184,
+      "label": "Agent Instruction File",
+      "group": "AI",
+      "cis": 10
+    },
+    {
+      "id": 185,
+      "label": "Model Context Protocol",
+      "group": "AI",
+      "cis": 6
+    },
+    {
+      "id": 186,
+      "label": "MCP Server",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 187,
+      "label": "MCP Client",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 188,
+      "label": "Tool Calling",
+      "group": "AI",
+      "cis": 37
+    },
+    {
+      "id": 189,
+      "label": "Command-Line Interface",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 190,
+      "label": "URI Scheme",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 191,
+      "label": "LLM Wiki",
+      "group": "AI",
+      "cis": 7
+    },
+    {
+      "id": 192,
+      "label": "Raw Source",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 193,
+      "label": "Wiki Schema",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 194,
+      "label": "Ingest Operation",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 195,
+      "label": "Query Operation",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 196,
+      "label": "Lint Operation",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 197,
+      "label": "Index File",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 198,
+      "label": "Log File",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 199,
+      "label": "Link Suggestion",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 200,
+      "label": "Automatic Summarization",
+      "group": "AI",
+      "cis": 12
+    },
+    {
+      "id": 201,
+      "label": "Meeting Transcription",
+      "group": "AI",
+      "cis": 15
+    },
+    {
+      "id": 202,
+      "label": "Action Item Extraction",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 203,
+      "label": "AI Meeting Notetaker",
+      "group": "AI",
+      "cis": 4
+    },
+    {
+      "id": 204,
+      "label": "Meeting Transcript",
+      "group": "AI",
+      "cis": 10
+    },
+    {
+      "id": 205,
+      "label": "Meeting Summary",
+      "group": "AI",
+      "cis": 5
+    },
+    {
+      "id": 206,
+      "label": "Follow-Up Draft",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 207,
+      "label": "Meeting Brief",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 208,
+      "label": "Bot-Free Capture",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 209,
+      "label": "Summary Verification",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 210,
+      "label": "Recording Consent",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 211,
+      "label": "Model Router",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 212,
+      "label": "Bring Your Own AI",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 213,
+      "label": "AI Credits",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 214,
+      "label": "Agent Write Access",
+      "group": "AI",
+      "cis": 4
+    },
+    {
+      "id": 215,
+      "label": "Read-Only Access",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 216,
+      "label": "Edit Corruption",
+      "group": "AI",
+      "cis": 3
+    },
+    {
+      "id": 217,
+      "label": "Human in the Loop",
+      "group": "AI",
+      "cis": 2
+    },
+    {
+      "id": 218,
+      "label": "Portable Skill",
+      "group": "AI",
+      "cis": 1
+    },
+    {
+      "id": 219,
+      "label": "Decision Record",
+      "group": "DEC",
+      "cis": 29
+    },
+    {
+      "id": 220,
+      "label": "Decision History",
+      "group": "DEC",
+      "cis": 16
+    },
+    {
+      "id": 221,
+      "label": "Decision Prediction",
+      "group": "DEC",
+      "cis": 4
+    },
+    {
+      "id": 222,
+      "label": "Decision Context",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 223,
+      "label": "Options Considered",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 224,
+      "label": "Decision Rationale",
+      "group": "DEC",
+      "cis": 2
+    },
+    {
+      "id": 225,
+      "label": "Decision Owner",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 226,
+      "label": "Decision Status",
+      "group": "DEC",
+      "cis": 2
+    },
+    {
+      "id": 227,
+      "label": "Superseding Link",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 228,
+      "label": "Decision Outcome",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 229,
+      "label": "Decision Log",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 230,
+      "label": "Decision Timeline",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 231,
+      "label": "Decision Query",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 232,
+      "label": "Prediction Baseline",
+      "group": "DEC",
+      "cis": 7
+    },
+    {
+      "id": 233,
+      "label": "Prediction Evaluation",
+      "group": "DEC",
+      "cis": 2
+    },
+    {
+      "id": 234,
+      "label": "Prediction Explanation",
+      "group": "DEC",
+      "cis": 1
+    },
+    {
+      "id": 235,
+      "label": "Decision Template",
+      "group": "DEC",
+      "cis": 2
+    },
+    {
+      "id": 236,
+      "label": "Evidence",
+      "group": "EVID",
+      "cis": 90
+    },
+    {
+      "id": 237,
+      "label": "Primary Source",
+      "group": "EVID",
+      "cis": 18
+    },
+    {
+      "id": 238,
+      "label": "Secondary Source",
+      "group": "EVID",
+      "cis": 9
+    },
+    {
+      "id": 239,
+      "label": "Unverified Claim",
+      "group": "EVID",
+      "cis": 9
+    },
+    {
+      "id": 240,
+      "label": "Source Grading",
+      "group": "EVID",
+      "cis": 8
+    },
+    {
+      "id": 241,
+      "label": "Vendor Claim",
+      "group": "EVID",
+      "cis": 2
+    },
+    {
+      "id": 242,
+      "label": "Case Study",
+      "group": "EVID",
+      "cis": 14
+    },
+    {
+      "id": 243,
+      "label": "Interview Study",
+      "group": "EVID",
+      "cis": 6
+    },
+    {
+      "id": 244,
+      "label": "Survey Research",
+      "group": "EVID",
+      "cis": 3
+    },
+    {
+      "id": 245,
+      "label": "Sample Size",
+      "group": "EVID",
+      "cis": 23
+    },
+    {
+      "id": 246,
+      "label": "Self-Selection Bias",
+      "group": "EVID",
+      "cis": 9
+    },
+    {
+      "id": 247,
+      "label": "Generalizability",
+      "group": "EVID",
+      "cis": 8
+    },
+    {
+      "id": 248,
+      "label": "Qualitative Analysis",
+      "group": "EVID",
+      "cis": 3
+    },
+    {
+      "id": 249,
+      "label": "Content Analysis",
+      "group": "EVID",
+      "cis": 2
+    },
+    {
+      "id": 250,
+      "label": "Preprint",
+      "group": "EVID",
+      "cis": 2
+    },
+    {
+      "id": 251,
+      "label": "Peer Review",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 252,
+      "label": "Replication",
+      "group": "EVID",
+      "cis": 3
+    },
+    {
+      "id": 253,
+      "label": "Study Limitations",
+      "group": "EVID",
+      "cis": 4
+    },
+    {
+      "id": 254,
+      "label": "User Count Estimate",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 255,
+      "label": "Adoption",
+      "group": "EVID",
+      "cis": 14
+    },
+    {
+      "id": 256,
+      "label": "Retrieval Route",
+      "group": "EVID",
+      "cis": 5
+    },
+    {
+      "id": 257,
+      "label": "Retrieval Strategy",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 258,
+      "label": "Search Field",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 259,
+      "label": "Tag List",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 260,
+      "label": "In-Note Link",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 261,
+      "label": "Position Paper",
+      "group": "EVID",
+      "cis": 3
+    },
+    {
+      "id": 262,
+      "label": "Workshop Report",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 263,
+      "label": "Research Agenda",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 264,
+      "label": "Evidence Table",
+      "group": "EVID",
+      "cis": 5
+    },
+    {
+      "id": 265,
+      "label": "Evidence Checklist",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 266,
+      "label": "Self-Reported Data",
+      "group": "EVID",
+      "cis": 2
+    },
+    {
+      "id": 267,
+      "label": "Telemetry",
+      "group": "EVID",
+      "cis": 2
+    },
+    {
+      "id": 268,
+      "label": "Controlled Study",
+      "group": "EVID",
+      "cis": 1
+    },
+    {
+      "id": 269,
+      "label": "Evidence Gap",
+      "group": "EVID",
+      "cis": 2
+    },
+    {
+      "id": 270,
+      "label": "Integration",
+      "group": "INTEG",
+      "cis": 121
+    },
+    {
+      "id": 271,
+      "label": "Data Import",
+      "group": "INTEG",
+      "cis": 15
+    },
+    {
+      "id": 272,
+      "label": "Data Export",
+      "group": "INTEG",
+      "cis": 17
+    },
+    {
+      "id": 273,
+      "label": "Flat File",
+      "group": "INTEG",
+      "cis": 8
+    },
+    {
+      "id": 274,
+      "label": "CSV",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 275,
+      "label": "Batch Conversion",
+      "group": "INTEG",
+      "cis": 6
+    },
+    {
+      "id": 276,
+      "label": "Round Trip",
+      "group": "INTEG",
+      "cis": 3
+    },
+    {
+      "id": 277,
+      "label": "Link Integrity",
+      "group": "INTEG",
+      "cis": 4
+    },
+    {
+      "id": 278,
+      "label": "Broken Link",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 279,
+      "label": "Duplicate Detection",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 280,
+      "label": "Data Mapping",
+      "group": "INTEG",
+      "cis": 11
+    },
+    {
+      "id": 281,
+      "label": "Schema Mapping",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 282,
+      "label": "ETL",
+      "group": "INTEG",
+      "cis": 5
+    },
+    {
+      "id": 283,
+      "label": "Markdown to RDF",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 284,
+      "label": "Markdown to LPG",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 285,
+      "label": "Property Mapping",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 286,
+      "label": "Vocabulary Mapping",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 287,
+      "label": "NLP Service",
+      "group": "INTEG",
+      "cis": 5
+    },
+    {
+      "id": 288,
+      "label": "Named Entity Recognition",
+      "group": "INTEG",
+      "cis": 2
+    },
+    {
+      "id": 289,
+      "label": "Entity Linking",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 290,
+      "label": "Text Extraction",
+      "group": "INTEG",
+      "cis": 6
+    },
+    {
+      "id": 291,
+      "label": "Autocomplete",
+      "group": "INTEG",
+      "cis": 2
+    },
+    {
+      "id": 292,
+      "label": "Suggestion Acceptance Rate",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 293,
+      "label": "Response Time",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 294,
+      "label": "Cost per Request",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 295,
+      "label": "API",
+      "group": "INTEG",
+      "cis": 62
+    },
+    {
+      "id": 296,
+      "label": "REST API",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 297,
+      "label": "Web Service",
+      "group": "INTEG",
+      "cis": 6
+    },
+    {
+      "id": 298,
+      "label": "Plugin Integration",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 299,
+      "label": "Data Pipeline",
+      "group": "INTEG",
+      "cis": 4
+    },
+    {
+      "id": 300,
+      "label": "Webhook",
+      "group": "INTEG",
+      "cis": 1
+    },
+    {
+      "id": 301,
+      "label": "Personal Knowledge Graph API",
+      "group": "INTEG",
+      "cis": 4
+    },
+    {
+      "id": 302,
+      "label": "Enterprise Integration",
+      "group": "ENT",
+      "cis": 14
+    },
+    {
+      "id": 303,
+      "label": "PKG to EKG Integration",
+      "group": "ENT",
+      "cis": 13
+    },
+    {
+      "id": 304,
+      "label": "Chief Knowledge Officer",
+      "group": "ENT",
+      "cis": 1
+    },
+    {
+      "id": 305,
+      "label": "Knowledge Management Program",
+      "group": "ENT",
+      "cis": 30
+    },
+    {
+      "id": 306,
+      "label": "Executive Sponsor",
+      "group": "ENT",
+      "cis": 9
+    },
+    {
+      "id": 307,
+      "label": "Business Value",
+      "group": "ENT",
+      "cis": 14
+    },
+    {
+      "id": 308,
+      "label": "Return on Investment",
+      "group": "ENT",
+      "cis": 1
+    },
+    {
+      "id": 309,
+      "label": "Success Metrics",
+      "group": "ENT",
+      "cis": 12
+    },
+    {
+      "id": 310,
+      "label": "Knowledge Sharing",
+      "group": "ENT",
+      "cis": 48
+    },
+    {
+      "id": 311,
+      "label": "Knowledge Silo",
+      "group": "ENT",
+      "cis": 12
+    },
+    {
+      "id": 312,
+      "label": "Employee Turnover",
+      "group": "ENT",
+      "cis": 1
+    },
+    {
+      "id": 313,
+      "label": "Onboarding",
+      "group": "ENT",
+      "cis": 1
+    },
+    {
+      "id": 314,
+      "label": "Tribal Knowledge",
+      "group": "ENT",
+      "cis": 2
+    },
+    {
+      "id": 315,
+      "label": "Enterprise Search",
+      "group": "ENT",
+      "cis": 4
+    },
+    {
+      "id": 316,
+      "label": "Merge Problem",
+      "group": "ENT",
+      "cis": 5
+    },
+    {
+      "id": 317,
+      "label": "Conflict Resolution",
+      "group": "ENT",
+      "cis": 1
+    },
+    {
+      "id": 318,
+      "label": "Canonical Entity",
+      "group": "ENT",
+      "cis": 6
+    },
+    {
+      "id": 319,
+      "label": "Master Data",
+      "group": "ENT",
+      "cis": 5
+    },
+    {
+      "id": 320,
+      "label": "Data Stewardship",
+      "group": "ENT",
+      "cis": 4
+    },
+    {
+      "id": 321,
+      "label": "Governance",
+      "group": "ENT",
+      "cis": 5
+    },
+    {
+      "id": 322,
+      "label": "Pilot Project",
+      "group": "ENT",
+      "cis": 8
+    },
+    {
+      "id": 323,
+      "label": "Change Management",
+      "group": "ENT",
+      "cis": 4
+    },
+    {
+      "id": 324,
+      "label": "Adoption Barrier",
+      "group": "ENT",
+      "cis": 9
+    },
+    {
+      "id": 325,
+      "label": "Incentive",
+      "group": "ENT",
+      "cis": 4
+    },
+    {
+      "id": 326,
+      "label": "Work Versus Personal Notes",
+      "group": "ENT",
+      "cis": 4
+    },
+    {
+      "id": 327,
+      "label": "Access Control",
+      "group": "SEC",
+      "cis": 28
+    },
+    {
+      "id": 328,
+      "label": "Role-Based Access Control",
+      "group": "SEC",
+      "cis": 5
+    },
+    {
+      "id": 329,
+      "label": "Authentication",
+      "group": "SEC",
+      "cis": 8
+    },
+    {
+      "id": 330,
+      "label": "Authorization",
+      "group": "SEC",
+      "cis": 7
+    },
+    {
+      "id": 331,
+      "label": "Least Privilege",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 332,
+      "label": "Data Ownership",
+      "group": "SEC",
+      "cis": 30
+    },
+    {
+      "id": 333,
+      "label": "Data Privacy",
+      "group": "SEC",
+      "cis": 10
+    },
+    {
+      "id": 334,
+      "label": "Personally Identifiable Info",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 335,
+      "label": "Encryption",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 336,
+      "label": "Data Leakage",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 337,
+      "label": "Third-Party Processor",
+      "group": "SEC",
+      "cis": 2
+    },
+    {
+      "id": 338,
+      "label": "Data Residency",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 339,
+      "label": "Audit Log",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 340,
+      "label": "Revocation",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 341,
+      "label": "Consent",
+      "group": "SEC",
+      "cis": 3
+    },
+    {
+      "id": 342,
+      "label": "Employer Policy",
+      "group": "SEC",
+      "cis": 5
+    },
+    {
+      "id": 343,
+      "label": "Intellectual Property",
+      "group": "SEC",
+      "cis": 6
+    },
+    {
+      "id": 344,
+      "label": "Cloud Storage",
+      "group": "SEC",
+      "cis": 19
+    },
+    {
+      "id": 345,
+      "label": "Local Storage",
+      "group": "SEC",
+      "cis": 6
+    },
+    {
+      "id": 346,
+      "label": "Backup and Restore",
+      "group": "SEC",
+      "cis": 3
+    },
+    {
+      "id": 347,
+      "label": "Column-Level Permission",
+      "group": "SEC",
+      "cis": 4
+    },
+    {
+      "id": 348,
+      "label": "Sharing Permission",
+      "group": "SEC",
+      "cis": 4
+    },
+    {
+      "id": 349,
+      "label": "Terms of Service",
+      "group": "SEC",
+      "cis": 1
+    },
+    {
+      "id": 350,
+      "label": "Export Right",
+      "group": "SEC",
+      "cis": 3
+    },
+    {
+      "id": 351,
+      "label": "Typed-Link Convention",
+      "group": "PRAC",
+      "cis": 4
+    },
+    {
+      "id": 352,
+      "label": "Vault Design",
+      "group": "PRAC",
+      "cis": 3
+    },
+    {
+      "id": 353,
+      "label": "Starter Vault",
+      "group": "PRAC",
+      "cis": 2
+    },
+    {
+      "id": 354,
+      "label": "Note Quality Review",
+      "group": "PRAC",
+      "cis": 2
+    },
+    {
+      "id": 355,
+      "label": "Study Protocol",
+      "group": "PRAC",
+      "cis": 4
+    },
+    {
+      "id": 356,
+      "label": "Interview Protocol",
+      "group": "PRAC",
+      "cis": 2
+    },
+    {
+      "id": 357,
+      "label": "Integration Plan",
+      "group": "PRAC",
+      "cis": 3
+    },
+    {
+      "id": 358,
+      "label": "Prototype",
+      "group": "PRAC",
+      "cis": 2
+    },
+    {
+      "id": 359,
+      "label": "Capstone Project",
+      "group": "PRAC",
+      "cis": 1
+    },
+    {
+      "id": 360,
+      "label": "Replication Study",
+      "group": "PRAC",
+      "cis": 1
+    },
+    {
+      "id": 361,
+      "label": "Source-Graded Evidence Table",
+      "group": "PRAC",
+      "cis": 1
+    }
+  ],
+  "edges": [
+    {
+      "from": 2,
+      "to": 1
+    },
+    {
+      "from": 3,
+      "to": 2
+    },
+    {
+      "from": 4,
+      "to": 3
+    },
+    {
+      "from": 5,
+      "to": 3
+    },
+    {
+      "from": 6,
+      "to": 3
+    },
+    {
+      "from": 7,
+      "to": 3
+    },
+    {
+      "from": 7,
+      "to": 6
+    },
+    {
+      "from": 8,
+      "to": 2
+    },
+    {
+      "from": 8,
+      "to": 7
+    },
+    {
+      "from": 9,
+      "to": 2
+    },
+    {
+      "from": 9,
+      "to": 6
+    },
+    {
+      "from": 10,
+      "to": 3
+    },
+    {
+      "from": 11,
+      "to": 7
+    },
+    {
+      "from": 12,
+      "to": 10
+    },
+    {
+      "from": 12,
+      "to": 3
+    },
+    {
+      "from": 13,
+      "to": 7
+    },
+    {
+      "from": 13,
+      "to": 12
+    },
+    {
+      "from": 14,
+      "to": 2
+    },
+    {
+      "from": 15,
+      "to": 14
+    },
+    {
+      "from": 16,
+      "to": 15
+    },
+    {
+      "from": 17,
+      "to": 2
+    },
+    {
+      "from": 18,
+      "to": 15
+    },
+    {
+      "from": 18,
+      "to": 17
+    },
+    {
+      "from": 19,
+      "to": 15
+    },
+    {
+      "from": 19,
+      "to": 28
+    },
+    {
+      "from": 20,
+      "to": 41
+    },
+    {
+      "from": 21,
+      "to": 16
+    },
+    {
+      "from": 21,
+      "to": 14
+    },
+    {
+      "from": 22,
+      "to": 14
+    },
+    {
+      "from": 22,
+      "to": 5
+    },
+    {
+      "from": 23,
+      "to": 21
+    },
+    {
+      "from": 23,
+      "to": 22
+    },
+    {
+      "from": 24,
+      "to": 20
+    },
+    {
+      "from": 24,
+      "to": 28
+    },
+    {
+      "from": 25,
+      "to": 16
+    },
+    {
+      "from": 26,
+      "to": 14
+    },
+    {
+      "from": 27,
+      "to": 14
+    },
+    {
+      "from": 28,
+      "to": 14
+    },
+    {
+      "from": 29,
+      "to": 28
+    },
+    {
+      "from": 30,
+      "to": 14
+    },
+    {
+      "from": 30,
+      "to": 16
+    },
+    {
+      "from": 31,
+      "to": 28
+    },
+    {
+      "from": 31,
+      "to": 14
+    },
+    {
+      "from": 32,
+      "to": 31
+    },
+    {
+      "from": 33,
+      "to": 14
+    },
+    {
+      "from": 34,
+      "to": 15
+    },
+    {
+      "from": 34,
+      "to": 17
+    },
+    {
+      "from": 35,
+      "to": 26
+    },
+    {
+      "from": 35,
+      "to": 7
+    },
+    {
+      "from": 36,
+      "to": 17
+    },
+    {
+      "from": 36,
+      "to": 14
+    },
+    {
+      "from": 37,
+      "to": 16
+    },
+    {
+      "from": 38,
+      "to": 25
+    },
+    {
+      "from": 38,
+      "to": 37
+    },
+    {
+      "from": 39,
+      "to": 26
+    },
+    {
+      "from": 39,
+      "to": 27
+    },
+    {
+      "from": 39,
+      "to": 28
+    },
+    {
+      "from": 40,
+      "to": 14
+    },
+    {
+      "from": 40,
+      "to": 26
+    },
+    {
+      "from": 41,
+      "to": 14
+    },
+    {
+      "from": 43,
+      "to": 42
+    },
+    {
+      "from": 44,
+      "to": 42
+    },
+    {
+      "from": 45,
+      "to": 44
+    },
+    {
+      "from": 46,
+      "to": 44
+    },
+    {
+      "from": 47,
+      "to": 44
+    },
+    {
+      "from": 48,
+      "to": 43
+    },
+    {
+      "from": 48,
+      "to": 44
+    },
+    {
+      "from": 49,
+      "to": 43
+    },
+    {
+      "from": 49,
+      "to": 44
+    },
+    {
+      "from": 50,
+      "to": 49
+    },
+    {
+      "from": 51,
+      "to": 42
+    },
+    {
+      "from": 52,
+      "to": 48
+    },
+    {
+      "from": 52,
+      "to": 51
+    },
+    {
+      "from": 53,
+      "to": 45
+    },
+    {
+      "from": 53,
+      "to": 48
+    },
+    {
+      "from": 54,
+      "to": 45
+    },
+    {
+      "from": 54,
+      "to": 48
+    },
+    {
+      "from": 55,
+      "to": 42
+    },
+    {
+      "from": 56,
+      "to": 42
+    },
+    {
+      "from": 56,
+      "to": 28
+    },
+    {
+      "from": 57,
+      "to": 28
+    },
+    {
+      "from": 57,
+      "to": 50
+    },
+    {
+      "from": 58,
+      "to": 50
+    },
+    {
+      "from": 58,
+      "to": 28
+    },
+    {
+      "from": 59,
+      "to": 48
+    },
+    {
+      "from": 59,
+      "to": 49
+    },
+    {
+      "from": 60,
+      "to": 59
+    },
+    {
+      "from": 61,
+      "to": 59
+    },
+    {
+      "from": 61,
+      "to": 17
+    },
+    {
+      "from": 62,
+      "to": 2
+    },
+    {
+      "from": 63,
+      "to": 62
+    },
+    {
+      "from": 63,
+      "to": 44
+    },
+    {
+      "from": 64,
+      "to": 62
+    },
+    {
+      "from": 65,
+      "to": 62
+    },
+    {
+      "from": 66,
+      "to": 65
+    },
+    {
+      "from": 67,
+      "to": 65
+    },
+    {
+      "from": 68,
+      "to": 42
+    },
+    {
+      "from": 68,
+      "to": 3
+    },
+    {
+      "from": 68,
+      "to": 62
+    },
+    {
+      "from": 68,
+      "to": 63
+    },
+    {
+      "from": 69,
+      "to": 68
+    },
+    {
+      "from": 69,
+      "to": 18
+    },
+    {
+      "from": 70,
+      "to": 68
+    },
+    {
+      "from": 71,
+      "to": 3
+    },
+    {
+      "from": 71,
+      "to": 17
+    },
+    {
+      "from": 72,
+      "to": 71
+    },
+    {
+      "from": 73,
+      "to": 76
+    },
+    {
+      "from": 73,
+      "to": 71
+    },
+    {
+      "from": 74,
+      "to": 73
+    },
+    {
+      "from": 74,
+      "to": 72
+    },
+    {
+      "from": 75,
+      "to": 62
+    },
+    {
+      "from": 75,
+      "to": 64
+    },
+    {
+      "from": 76,
+      "to": 1
+    },
+    {
+      "from": 77,
+      "to": 64
+    },
+    {
+      "from": 78,
+      "to": 28
+    },
+    {
+      "from": 78,
+      "to": 47
+    },
+    {
+      "from": 78,
+      "to": 65
+    },
+    {
+      "from": 79,
+      "to": 28
+    },
+    {
+      "from": 80,
+      "to": 62
+    },
+    {
+      "from": 81,
+      "to": 76
+    },
+    {
+      "from": 82,
+      "to": 75
+    },
+    {
+      "from": 83,
+      "to": 54
+    },
+    {
+      "from": 83,
+      "to": 65
+    },
+    {
+      "from": 84,
+      "to": 76
+    },
+    {
+      "from": 84,
+      "to": 27
+    },
+    {
+      "from": 85,
+      "to": 84
+    },
+    {
+      "from": 86,
+      "to": 83
+    },
+    {
+      "from": 86,
+      "to": 67
+    },
+    {
+      "from": 86,
+      "to": 63
+    },
+    {
+      "from": 87,
+      "to": 84
+    },
+    {
+      "from": 87,
+      "to": 82
+    },
+    {
+      "from": 88,
+      "to": 87
+    },
+    {
+      "from": 89,
+      "to": 68
+    },
+    {
+      "from": 89,
+      "to": 80
+    },
+    {
+      "from": 90,
+      "to": 80
+    },
+    {
+      "from": 90,
+      "to": 62
+    },
+    {
+      "from": 91,
+      "to": 69
+    },
+    {
+      "from": 91,
+      "to": 7
+    },
+    {
+      "from": 92,
+      "to": 69
+    },
+    {
+      "from": 92,
+      "to": 55
+    },
+    {
+      "from": 93,
+      "to": 92
+    },
+    {
+      "from": 94,
+      "to": 68
+    },
+    {
+      "from": 94,
+      "to": 97
+    },
+    {
+      "from": 95,
+      "to": 94
+    },
+    {
+      "from": 96,
+      "to": 94
+    },
+    {
+      "from": 96,
+      "to": 97
+    },
+    {
+      "from": 97,
+      "to": 80
+    },
+    {
+      "from": 98,
+      "to": 97
+    },
+    {
+      "from": 99,
+      "to": 63
+    },
+    {
+      "from": 99,
+      "to": 97
+    },
+    {
+      "from": 100,
+      "to": 99
+    },
+    {
+      "from": 101,
+      "to": 99
+    },
+    {
+      "from": 101,
+      "to": 42
+    },
+    {
+      "from": 102,
+      "to": 85
+    },
+    {
+      "from": 102,
+      "to": 101
+    },
+    {
+      "from": 103,
+      "to": 101
+    },
+    {
+      "from": 104,
+      "to": 77
+    },
+    {
+      "from": 104,
+      "to": 47
+    },
+    {
+      "from": 105,
+      "to": 104
+    },
+    {
+      "from": 105,
+      "to": 65
+    },
+    {
+      "from": 106,
+      "to": 104
+    },
+    {
+      "from": 106,
+      "to": 47
+    },
+    {
+      "from": 107,
+      "to": 104
+    },
+    {
+      "from": 107,
+      "to": 61
+    },
+    {
+      "from": 108,
+      "to": 109
+    },
+    {
+      "from": 108,
+      "to": 107
+    },
+    {
+      "from": 109,
+      "to": 61
+    },
+    {
+      "from": 109,
+      "to": 105
+    },
+    {
+      "from": 109,
+      "to": 106
+    },
+    {
+      "from": 110,
+      "to": 108
+    },
+    {
+      "from": 110,
+      "to": 107
+    },
+    {
+      "from": 111,
+      "to": 104
+    },
+    {
+      "from": 111,
+      "to": 75
+    },
+    {
+      "from": 112,
+      "to": 101
+    },
+    {
+      "from": 112,
+      "to": 104
+    },
+    {
+      "from": 113,
+      "to": 99
+    },
+    {
+      "from": 113,
+      "to": 77
+    },
+    {
+      "from": 114,
+      "to": 113
+    },
+    {
+      "from": 114,
+      "to": 112
+    },
+    {
+      "from": 115,
+      "to": 116
+    },
+    {
+      "from": 116,
+      "to": 1
+    },
+    {
+      "from": 117,
+      "to": 115
+    },
+    {
+      "from": 117,
+      "to": 76
+    },
+    {
+      "from": 118,
+      "to": 116
+    },
+    {
+      "from": 119,
+      "to": 116
+    },
+    {
+      "from": 120,
+      "to": 119
+    },
+    {
+      "from": 120,
+      "to": 130
+    },
+    {
+      "from": 121,
+      "to": 28
+    },
+    {
+      "from": 121,
+      "to": 115
+    },
+    {
+      "from": 122,
+      "to": 121
+    },
+    {
+      "from": 122,
+      "to": 80
+    },
+    {
+      "from": 123,
+      "to": 121
+    },
+    {
+      "from": 123,
+      "to": 124
+    },
+    {
+      "from": 124,
+      "to": 14
+    },
+    {
+      "from": 124,
+      "to": 115
+    },
+    {
+      "from": 125,
+      "to": 124
+    },
+    {
+      "from": 125,
+      "to": 80
+    },
+    {
+      "from": 126,
+      "to": 127
+    },
+    {
+      "from": 126,
+      "to": 124
+    },
+    {
+      "from": 127,
+      "to": 115
+    },
+    {
+      "from": 128,
+      "to": 117
+    },
+    {
+      "from": 128,
+      "to": 77
+    },
+    {
+      "from": 129,
+      "to": 128
+    },
+    {
+      "from": 129,
+      "to": 17
+    },
+    {
+      "from": 130,
+      "to": 14
+    },
+    {
+      "from": 130,
+      "to": 56
+    },
+    {
+      "from": 131,
+      "to": 115
+    },
+    {
+      "from": 132,
+      "to": 124
+    },
+    {
+      "from": 132,
+      "to": 61
+    },
+    {
+      "from": 133,
+      "to": 14
+    },
+    {
+      "from": 134,
+      "to": 116
+    },
+    {
+      "from": 134,
+      "to": 115
+    },
+    {
+      "from": 135,
+      "to": 134
+    },
+    {
+      "from": 135,
+      "to": 345
+    },
+    {
+      "from": 136,
+      "to": 134
+    },
+    {
+      "from": 136,
+      "to": 156
+    },
+    {
+      "from": 137,
+      "to": 26
+    },
+    {
+      "from": 137,
+      "to": 115
+    },
+    {
+      "from": 137,
+      "to": 14
+    },
+    {
+      "from": 138,
+      "to": 14
+    },
+    {
+      "from": 138,
+      "to": 344
+    },
+    {
+      "from": 139,
+      "to": 295
+    },
+    {
+      "from": 140,
+      "to": 16
+    },
+    {
+      "from": 140,
+      "to": 115
+    },
+    {
+      "from": 141,
+      "to": 14
+    },
+    {
+      "from": 142,
+      "to": 344
+    },
+    {
+      "from": 142,
+      "to": 141
+    },
+    {
+      "from": 143,
+      "to": 137
+    },
+    {
+      "from": 143,
+      "to": 121
+    },
+    {
+      "from": 143,
+      "to": 29
+    },
+    {
+      "from": 143,
+      "to": 56
+    },
+    {
+      "from": 144,
+      "to": 152
+    },
+    {
+      "from": 144,
+      "to": 153
+    },
+    {
+      "from": 145,
+      "to": 138
+    },
+    {
+      "from": 145,
+      "to": 129
+    },
+    {
+      "from": 146,
+      "to": 143
+    },
+    {
+      "from": 146,
+      "to": 129
+    },
+    {
+      "from": 147,
+      "to": 149
+    },
+    {
+      "from": 148,
+      "to": 149
+    },
+    {
+      "from": 149,
+      "to": 2
+    },
+    {
+      "from": 150,
+      "to": 145
+    },
+    {
+      "from": 150,
+      "to": 128
+    },
+    {
+      "from": 151,
+      "to": 150
+    },
+    {
+      "from": 151,
+      "to": 63
+    },
+    {
+      "from": 152,
+      "to": 124
+    },
+    {
+      "from": 152,
+      "to": 125
+    },
+    {
+      "from": 152,
+      "to": 42
+    },
+    {
+      "from": 153,
+      "to": 29
+    },
+    {
+      "from": 153,
+      "to": 28
+    },
+    {
+      "from": 154,
+      "to": 143
+    },
+    {
+      "from": 154,
+      "to": 144
+    },
+    {
+      "from": 154,
+      "to": 145
+    },
+    {
+      "from": 155,
+      "to": 156
+    },
+    {
+      "from": 156,
+      "to": 2
+    },
+    {
+      "from": 157,
+      "to": 33
+    },
+    {
+      "from": 157,
+      "to": 143
+    },
+    {
+      "from": 158,
+      "to": 27
+    },
+    {
+      "from": 158,
+      "to": 143
+    },
+    {
+      "from": 159,
+      "to": 146
+    },
+    {
+      "from": 159,
+      "to": 129
+    },
+    {
+      "from": 160,
+      "to": 149
+    },
+    {
+      "from": 160,
+      "to": 148
+    },
+    {
+      "from": 161,
+      "to": 149
+    },
+    {
+      "from": 161,
+      "to": 255
+    },
+    {
+      "from": 162,
+      "to": 65
+    },
+    {
+      "from": 162,
+      "to": 128
+    },
+    {
+      "from": 163,
+      "to": 162
+    },
+    {
+      "from": 163,
+      "to": 14
+    },
+    {
+      "from": 164,
+      "to": 130
+    },
+    {
+      "from": 165,
+      "to": 180
+    },
+    {
+      "from": 165,
+      "to": 174
+    },
+    {
+      "from": 166,
+      "to": 68
+    },
+    {
+      "from": 166,
+      "to": 81
+    },
+    {
+      "from": 166,
+      "to": 141
+    },
+    {
+      "from": 167,
+      "to": 182
+    },
+    {
+      "from": 167,
+      "to": 166
+    },
+    {
+      "from": 168,
+      "to": 295
+    },
+    {
+      "from": 168,
+      "to": 345
+    },
+    {
+      "from": 169,
+      "to": 182
+    },
+    {
+      "from": 169,
+      "to": 185
+    },
+    {
+      "from": 170,
+      "to": 156
+    },
+    {
+      "from": 170,
+      "to": 134
+    },
+    {
+      "from": 171,
+      "to": 136
+    },
+    {
+      "from": 171,
+      "to": 344
+    },
+    {
+      "from": 172,
+      "to": 171
+    },
+    {
+      "from": 172,
+      "to": 272
+    },
+    {
+      "from": 172,
+      "to": 346
+    },
+    {
+      "from": 172,
+      "to": 350
+    },
+    {
+      "from": 172,
+      "to": 276
+    },
+    {
+      "from": 173,
+      "to": 1
+    },
+    {
+      "from": 174,
+      "to": 173
+    },
+    {
+      "from": 174,
+      "to": 175
+    },
+    {
+      "from": 175,
+      "to": 173
+    },
+    {
+      "from": 176,
+      "to": 173
+    },
+    {
+      "from": 177,
+      "to": 173
+    },
+    {
+      "from": 178,
+      "to": 177
+    },
+    {
+      "from": 178,
+      "to": 17
+    },
+    {
+      "from": 179,
+      "to": 178
+    },
+    {
+      "from": 179,
+      "to": 173
+    },
+    {
+      "from": 180,
+      "to": 179
+    },
+    {
+      "from": 181,
+      "to": 173
+    },
+    {
+      "from": 182,
+      "to": 174
+    },
+    {
+      "from": 182,
+      "to": 188
+    },
+    {
+      "from": 183,
+      "to": 182
+    },
+    {
+      "from": 183,
+      "to": 184
+    },
+    {
+      "from": 184,
+      "to": 182
+    },
+    {
+      "from": 184,
+      "to": 115
+    },
+    {
+      "from": 185,
+      "to": 188
+    },
+    {
+      "from": 185,
+      "to": 295
+    },
+    {
+      "from": 186,
+      "to": 185
+    },
+    {
+      "from": 187,
+      "to": 185
+    },
+    {
+      "from": 188,
+      "to": 173
+    },
+    {
+      "from": 188,
+      "to": 295
+    },
+    {
+      "from": 189,
+      "to": 116
+    },
+    {
+      "from": 190,
+      "to": 97
+    },
+    {
+      "from": 191,
+      "to": 182
+    },
+    {
+      "from": 191,
+      "to": 121
+    },
+    {
+      "from": 191,
+      "to": 184
+    },
+    {
+      "from": 192,
+      "to": 2
+    },
+    {
+      "from": 193,
+      "to": 191
+    },
+    {
+      "from": 193,
+      "to": 82
+    },
+    {
+      "from": 194,
+      "to": 191
+    },
+    {
+      "from": 194,
+      "to": 192
+    },
+    {
+      "from": 195,
+      "to": 191
+    },
+    {
+      "from": 195,
+      "to": 17
+    },
+    {
+      "from": 196,
+      "to": 191
+    },
+    {
+      "from": 196,
+      "to": 57
+    },
+    {
+      "from": 197,
+      "to": 191
+    },
+    {
+      "from": 197,
+      "to": 31
+    },
+    {
+      "from": 198,
+      "to": 116
+    },
+    {
+      "from": 198,
+      "to": 191
+    },
+    {
+      "from": 199,
+      "to": 174
+    },
+    {
+      "from": 199,
+      "to": 28
+    },
+    {
+      "from": 200,
+      "to": 173
+    },
+    {
+      "from": 200,
+      "to": 2
+    },
+    {
+      "from": 201,
+      "to": 173
+    },
+    {
+      "from": 202,
+      "to": 204
+    },
+    {
+      "from": 202,
+      "to": 200
+    },
+    {
+      "from": 203,
+      "to": 201
+    },
+    {
+      "from": 203,
+      "to": 200
+    },
+    {
+      "from": 204,
+      "to": 201
+    },
+    {
+      "from": 205,
+      "to": 204
+    },
+    {
+      "from": 205,
+      "to": 200
+    },
+    {
+      "from": 206,
+      "to": 205
+    },
+    {
+      "from": 206,
+      "to": 202
+    },
+    {
+      "from": 207,
+      "to": 205
+    },
+    {
+      "from": 207,
+      "to": 17
+    },
+    {
+      "from": 208,
+      "to": 203
+    },
+    {
+      "from": 209,
+      "to": 205
+    },
+    {
+      "from": 209,
+      "to": 204
+    },
+    {
+      "from": 210,
+      "to": 341
+    },
+    {
+      "from": 210,
+      "to": 203
+    },
+    {
+      "from": 211,
+      "to": 173
+    },
+    {
+      "from": 212,
+      "to": 174
+    },
+    {
+      "from": 212,
+      "to": 295
+    },
+    {
+      "from": 213,
+      "to": 173
+    },
+    {
+      "from": 214,
+      "to": 182
+    },
+    {
+      "from": 214,
+      "to": 327
+    },
+    {
+      "from": 215,
+      "to": 327
+    },
+    {
+      "from": 216,
+      "to": 214
+    },
+    {
+      "from": 216,
+      "to": 124
+    },
+    {
+      "from": 217,
+      "to": 182
+    },
+    {
+      "from": 218,
+      "to": 183
+    },
+    {
+      "from": 218,
+      "to": 134
+    },
+    {
+      "from": 219,
+      "to": 14
+    },
+    {
+      "from": 219,
+      "to": 65
+    },
+    {
+      "from": 220,
+      "to": 219
+    },
+    {
+      "from": 220,
+      "to": 78
+    },
+    {
+      "from": 221,
+      "to": 220
+    },
+    {
+      "from": 221,
+      "to": 232
+    },
+    {
+      "from": 222,
+      "to": 219
+    },
+    {
+      "from": 223,
+      "to": 219
+    },
+    {
+      "from": 224,
+      "to": 219
+    },
+    {
+      "from": 225,
+      "to": 219
+    },
+    {
+      "from": 225,
+      "to": 62
+    },
+    {
+      "from": 226,
+      "to": 219
+    },
+    {
+      "from": 226,
+      "to": 77
+    },
+    {
+      "from": 227,
+      "to": 78
+    },
+    {
+      "from": 227,
+      "to": 219
+    },
+    {
+      "from": 228,
+      "to": 219
+    },
+    {
+      "from": 228,
+      "to": 226
+    },
+    {
+      "from": 229,
+      "to": 220
+    },
+    {
+      "from": 229,
+      "to": 219
+    },
+    {
+      "from": 230,
+      "to": 220
+    },
+    {
+      "from": 231,
+      "to": 220
+    },
+    {
+      "from": 231,
+      "to": 108
+    },
+    {
+      "from": 232,
+      "to": 220
+    },
+    {
+      "from": 233,
+      "to": 221
+    },
+    {
+      "from": 233,
+      "to": 232
+    },
+    {
+      "from": 234,
+      "to": 221
+    },
+    {
+      "from": 234,
+      "to": 224
+    },
+    {
+      "from": 235,
+      "to": 219
+    },
+    {
+      "from": 235,
+      "to": 33
+    },
+    {
+      "from": 236,
+      "to": 2
+    },
+    {
+      "from": 237,
+      "to": 236
+    },
+    {
+      "from": 238,
+      "to": 237
+    },
+    {
+      "from": 239,
+      "to": 236
+    },
+    {
+      "from": 240,
+      "to": 237
+    },
+    {
+      "from": 240,
+      "to": 238
+    },
+    {
+      "from": 240,
+      "to": 239
+    },
+    {
+      "from": 241,
+      "to": 236
+    },
+    {
+      "from": 242,
+      "to": 236
+    },
+    {
+      "from": 243,
+      "to": 242
+    },
+    {
+      "from": 244,
+      "to": 236
+    },
+    {
+      "from": 245,
+      "to": 236
+    },
+    {
+      "from": 246,
+      "to": 245
+    },
+    {
+      "from": 247,
+      "to": 245
+    },
+    {
+      "from": 247,
+      "to": 246
+    },
+    {
+      "from": 248,
+      "to": 243
+    },
+    {
+      "from": 249,
+      "to": 248
+    },
+    {
+      "from": 250,
+      "to": 236
+    },
+    {
+      "from": 251,
+      "to": 236
+    },
+    {
+      "from": 251,
+      "to": 250
+    },
+    {
+      "from": 252,
+      "to": 247
+    },
+    {
+      "from": 252,
+      "to": 242
+    },
+    {
+      "from": 253,
+      "to": 247
+    },
+    {
+      "from": 254,
+      "to": 255
+    },
+    {
+      "from": 254,
+      "to": 241
+    },
+    {
+      "from": 255,
+      "to": 236
+    },
+    {
+      "from": 256,
+      "to": 17
+    },
+    {
+      "from": 256,
+      "to": 28
+    },
+    {
+      "from": 256,
+      "to": 27
+    },
+    {
+      "from": 257,
+      "to": 256
+    },
+    {
+      "from": 258,
+      "to": 256
+    },
+    {
+      "from": 259,
+      "to": 256
+    },
+    {
+      "from": 259,
+      "to": 27
+    },
+    {
+      "from": 260,
+      "to": 256
+    },
+    {
+      "from": 260,
+      "to": 28
+    },
+    {
+      "from": 261,
+      "to": 236
+    },
+    {
+      "from": 262,
+      "to": 261
+    },
+    {
+      "from": 263,
+      "to": 261
+    },
+    {
+      "from": 264,
+      "to": 240
+    },
+    {
+      "from": 265,
+      "to": 240
+    },
+    {
+      "from": 265,
+      "to": 253
+    },
+    {
+      "from": 266,
+      "to": 244
+    },
+    {
+      "from": 267,
+      "to": 255
+    },
+    {
+      "from": 267,
+      "to": 1
+    },
+    {
+      "from": 268,
+      "to": 252
+    },
+    {
+      "from": 268,
+      "to": 245
+    },
+    {
+      "from": 269,
+      "to": 264
+    },
+    {
+      "from": 269,
+      "to": 253
+    },
+    {
+      "from": 270,
+      "to": 1
+    },
+    {
+      "from": 271,
+      "to": 270
+    },
+    {
+      "from": 272,
+      "to": 270
+    },
+    {
+      "from": 273,
+      "to": 116
+    },
+    {
+      "from": 273,
+      "to": 272
+    },
+    {
+      "from": 274,
+      "to": 273
+    },
+    {
+      "from": 275,
+      "to": 271
+    },
+    {
+      "from": 275,
+      "to": 273
+    },
+    {
+      "from": 276,
+      "to": 271
+    },
+    {
+      "from": 276,
+      "to": 272
+    },
+    {
+      "from": 277,
+      "to": 28
+    },
+    {
+      "from": 277,
+      "to": 271
+    },
+    {
+      "from": 278,
+      "to": 277
+    },
+    {
+      "from": 279,
+      "to": 271
+    },
+    {
+      "from": 279,
+      "to": 80
+    },
+    {
+      "from": 280,
+      "to": 75
+    },
+    {
+      "from": 280,
+      "to": 270
+    },
+    {
+      "from": 281,
+      "to": 280
+    },
+    {
+      "from": 281,
+      "to": 82
+    },
+    {
+      "from": 282,
+      "to": 280
+    },
+    {
+      "from": 282,
+      "to": 275
+    },
+    {
+      "from": 283,
+      "to": 280
+    },
+    {
+      "from": 283,
+      "to": 101
+    },
+    {
+      "from": 283,
+      "to": 115
+    },
+    {
+      "from": 284,
+      "to": 280
+    },
+    {
+      "from": 284,
+      "to": 104
+    },
+    {
+      "from": 284,
+      "to": 115
+    },
+    {
+      "from": 285,
+      "to": 280
+    },
+    {
+      "from": 285,
+      "to": 77
+    },
+    {
+      "from": 286,
+      "to": 280
+    },
+    {
+      "from": 286,
+      "to": 84
+    },
+    {
+      "from": 287,
+      "to": 297
+    },
+    {
+      "from": 287,
+      "to": 290
+    },
+    {
+      "from": 288,
+      "to": 287
+    },
+    {
+      "from": 288,
+      "to": 62
+    },
+    {
+      "from": 289,
+      "to": 288
+    },
+    {
+      "from": 289,
+      "to": 90
+    },
+    {
+      "from": 290,
+      "to": 116
+    },
+    {
+      "from": 291,
+      "to": 287
+    },
+    {
+      "from": 291,
+      "to": 17
+    },
+    {
+      "from": 292,
+      "to": 291
+    },
+    {
+      "from": 293,
+      "to": 295
+    },
+    {
+      "from": 294,
+      "to": 295
+    },
+    {
+      "from": 295,
+      "to": 270
+    },
+    {
+      "from": 296,
+      "to": 295
+    },
+    {
+      "from": 297,
+      "to": 295
+    },
+    {
+      "from": 298,
+      "to": 139
+    },
+    {
+      "from": 298,
+      "to": 270
+    },
+    {
+      "from": 299,
+      "to": 282
+    },
+    {
+      "from": 300,
+      "to": 295
+    },
+    {
+      "from": 301,
+      "to": 295
+    },
+    {
+      "from": 301,
+      "to": 69
+    },
+    {
+      "from": 302,
+      "to": 270
+    },
+    {
+      "from": 302,
+      "to": 70
+    },
+    {
+      "from": 303,
+      "to": 302
+    },
+    {
+      "from": 303,
+      "to": 69
+    },
+    {
+      "from": 304,
+      "to": 305
+    },
+    {
+      "from": 305,
+      "to": 7
+    },
+    {
+      "from": 305,
+      "to": 310
+    },
+    {
+      "from": 306,
+      "to": 305
+    },
+    {
+      "from": 307,
+      "to": 305
+    },
+    {
+      "from": 308,
+      "to": 307
+    },
+    {
+      "from": 309,
+      "to": 307
+    },
+    {
+      "from": 310,
+      "to": 3
+    },
+    {
+      "from": 311,
+      "to": 310
+    },
+    {
+      "from": 312,
+      "to": 314
+    },
+    {
+      "from": 313,
+      "to": 310
+    },
+    {
+      "from": 314,
+      "to": 4
+    },
+    {
+      "from": 314,
+      "to": 311
+    },
+    {
+      "from": 315,
+      "to": 17
+    },
+    {
+      "from": 315,
+      "to": 70
+    },
+    {
+      "from": 316,
+      "to": 303
+    },
+    {
+      "from": 316,
+      "to": 90
+    },
+    {
+      "from": 317,
+      "to": 316
+    },
+    {
+      "from": 318,
+      "to": 90
+    },
+    {
+      "from": 318,
+      "to": 80
+    },
+    {
+      "from": 319,
+      "to": 318
+    },
+    {
+      "from": 320,
+      "to": 321
+    },
+    {
+      "from": 320,
+      "to": 319
+    },
+    {
+      "from": 321,
+      "to": 305
+    },
+    {
+      "from": 322,
+      "to": 309
+    },
+    {
+      "from": 322,
+      "to": 306
+    },
+    {
+      "from": 323,
+      "to": 322
+    },
+    {
+      "from": 323,
+      "to": 324
+    },
+    {
+      "from": 324,
+      "to": 255
+    },
+    {
+      "from": 324,
+      "to": 311
+    },
+    {
+      "from": 325,
+      "to": 324
+    },
+    {
+      "from": 326,
+      "to": 303
+    },
+    {
+      "from": 326,
+      "to": 332
+    },
+    {
+      "from": 326,
+      "to": 342
+    },
+    {
+      "from": 327,
+      "to": 1
+    },
+    {
+      "from": 328,
+      "to": 327
+    },
+    {
+      "from": 329,
+      "to": 327
+    },
+    {
+      "from": 330,
+      "to": 329
+    },
+    {
+      "from": 330,
+      "to": 327
+    },
+    {
+      "from": 331,
+      "to": 330
+    },
+    {
+      "from": 332,
+      "to": 1
+    },
+    {
+      "from": 333,
+      "to": 332
+    },
+    {
+      "from": 334,
+      "to": 333
+    },
+    {
+      "from": 335,
+      "to": 333
+    },
+    {
+      "from": 336,
+      "to": 333
+    },
+    {
+      "from": 336,
+      "to": 327
+    },
+    {
+      "from": 337,
+      "to": 333
+    },
+    {
+      "from": 337,
+      "to": 344
+    },
+    {
+      "from": 338,
+      "to": 344
+    },
+    {
+      "from": 338,
+      "to": 333
+    },
+    {
+      "from": 339,
+      "to": 327
+    },
+    {
+      "from": 340,
+      "to": 330
+    },
+    {
+      "from": 341,
+      "to": 333
+    },
+    {
+      "from": 342,
+      "to": 332
+    },
+    {
+      "from": 342,
+      "to": 343
+    },
+    {
+      "from": 343,
+      "to": 332
+    },
+    {
+      "from": 344,
+      "to": 1
+    },
+    {
+      "from": 345,
+      "to": 1
+    },
+    {
+      "from": 346,
+      "to": 345
+    },
+    {
+      "from": 346,
+      "to": 344
+    },
+    {
+      "from": 347,
+      "to": 328
+    },
+    {
+      "from": 347,
+      "to": 77
+    },
+    {
+      "from": 348,
+      "to": 330
+    },
+    {
+      "from": 348,
+      "to": 310
+    },
+    {
+      "from": 349,
+      "to": 332
+    },
+    {
+      "from": 349,
+      "to": 337
+    },
+    {
+      "from": 350,
+      "to": 332
+    },
+    {
+      "from": 350,
+      "to": 272
+    },
+    {
+      "from": 351,
+      "to": 78
+    },
+    {
+      "from": 351,
+      "to": 40
+    },
+    {
+      "from": 351,
+      "to": 121
+    },
+    {
+      "from": 352,
+      "to": 137
+    },
+    {
+      "from": 352,
+      "to": 351
+    },
+    {
+      "from": 352,
+      "to": 39
+    },
+    {
+      "from": 352,
+      "to": 154
+    },
+    {
+      "from": 352,
+      "to": 170
+    },
+    {
+      "from": 353,
+      "to": 352
+    },
+    {
+      "from": 353,
+      "to": 33
+    },
+    {
+      "from": 354,
+      "to": 41
+    },
+    {
+      "from": 354,
+      "to": 20
+    },
+    {
+      "from": 354,
+      "to": 277
+    },
+    {
+      "from": 355,
+      "to": 242
+    },
+    {
+      "from": 355,
+      "to": 245
+    },
+    {
+      "from": 356,
+      "to": 243
+    },
+    {
+      "from": 356,
+      "to": 355
+    },
+    {
+      "from": 357,
+      "to": 303
+    },
+    {
+      "from": 357,
+      "to": 322
+    },
+    {
+      "from": 357,
+      "to": 309
+    },
+    {
+      "from": 357,
+      "to": 316
+    },
+    {
+      "from": 357,
+      "to": 326
+    },
+    {
+      "from": 357,
+      "to": 323
+    },
+    {
+      "from": 357,
+      "to": 320
+    },
+    {
+      "from": 357,
+      "to": 348
+    },
+    {
+      "from": 357,
+      "to": 347
+    },
+    {
+      "from": 357,
+      "to": 301
+    },
+    {
+      "from": 357,
+      "to": 299
+    },
+    {
+      "from": 357,
+      "to": 315
+    },
+    {
+      "from": 357,
+      "to": 325
+    },
+    {
+      "from": 358,
+      "to": 357
+    },
+    {
+      "from": 358,
+      "to": 111
+    },
+    {
+      "from": 358,
+      "to": 167
+    },
+    {
+      "from": 358,
+      "to": 185
+    },
+    {
+      "from": 358,
+      "to": 216
+    },
+    {
+      "from": 359,
+      "to": 358
+    },
+    {
+      "from": 359,
+      "to": 264
+    },
+    {
+      "from": 359,
+      "to": 220
+    },
+    {
+      "from": 359,
+      "to": 110
+    },
+    {
+      "from": 359,
+      "to": 172
+    },
+    {
+      "from": 359,
+      "to": 209
+    },
+    {
+      "from": 359,
+      "to": 235
+    },
+    {
+      "from": 359,
+      "to": 354
+    },
+    {
+      "from": 359,
+      "to": 353
+    },
+    {
+      "from": 359,
+      "to": 233
+    },
+    {
+      "from": 359,
+      "to": 217
+    },
+    {
+      "from": 359,
+      "to": 210
+    },
+    {
+      "from": 360,
+      "to": 252
+    },
+    {
+      "from": 360,
+      "to": 355
+    },
+    {
+      "from": 360,
+      "to": 356
+    },
+    {
+      "from": 360,
+      "to": 249
+    },
+    {
+      "from": 360,
+      "to": 269
+    },
+    {
+      "from": 360,
+      "to": 266
+    },
+    {
+      "from": 360,
+      "to": 267
+    },
+    {
+      "from": 361,
+      "to": 264
+    },
+    {
+      "from": 361,
+      "to": 240
+    }
+  ]
+}

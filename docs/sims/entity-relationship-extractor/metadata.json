@@ -1,0 +1,82 @@
+{
+  "title": "Entity and Relationship Extractor",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Label eight phrases from two meeting sentences as entity, relationship or attribute, and watch each one join a small graph.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/entity-relationship-extractor/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Entities, relationships and attributes",
+    "learningObjectives": [
+      "The learner will use the entity, attribute and relationship distinctions to label each highlighted phrase in two meeting sentences correctly."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "use",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Entity, relationship, attribute and entity type, from Chapter 3."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 642
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Apply the three distinctions to running text, with each answer added to a graph",
+    "keyQuestions": [
+      "Would I keep a note about this?",
+      "Does this word connect two things?",
+      "Is this just a value describing something else?"
+    ],
+    "commonMisconceptions": [
+      "Every noun is an entity",
+      "An attribute and a relationship are interchangeable"
+    ],
+    "assessmentOpportunities": [
+      "In \"Priya reviewed the budget on Monday\", label Priya, reviewed, budget and Monday.",
+      "Is every noun an entity?",
+      "When would \"Dublin region\" become an entity?",
+      "What does an attribute attach to?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Entity",
+      "type": "label the phrase. The choice is final.",
+      "description": "Relationship and Attribute buttons"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next phrase."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round. Previous missed and Next missed review your misses on the results screen."
+    }
+  ],
+  "chapter": "03-graph-foundations",
+  "completion_status": "built"
+}

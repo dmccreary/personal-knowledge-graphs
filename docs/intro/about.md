@@ -6,7 +6,7 @@ Personal Knowledge Graphs (PKGs) are a relatively new technology that crosses ma
 
 This book is written for four kinds of reader:
 
-1. **Individual note-takers** - students, researchers and writers who want to understand what their PKG tool is doing and how to get more from it.
+1. **Individual notetakers** - students, researchers and writers who want to understand what their PKG tool is doing and how to get more from it.
 2. **Solution architects** - people asked to understand the trade-offs between many isolated PKG silos and a more integrated company knowledge graph.
 3. **Knowledge managers** - including the Chief Knowledge Officer, who has to leverage the PKGs of employees without restricting the creativity that makes personal note-taking work.
 4. **Developers** - people who build the import, export, autocomplete and access-control services around PKG tools.

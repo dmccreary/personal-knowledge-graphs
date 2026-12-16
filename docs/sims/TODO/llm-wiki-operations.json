@@ -1,0 +1,15 @@
+{
+  "sim_id": "llm-wiki-operations",
+  "diagram_name": "LLM Wiki Operations",
+  "chapter_number": 13,
+  "chapter_title": "Agent Access, the LLM Wiki and Agent Memory",
+  "chapter_dir": "13-agent-access-llm-wiki",
+  "chapter_rel_dir": "chapters/13-agent-access-llm-wiki",
+  "library": "Mermaid",
+  "bloom_level": "Understand",
+  "bloom_verb": "explain",
+  "learning_objective": "The learner will explain which layers each of the three LLM wiki operations reads and writes.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: workflow\n**sim-id:** llm-wiki-operations<br/>\n**Library:** Mermaid<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Understand<br/>\n**Bloom Verb:** explain<br/>\n**Learning Objective:** The learner will explain which layers each of the three LLM wiki operations reads and writes.\n\n**Prerequisites:** raw source, wiki, wiki schema, ingest, query, lint, index file, log file (section above).\n\n**Evidence of Mastery:** For each operation the learner predicts what it reads and writes before the path is shown. A prediction is correct when it matches the table. Mastery is 3 of 3.\n\n**Misconceptions:** (1) Ingest edits the raw source. (2) A query never changes the wiki.\n\n**Instructional Rationale:** Predicting the data flow of each operation shows whether the learner knows the role of each layer.\n\n**Content:**\n\nLayers: Raw sources; Wiki pages (including index and log); Schema file.\n\n| Operation | Reads | Writes | Explanation shown |\n|---|---|---|---|\n| Ingest | Schema, new raw source, affected wiki pages | Wiki pages, index, log | The source is read and never changed |\n| Query | Schema, index, relevant wiki pages | Optionally a new wiki page | A useful answer can be saved back |\n| Lint | Schema, wiki pages | Fixes or a report on wiki pages, log | Looks for contradictions, stale claims, orphans and missing links |\n\n**Provenance:** The pattern described by Karpathy in April 2026, as summarized in this chapter.\n\n**Rules:** No operation writes to raw sources or to the schema.\n\n**Learner Activity:**\n\n1. The learner selects an operation and picks what it reads and writes.\n2. The diagram shows the actual path.\n3. The learner selects any layer to read what it holds.\n\n**Feedback:** One attempt per operation, with the explanation. Score \"n of 3\".\n\n**Starting State:** The three layers with \"Which of these may the model never change?\"\n\n**Chapter Anchors:** Three layers and three operations; raw sources are immutable."
+}

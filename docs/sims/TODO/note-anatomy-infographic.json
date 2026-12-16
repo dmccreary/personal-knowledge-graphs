@@ -1,0 +1,15 @@
+{
+  "sim_id": "note-anatomy-infographic",
+  "diagram_name": "Note Anatomy Infographic",
+  "chapter_number": 1,
+  "chapter_title": "Foundations of Personal Knowledge Management",
+  "chapter_dir": "01-foundations-of-pkm",
+  "chapter_rel_dir": "chapters/01-foundations-of-pkm",
+  "library": "html",
+  "bloom_level": "Understand",
+  "bloom_verb": "explain",
+  "learning_objective": "The learner will explain what each of the four parts of a note contributes to finding and understanding it later, by predicting what is lost when a part is removed.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: infographic\n**sim-id:** note-anatomy-infographic<br/>\n**Library:** html<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Understand<br/>\n**Bloom Verb:** explain<br/>\n**Learning Objective:** The learner will explain what each of the four parts of a note contributes to finding and understanding it later, by predicting what is lost when a part is removed.\n\n**Prerequisites:** note, title, body, source, connection, retrieval of a note (section \"Notes and Note-Taking\").\n\n**Evidence of Mastery:** For each of four removals, the learner picks the consequence before it is revealed. A pick is correct when it matches the table. Mastery is 3 of 4.\n\n**Misconceptions:** A note's value is all in its body text.\n\n**Instructional Rationale:** Predicting the effect of removing a part makes the learner state its purpose.\n\n**Content:**\n\nThe sample note: Title \"Reporting queries lock the orders table\". Body \"Nightly report takes a table lock at 02:00; order API times out.\" Source \"Incident review, 9 June\". Connections \"Order API; Reporting job\".\n\n| Part removed | Correct consequence | Why (shown as feedback) |\n|---|---|---|\n| Title | You cannot recognize the note in a list of results | The title is what you scan |\n| Body | You know a problem exists but not what happens | The body carries the content |\n| Source | You cannot check the claim | The source lets you go back to the evidence |\n| Connections | Looking at the Order API will not lead you here | Links are a route back to the note |\n\nThe learner chooses from the same four consequences for every removal.\n\n**Provenance:** The sample note is from this chapter and is illustrative.\n\n**Rules:** Removals are asked in table order. One attempt each.\n\n**Learner Activity:**\n\n1. The learner selects any part of the sample note to read what it does.\n2. The sim removes one part; the learner picks the consequence.\n3. The sim shows the result and restores the note.\n\n**Feedback:** Correct: \"Right: \" plus the reason. Incorrect: the correct consequence plus the reason. Final count \"Correct: n of 4\".\n\n**Starting State:** The complete sample note, with the question \"Which part would you miss most?\"\n\n**Chapter Anchors:** A useful note usually has a title, a body, a source and connections."
+}

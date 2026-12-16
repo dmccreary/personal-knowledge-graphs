@@ -1,0 +1,91 @@
+{
+  "title": "Link and Block Structure Explorer",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Predict which notes change what they display after an edit to a source block, for a transclusion, a plain copy and a wiki link.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/link-block-structure-explorer/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Wiki links, block references and transclusion",
+    "learningObjectives": [
+      "The learner will infer what each note displays after an edit to a source block, for wiki links, block references, transclusions and copies."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "infer",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Wiki link, block, block reference and transclusion, from Chapter 7."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 712
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict the effect of an edit, then compare displayed and stored text",
+    "keyQuestions": [
+      "Does this note store the text or a reference to it?",
+      "What does the reader see, as opposed to what is saved?"
+    ],
+    "commonMisconceptions": [
+      "A block reference copies the text",
+      "A link shows the target's content"
+    ],
+    "assessmentOpportunities": [
+      "The source sentence gets a typo fix. Which notes show the fix?",
+      "The source note is deleted. What does the copy show?",
+      "Does a wiki link show the target's content?",
+      "Why does renaming change Note C but not Note A's displayed text?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Note A",
+      "type": "Note C and None buttons",
+      "description": "Note B"
+    },
+    {
+      "name": "Check",
+      "type": "button",
+      "description": "compares your marks with the result. One check per edit."
+    },
+    {
+      "name": "Show stored text",
+      "type": "checkbox",
+      "description": "checkbox that switches each note between what it displays and what it stores."
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next edit."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round."
+    }
+  ],
+  "chapter": "07-links-blocks-properties",
+  "completion_status": "built"
+}

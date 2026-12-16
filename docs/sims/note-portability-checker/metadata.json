@@ -1,0 +1,86 @@
+{
+  "title": "Note Portability Checker",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Judge whether each of eight features of a note survives, partly survives or is lost when the note moves to a plain Markdown editor.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/note-portability-checker/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Portability of notes in open formats",
+    "learningObjectives": [
+      "The learner will judge whether each of eight features of a note survives a move to a plain Markdown editor fully, partly or not at all."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Plain text, Markdown, extensions, frontmatter, attachments and open formats, from Chapter 6."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 652
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict a rating for each feature, then compare it with what the receiving editor shows",
+    "keyQuestions": [
+      "Is this core Markdown or an extension?",
+      "Is the content kept, the behavior, or both?"
+    ],
+    "commonMisconceptions": [
+      "If the file opens, nothing was lost",
+      "Every Markdown feature is standard"
+    ],
+    "assessmentOpportunities": [
+      "A table written in core Markdown syntax.",
+      "A block reference to a paragraph in another note.",
+      "An image stored on a server that has shut down.",
+      "Why is frontmatter rated Partly and not Survives?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Survives",
+      "type": "rate the feature. The choice is final.",
+      "description": "Partly and Lost buttons"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next feature."
+    },
+    {
+      "name": "Show definitions",
+      "type": "button",
+      "description": "on a narrow screen the rating definitions move behind this button."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round. Previous missed and Next missed review your misses on the results screen."
+    }
+  ],
+  "chapter": "06-open-formats-storage",
+  "completion_status": "built"
+}

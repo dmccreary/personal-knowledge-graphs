@@ -1,0 +1,15 @@
+{
+  "sim_id": "link-block-structure-explorer",
+  "diagram_name": "Link and Block Structure Explorer",
+  "chapter_number": 7,
+  "chapter_title": "Links, Blocks, Properties and Canvases",
+  "chapter_dir": "07-links-blocks-properties",
+  "chapter_rel_dir": "chapters/07-links-blocks-properties",
+  "library": "p5.js",
+  "bloom_level": "Understand",
+  "bloom_verb": "infer",
+  "learning_objective": "The learner will infer what each note displays after an edit to a source block, for wiki links, block references, transclusions and copies.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** link-block-structure-explorer<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Understand<br/>\n**Bloom Verb:** infer<br/>\n**Learning Objective:** The learner will infer what each note displays after an edit to a source block, for wiki links, block references, transclusions and copies.\n\n**Prerequisites:** wiki link, block, block reference, transclusion (sections above).\n\n**Evidence of Mastery:** For four edits the learner predicts which of three notes change what they display. A prediction is correct when the selected set matches the table. Mastery is 3 of 4.\n\n**Misconceptions:** (1) A block reference copies the text. (2) A link shows the target's content.\n\n**Instructional Rationale:** Predicting the effect of an edit reveals whether the learner knows what is stored in each note.\n\n**Content:**\n\nSource note \"Database rules\" holds block R: \"Reports must not run on the primary database.\"\nNote A contains a transclusion of R. Note B contains a plain copy of R's sentence. Note C contains a wiki link to \"Database rules\".\n\n| # | Edit | Notes whose displayed text changes | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | Change \"must not\" to \"should not\" in R | A | Only the transclusion reads the source |\n| 2 | Delete block R | A | The transclusion loses its content; the copy and link are unaffected |\n| 3 | Add a second rule below R | none | Only block R is transcluded, and a link shows only the title |\n| 4 | Rename the note to \"Data platform rules\" in a tool that updates links on rename | C | The link's visible title changes; A shows the same block text |\n\n**Provenance:** Synthetic notes; labeled \"illustrative\". Behavior follows the definitions in this chapter.\n\n**Rules:** Displayed text means what a reader sees in the note, not the stored source. The tool updates links on rename.\n\n**Learner Activity:**\n\n1. The learner reads the three notes and the source.\n2. The learner predicts which notes change, then applies the edit.\n3. The learner can reveal the stored text of each note to see why.\n\n**Feedback:** One attempt per edit. Correct or incorrect with the reason. Score \"n of 4\".\n\n**Starting State:** The source and three notes, with the question \"Which of these three actually holds the sentence?\"\n\n**Chapter Anchors:** Transclusion displays content by reference; a copy does not update."
+}

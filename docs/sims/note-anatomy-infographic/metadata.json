@@ -1,0 +1,90 @@
+{
+  "title": "Note Anatomy Infographic",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Explain what the title, body, source and connections of a note each contribute, by predicting what is lost when each part is removed.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/note-anatomy-infographic/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The four parts of a useful note",
+    "learningObjectives": [
+      "The learner will explain what each of the four parts of a note contributes to finding and understanding it later, by predicting what is lost when a part is removed."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Note, title, body, source, connection and retrieval of a note, from the section \"Notes and Note-Taking\" in Chapter 1."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "html",
+    "version": "HTML5",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 500
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict the consequence of removing each part of a note, then compare the prediction with the reason",
+    "keyQuestions": [
+      "Which part would you miss most?",
+      "How will you find this note again, and how will you know whether to trust it?"
+    ],
+    "commonMisconceptions": [
+      "A note's value is all in its body text"
+    ],
+    "assessmentOpportunities": [
+      "A note has a body and a source but no title. What happens when it appears in a list of search results?",
+      "Why does a source matter if the body is already correct?",
+      "You are reading the note about the Order API. How could you arrive at this note?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Note parts",
+      "type": "click",
+      "description": "click a part to read what it does. Available before the removals and after the score."
+    },
+    {
+      "name": "Start the removals",
+      "type": "button",
+      "description": "removes the title first and shows the four consequences."
+    },
+    {
+      "name": "Consequence buttons",
+      "type": "button",
+      "description": "pick what you lose when the part is gone. One attempt each."
+    },
+    {
+      "name": "Next removal and See my score",
+      "type": "button",
+      "description": "restore the note and move on."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "restores the note and clears your answers."
+    }
+  ],
+  "chapter": "01-foundations-of-pkm",
+  "completion_status": "built",
+  "canvasHeight": 500
+}

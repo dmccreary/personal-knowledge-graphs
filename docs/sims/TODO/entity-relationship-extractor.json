@@ -1,0 +1,15 @@
+{
+  "sim_id": "entity-relationship-extractor",
+  "diagram_name": "Entity and Relationship Extractor",
+  "chapter_number": 3,
+  "chapter_title": "Graph Foundations for Linked Notes",
+  "chapter_dir": "03-graph-foundations",
+  "chapter_rel_dir": "chapters/03-graph-foundations",
+  "library": "p5.js",
+  "bloom_level": "Apply",
+  "bloom_verb": "use",
+  "learning_objective": "The learner will use the entity, attribute and relationship distinctions to label each highlighted phrase in two meeting sentences correctly.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** entity-relationship-extractor<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Apply<br/>\n**Bloom Verb:** use<br/>\n**Learning Objective:** The learner will use the entity, attribute and relationship distinctions to label each highlighted phrase in two meeting sentences correctly.\n\n**Prerequisites:** entity, relationship, attribute, entity type (sections above).\n\n**Evidence of Mastery:** The learner labels eight phrases as Entity, Relationship or Attribute. A label is correct when it matches the table. Mastery is 7 of 8.\n\n**Misconceptions:** (1) Every noun is an entity. (2) An attribute and a relationship are interchangeable.\n\n**Instructional Rationale:** Labeling phrases in running text is the step a learner must perform when turning notes into a graph.\n\n**Content:**\n\nSentence 1: \"Ana Silva manages the platform team, which was formed in 2025.\"\nSentence 2: \"The read replica copies the orders table nightly and runs in the Dublin region.\"\n\n| # | Phrase | Label | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | Ana Silva | Entity | A distinct person you would keep a note about |\n| 2 | manages | Relationship | Connects two entities |\n| 3 | platform team | Entity | A distinct group with facts of its own |\n| 4 | formed in 2025 | Attribute | A value that describes the team |\n| 5 | read replica | Entity | A distinct system |\n| 6 | copies | Relationship | Connects the replica to the table |\n| 7 | nightly | Attribute | Describes the copying relationship |\n| 8 | Dublin region | Attribute | A value here; it would become an entity if you asked questions that start from regions |\n\n**Provenance:** Illustrative sentences written for this chapter.\n\n**Rules:** Phrases are offered in order. One attempt each. Item 8 also accepts Entity, with the same explanation.\n\n**Learner Activity:**\n\n1. The learner reads a sentence with one phrase highlighted and chooses a label.\n2. The sim explains and adds the phrase to a small graph as a vertex, edge or property.\n3. After eight phrases the learner sees the finished graph.\n\n**Feedback:** Correct: \"Yes: \" plus the reason. Incorrect: the label and the reason. Final score \"n of 8\".\n\n**Starting State:** Sentence 1 with \"Ana Silva\" highlighted and the question \"Thing, link or detail?\"\n\n**Chapter Anchors:** An attribute's value is just a value; a relationship connects two entities."
+}

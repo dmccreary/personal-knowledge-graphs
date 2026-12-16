@@ -1,0 +1,15 @@
+{
+  "sim_id": "pilot-return-calculator",
+  "diagram_name": "Pilot Return Calculator",
+  "chapter_number": 18,
+  "chapter_title": "Knowledge Management Programs and Change",
+  "chapter_dir": "18-km-programs-change",
+  "chapter_rel_dir": "chapters/18-km-programs-change",
+  "library": "p5.js",
+  "bloom_level": "Evaluate",
+  "bloom_verb": "assess",
+  "learning_objective": "The learner will assess how sensitive a pilot's return on investment is to its assumptions, by finding the smallest weekly time saving at which the return is not negative.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** pilot-return-calculator<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Evaluate<br/>\n**Bloom Verb:** assess<br/>\n**Learning Objective:** The learner will assess how sensitive a pilot's return on investment is to its assumptions, by finding the smallest weekly time saving at which the return is not negative.\n\n**Prerequisites:** business value, return on investment (section above).\n\n**Evidence of Mastery:** The learner enters the break-even minutes per week. Correct is 23 minutes (the smallest whole number with benefit >= cost in the default case). Then the learner selects which assumption the organization should measure first.\n\n**Misconceptions:** (1) A positive ROI estimate is a result. (2) All assumptions matter equally.\n\n**Instructional Rationale:** Finding the break-even point forces the learner to judge how much the conclusion depends on one estimate.\n\n**Content:**\n\n| Quantity | Min | Max | Step | Default | Unit |\n|---|---|---|---|---|---|\n| People | 10 | 200 | 10 | 50 | people |\n| Time saved per person per week | 0 | 60 | 1 | 30 | minutes |\n| Working weeks | 40 | 50 | 1 | 46 | weeks |\n| Cost per hour | 30 | 150 | 5 | 70 | currency units |\n| Annual cost | 10000 | 200000 | 5000 | 60000 | currency units |\n\nSecond question choices: \"Time saved per week\" (correct: least known and decisive), \"Number of people\", \"Working weeks\".\n\n**Provenance:** All values illustrative and labeled so.\n\n**Rules:** Benefit = people x minutes/60 x weeks x cost per hour. ROI = (benefit - cost) / cost. With defaults, one minute is worth 2683.33, so 22 minutes gives 59033, which is below 60000, and 23 gives 61717.\n\n**Learner Activity:**\n\n1. The learner explores the quantities and watches benefit and ROI.\n2. The learner resets to defaults and enters the break-even minutes.\n3. The learner picks what to measure first.\n\n**Feedback:** Two attempts for the break-even, then the calculation is shown. One attempt for the second question, with the reason.\n\n**Starting State:** Defaults showing ROI of about 34 percent and \"How wrong can the time saving be?\"\n\n**Chapter Anchors:** 50 people, 30 minutes, 46 weeks, 70 per hour, 60,000 cost, 80,500 benefit, about 34 percent."
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- microsim-scaffold-stub -->
+    <title>LLM Wiki Operations</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            color: #212529;
+        }
+        #container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        h1 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #1a3a6c;
+        }
+        .placeholder {
+            border: 2px dashed #adb5bd;
+            border-radius: 8px;
+            padding: 40px 20px;
+            text-align: center;
+            color: #6c757d;
+            margin: 20px 0;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .placeholder .badge {
+            display: inline-block;
+            background: #ffc107;
+            color: #212529;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .placeholder h2 {
+            font-size: 18px;
+            color: #495057;
+            margin-bottom: 8px;
+        }
+        .placeholder p {
+            font-size: 14px;
+            max-width: 480px;
+        }
+        .meta {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #6c757d;
+            border-top: 1px solid #dee2e6;
+            padding-top: 12px;
+        }
+        .meta strong { color: #495057; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>LLM Wiki Operations</h1>
+        <div class="placeholder">
+            <span class="badge">SCAFFOLD</span>
+            <h2>MicroSim Not Yet Implemented</h2>
+            <p>This MicroSim has been scaffolded from its specification but the
+            interactive content has not been built yet. See the chapter source
+            and the <code>index.md</code> in this directory for the full spec.</p>
+        </div>
+        <div class="meta">
+            <p><strong>Sim ID:</strong> llm-wiki-operations</p>
+            <p><strong>Library:</strong> Mermaid</p>
+            <p><strong>Bloom Level:</strong> Understand</p>
+            <p><strong>Learning Objective:</strong> The learner will explain which layers each of the three LLM wiki operations reads and writes.</p>
+        </div>
+    </div>
+
+    <!--
+    SPECIFICATION (from chapter index.md):
+
+    Type: workflow
+    **sim-id:** llm-wiki-operations<br/>
+    **Library:** Mermaid<br/>
+    **Status:** Specified<br/>
+    **Bloom Level:** Understand<br/>
+    **Bloom Verb:** explain<br/>
+    **Learning Objective:** The learner will explain which layers each of the three LLM wiki operations reads and writes.
+    
+    **Prerequisites:** raw source, wiki, wiki schema, ingest, query, lint, index file, log file (section above).
+    
+    **Evidence of Mastery:** For each operation the learner predicts what it reads and writes before the path is shown. A prediction is correct when it matches the table. Mastery is 3 of 3.
+    
+    **Misconceptions:** (1) Ingest edits the raw source. (2) A query never changes the wiki.
+    
+    **Instructional Rationale:** Predicting the data flow of each operation shows whether the learner knows the role of each layer.
+    
+    **Content:**
+    
+    Layers: Raw sources; Wiki pages (including index and log); Schema file.
+    
+    | Operation | Reads | Writes | Explanation shown |
+    |---|---|---|---|
+    | Ingest | Schema, new raw source, affected wiki pages | Wiki pages, index, log | The source is read and never changed |
+    | Query | Schema, index, relevant wiki pages | Optionally a new wiki page | A useful answer can be saved back |
+    | Lint | Schema, wiki pages | Fixes or a report on wiki pages, log | Looks for contradictions, stale claims, orphans and missing links |
+    
+    **Provenance:** The pattern described by Karpathy in April 2026, as summarized in this chapter.
+    
+    **Rules:** No operation writes to raw sources or to the schema.
+    
+    **Learner Activity:**
+    
+    1. The learner selects an operation and picks what it reads and writes.
+    2. The diagram shows the actual path.
+    3. The learner selects any layer to read what it holds.
+    
+    **Feedback:** One attempt per operation, with the explanation. Score "n of 3".
+    
+    **Starting State:** The three layers with "Which of these may the model never change?"
+    
+    **Chapter Anchors:** Three layers and three operations; raw sources are immutable.
+    -->
+</body>
+</html>

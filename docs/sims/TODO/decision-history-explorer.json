@@ -1,0 +1,15 @@
+{
+  "sim_id": "decision-history-explorer",
+  "diagram_name": "Decision History Explorer",
+  "chapter_number": 15,
+  "chapter_title": "Decision Records, Decision History and Decision Prediction",
+  "chapter_dir": "15-decision-records",
+  "chapter_rel_dir": "chapters/15-decision-records",
+  "library": "vis-network",
+  "bloom_level": "Analyze",
+  "bloom_verb": "examine",
+  "learning_objective": "The learner will examine a six-decision history and identify which accepted decisions need review after one of their foundations is superseded.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: graph-model\n**sim-id:** decision-history-explorer<br/>\n**Library:** vis-network<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Analyze<br/>\n**Bloom Verb:** examine<br/>\n**Learning Objective:** The learner will examine a six-decision history and identify which accepted decisions need review after one of their foundations is superseded.\n\n**Prerequisites:** decision record, decision history, supersedes, based_on, status (sections above).\n\n**Evidence of Mastery:** For three scenarios the learner selects the decisions needing review. A selection is correct when it equals the table. Mastery is 3 of 3 within two attempts.\n\n**Misconceptions:** (1) Only direct dependents need review. (2) A superseded decision should be deleted.\n\n**Instructional Rationale:** Tracing dependencies through a chain requires analyzing the structure of the history.\n\n**Content:**\n\n| Id | Decision | Status | Based on |\n|---|---|---|---|\n| D1 | Keep all data in the EU | accepted | none |\n| D2 | Reject vendor B | accepted | D1 |\n| D3 | Choose vendor A | accepted | D2 |\n| D4 | Run reports on a replica | accepted | none |\n| D5 | Move finance export to the replica | accepted | D4 |\n| D6 | Build export dashboard | proposed | D5 |\n\n| Scenario | Superseded decision | Accepted decisions needing review | Why |\n|---|---|---|---|\n| 1 | D1 | D2, D3 | D2 rests on D1 and D3 rests on D2 |\n| 2 | D4 | D5 | D6 depends on it but is only proposed |\n| 3 | D2 | D3 | D1 is upstream and unaffected |\n\n**Provenance:** Synthetic decisions; labeled \"illustrative\".\n\n**Rules:** A decision needs review when it is accepted and reaches the superseded one by one or more based_on links.\n\n**Learner Activity:**\n\n1. The learner reads records by selecting them.\n2. For each scenario the learner selects the decisions to review.\n3. The sim traces the based_on chains.\n\n**Feedback:** Two attempts. Hint after a miss: \"Follow based_on more than one step, and check status.\" Then the answer and reason.\n\n**Starting State:** The history with scenario 1 and \"The EU rule has changed. What else must we reopen?\"\n\n**Chapter Anchors:** Superseding keeps the old record; status changes to superseded."
+}

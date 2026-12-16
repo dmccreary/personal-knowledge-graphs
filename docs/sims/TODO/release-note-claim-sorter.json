@@ -1,0 +1,15 @@
+{
+  "sim_id": "release-note-claim-sorter",
+  "diagram_name": "Release Note Claim Sorter",
+  "chapter_number": 8,
+  "chapter_title": "Obsidian, Roam Research, Notion and Tool Releases",
+  "chapter_dir": "08-obsidian-roam-notion",
+  "chapter_rel_dir": "chapters/08-obsidian-roam-notion",
+  "library": "p5.js",
+  "bloom_level": "Analyze",
+  "bloom_verb": "differentiate",
+  "learning_objective": "The learner will differentiate statements in release announcements as feature, claim or plan, getting at least six of eight correct.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** release-note-claim-sorter<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Analyze<br/>\n**Bloom Verb:** differentiate<br/>\n**Learning Objective:** The learner will differentiate statements in release announcements as feature, claim or plan, getting at least six of eight correct.\n\n**Prerequisites:** release note, feature, claim, plan (section \"Release Notes, Changelogs and Early Access\").\n\n**Template:** https://github.com/dmccreary/unicorns/tree/main/docs/sims/claim-verification-tree\n\n**Evidence of Mastery:** The learner sorts eight sentences. Correct answers are in the table. Mastery is 6 of 8 on first attempt.\n\n**Misconceptions:** (1) Anything printed by the vendor is a fact about performance. (2) \"Coming soon\" describes a current feature.\n\n**Instructional Rationale:** Breaking an announcement into statements of different kinds is the analysis a reader must perform.\n\n**Content:**\n\n| # | Statement | Kind | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | Version 1.14 adds a kanban view to Bases | Feature | A specific capability in a named version |\n| 2 | The new harness is our most reliable yet | Claim | A judgment with no measurement shown |\n| 3 | Remote agent access is coming soon | Plan | It does not exist yet |\n| 4 | Tags can now be renamed | Feature | Checkable in the product |\n| 5 | Results match leading models at about 90 percent lower cost | Claim | The vendor's own benchmark |\n| 6 | Bring-your-own AI will open to more customers later | Plan | A future intention |\n| 7 | Startup is now dramatically faster | Claim | No figure or test is given |\n| 8 | Admins can revoke a connection | Feature | A control you can try |\n\n**Provenance:** Statements 1, 4, 5 and 8 paraphrase items reported in this chapter or its source pages; statements 2, 3, 6 and 7 are illustrative wording and are labeled as such.\n\n**Rules:** One attempt per statement; order shuffled.\n\n**Learner Activity:**\n\n1. The learner reads a statement and picks Feature, Claim or Plan.\n2. The sim explains and, for claims, asks what evidence would test it (not scored).\n3. A summary lists the sentences the learner treated as facts that were claims.\n\n**Feedback:** Correct or incorrect with the reason. Score \"n of 8\".\n\n**Starting State:** The first statement with \"What does this sentence let you conclude?\"\n\n**Chapter Anchors:** The three kinds are feature, claim and plan."
+}

@@ -8,13 +8,15 @@ consistency.
 
 ## Identity
 
-- **Name:** Zettel (rhymes with "kettle"; short for *Zettelkasten*, the German
-  for "slip box", the card-based note system behind the modern "second brain")
+- **Name:** Zettel
 - **Species:** Owl
 - **Subject:** Personal knowledge graphs: linked notes, graph queries, AI
   agents over notes, evidence about practice, and enterprise integration
 - **Catchphrase:** "Whooo's linked to whom?"
 - **Pronouns:** Zettel has no gender. Always write "Zettel" or *they/them*.
+- **About the name:** rhymes with "kettle" and is short for *Zettelkasten*,
+  German for "slip box", a card-based note system that inspired many
+  linked-note tools
 
 ## Visual Description
 

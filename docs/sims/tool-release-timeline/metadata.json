@@ -1,0 +1,23 @@
+{
+  "title": "Tool Release Timeline",
+  "description": "The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.",
+  "creator": "Personal Knowledge Graphs",
+  "author": "Dan McCreary",
+  "date": "2026-12-15",
+  "subject": [
+    "Personal Knowledge Graphs"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "tool-release-timeline",
+  "library": "vis-timeline",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "examine",
+  "completion_status": "scaffold",
+  "chapter_number": 8,
+  "chapter_title": "Obsidian, Roam Research, Notion and Tool Releases",
+  "chapter_dir": "08-obsidian-roam-notion",
+  "chapter_rel_dir": "chapters/08-obsidian-roam-notion"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "LLM Wiki Operations",
+  "description": "The learner will explain which layers each of the three LLM wiki operations reads and writes.",
+  "creator": "Personal Knowledge Graphs",
+  "author": "Dan McCreary",
+  "date": "2026-12-15",
+  "subject": [
+    "Personal Knowledge Graphs"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "llm-wiki-operations",
+  "library": "Mermaid",
+  "bloomLevel": "Understand",
+  "bloomVerb": "explain",
+  "completion_status": "scaffold",
+  "chapter_number": 13,
+  "chapter_title": "Agent Access, the LLM Wiki and Agent Memory",
+  "chapter_dir": "13-agent-access-llm-wiki",
+  "chapter_rel_dir": "chapters/13-agent-access-llm-wiki"
+}

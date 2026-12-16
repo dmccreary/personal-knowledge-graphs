@@ -1,0 +1,82 @@
+{
+  "title": "Release Note Claim Sorter",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Sort eight sentences from software announcements into features you can check, claims made by the vendor, and plans that do not exist yet.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/release-note-claim-sorter/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Reading release notes",
+    "learningObjectives": [
+      "The learner will differentiate statements in release announcements as feature, claim or plan, getting at least six of eight correct."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "differentiate",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Release note, feature, claim and plan, from the section \"Release Notes, Changelogs and Early Access\" in Chapter 8."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 632
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Classify each statement, commit an answer, then name the evidence that would test a claim",
+    "keyQuestions": [
+      "Can I try this in the product today?",
+      "Who measured this, and how?",
+      "Does this exist yet?"
+    ],
+    "commonMisconceptions": [
+      "Anything printed by the vendor is a fact about performance",
+      "\"Coming soon\" describes a current feature"
+    ],
+    "assessmentOpportunities": [
+      "\"Version 2.3 adds offline mode.\"",
+      "\"Our search is the most accurate on the market.\"",
+      "\"Team spaces are on the roadmap for next year.\"",
+      "What evidence would test \"Startup is now dramatically faster\"?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Feature",
+      "type": "sort the statement. The choice is final.",
+      "description": "Claim and Plan buttons"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next statement."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round in a new order. Previous missed and Next missed review your misses on the results screen."
+    }
+  ],
+  "chapter": "08-obsidian-roam-notion",
+  "completion_status": "built"
+}

@@ -1,0 +1,15 @@
+{
+  "sim_id": "private-to-shared-merge",
+  "diagram_name": "Private to Shared Merge Simulator",
+  "chapter_number": 19,
+  "chapter_title": "Enterprise Integration of Personal Knowledge Graphs",
+  "chapter_dir": "19-enterprise-integration",
+  "chapter_rel_dir": "chapters/19-enterprise-integration",
+  "library": "vis-network",
+  "bloom_level": "Evaluate",
+  "bloom_verb": "judge",
+  "learning_objective": "The learner will judge the right action for each of five links when a private note is published to a shared graph.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: graph-model\n**sim-id:** private-to-shared-merge<br/>\n**Library:** vis-network<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Evaluate<br/>\n**Bloom Verb:** judge<br/>\n**Learning Objective:** The learner will judge the right action for each of five links when a private note is published to a shared graph.\n\n**Prerequisites:** canonical entity, merge problem, private and shared notes (sections above).\n\n**Evidence of Mastery:** For each link the learner chooses an action. An action is correct when it matches the table. Mastery is 4 of 5.\n\n**Misconceptions:** (1) Publishing should bring along every linked note. (2) A removed page cannot leak anything through its title.\n\n**Instructional Rationale:** Judging each link against privacy and meaning exposes the trade-off that bulk copying hides.\n\n**Content:**\n\nThe private note \"Fix for report timeouts\" links to five notes.\n\nActions: \"Link to shared entity\", \"Publish the target too\", \"Replace with a short definition\", \"Remove the link\".\n\n| Link target | Facts about the target | Correct action | Why (shown as feedback) |\n|---|---|---|---|\n| Read replica | A canonical shared entry exists | Link to shared entity | No need to copy |\n| Sam | Three Sams in the directory; this is Sam Rivera | Link to shared entity | Resolve to the right identifier |\n| month close | Private note; a two-line neutral definition would do; it links to six private notes | Replace with a short definition | Keeps the meaning without dragging links |\n| Timeout runbook | Private note written for the team, no private links | Publish the target too | Readers need it and it is safe |\n| my doubts about vendor tooling | Private opinion | Remove the link | The title alone discloses it |\n\n**Provenance:** Synthetic notes; labeled \"illustrative\".\n\n**Rules:** One action per link. Publishing a target adds its links to the graph shown, so the learner sees what would follow.\n\n**Learner Activity:**\n\n1. The learner reads each target's facts.\n2. The learner chooses an action.\n3. The sim shows the shared graph that results, marking broken links and disclosures.\n\n**Feedback:** One attempt per link with the reason, then a \"Publish preview\" listing what will leave. Score \"n of 5\".\n\n**Starting State:** The private graph with \"What will your team see when you press publish?\"\n\n**Chapter Anchors:** Copying text alone breaks links; copying everything drags in private material."
+}

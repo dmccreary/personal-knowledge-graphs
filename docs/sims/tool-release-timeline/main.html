@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- microsim-scaffold-stub -->
+    <title>Tool Release Timeline</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f8f9fa;
+            color: #212529;
+        }
+        #container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        h1 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #1a3a6c;
+        }
+        .placeholder {
+            border: 2px dashed #adb5bd;
+            border-radius: 8px;
+            padding: 40px 20px;
+            text-align: center;
+            color: #6c757d;
+            margin: 20px 0;
+            min-height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .placeholder .badge {
+            display: inline-block;
+            background: #ffc107;
+            color: #212529;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .placeholder h2 {
+            font-size: 18px;
+            color: #495057;
+            margin-bottom: 8px;
+        }
+        .placeholder p {
+            font-size: 14px;
+            max-width: 480px;
+        }
+        .meta {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #6c757d;
+            border-top: 1px solid #dee2e6;
+            padding-top: 12px;
+        }
+        .meta strong { color: #495057; }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Tool Release Timeline</h1>
+        <div class="placeholder">
+            <span class="badge">SCAFFOLD</span>
+            <h2>MicroSim Not Yet Implemented</h2>
+            <p>This MicroSim has been scaffolded from its specification but the
+            interactive content has not been built yet. See the chapter source
+            and the <code>index.md</code> in this directory for the full spec.</p>
+        </div>
+        <div class="meta">
+            <p><strong>Sim ID:</strong> tool-release-timeline</p>
+            <p><strong>Library:</strong> vis-timeline</p>
+            <p><strong>Bloom Level:</strong> Analyze</p>
+            <p><strong>Learning Objective:</strong> The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.</p>
+        </div>
+    </div>
+
+    <!--
+    SPECIFICATION (from chapter index.md):
+
+    Type: timeline
+    **sim-id:** tool-release-timeline<br/>
+    **Library:** vis-timeline<br/>
+    **Status:** Specified<br/>
+    **Bloom Level:** Analyze<br/>
+    **Bloom Verb:** examine<br/>
+    **Learning Objective:** The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.
+    
+    **Prerequisites:** release note, early access release, source grade (this chapter).
+    
+    **Evidence of Mastery:** For three prompts the learner selects all matching events. A selection is correct when it equals the set marked in the table. Mastery is 3 of 3 within two attempts each.
+    
+    **Misconceptions:** All items on a changelog are equally available and equally well sourced.
+    
+    **Instructional Rationale:** Selecting events by property requires relating dates, status and source across tools.
+    
+    **Content:**
+    
+    | Date | Tool | Event text | Early access | Secondary source | Agent access |
+    |---|---|---|---|---|---|
+    | 2026-07-28 | Roam | Roam announces agent connection (MCP) | no | yes | yes |
+    | 2026-09-15 | Notion | Notion 3.7: skills library and agent SDK beta | no | no | yes |
+    | 2026-10-05 | Obsidian | 1.14: kanban view for Bases | no | no | no |
+    | 2026-10-13 | Notion | 3.8: outside connections and column permissions | no | no | yes |
+    | 2026-11-02 | Obsidian | 1.15: commands to add text under a heading | no | no | yes |
+    | 2026-12-01 | Notion | Notion Notetaker | no | no | no |
+    | 2026-12-02 | Obsidian | 1.16.0: default template and tag renaming | yes | no | no |
+    | 2026-12-09 | Obsidian | 1.16.1: reorganized menus | yes | no | no |
+    
+    Each event's detail names its source: Obsidian changelog, Notion release notes, or the Roam 'n' Around newsletter.
+    
+    **Provenance:** The Obsidian, Notion and Roam tables in this chapter.
+    
+    **Rules:** Prompts in order: "Which are early access?", "Which rest on a secondary source?", "Which opened a path for agents?"
+    
+    **Learner Activity:**
+    
+    1. The learner reveals the detail of each event.
+    2. The learner answers each prompt by selecting events.
+    3. The sim marks missed and wrong selections.
+    
+    **Feedback:** Two attempts per prompt, then the correct set is shown with "Check the status and source on each event." Score "n of 3".
+    
+    **Starting State:** All events on a timeline from July to December 2026, with the first prompt.
+    
+    **Chapter Anchors:** Dates and versions exactly as in the chapter tables; 1.16.0 and 1.16.1 are early access; Roam items are secondary.
+    -->
+</body>
+</html>

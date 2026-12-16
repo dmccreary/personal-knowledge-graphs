@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+  <title>Note Anatomy Infographic MicroSim</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif; color: #1b1b1b; background: white; }
+    #sim { background: aliceblue; border: 1px solid silver; padding: 10px 12px 12px; min-height: 500px; }
+    h1 { font-size: 22px; text-align: center; margin: 0 0 8px; }
+    #layout { display: flex; gap: 12px; align-items: flex-start; }
+    #note { flex: 1 1 52%; background: white; border: 2px solid slateblue; border-radius: 12px; padding: 10px; }
+    #panel { flex: 1 1 48%; display: flex; flex-direction: column; gap: 10px; }
+    .part { display: block; width: 100%; text-align: left; font: inherit; background: white; border: 1.5px solid gainsboro;
+      border-radius: 8px; padding: 6px 10px; margin: 0 0 8px; cursor: pointer; color: inherit; }
+    .part:last-child { margin-bottom: 0; }
+    .part:hover, .part:focus-visible { border-color: steelblue; background: ghostwhite; outline: none; }
+    .part.selected { border-color: steelblue; background: lightcyan; }
+    .part .tag { display: block; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: slategray; margin-bottom: 2px; }
+    .part .val { font-size: 15px; }
+    .part.title .val { font-size: 18px; font-weight: 700; }
+    .part.links .val span { color: mediumblue; }
+    .part.removed { border: 2px dashed firebrick; background: mistyrose; cursor: default; }
+    .part.removed .val { color: firebrick; font-style: italic; font-weight: 400; font-size: 15px; }
+    .box { background: white; border: 1px solid silver; border-radius: 10px; padding: 10px 12px; font-size: 15px; line-height: 1.35; }
+    .box h2 { font-size: 16px; margin: 0 0 6px; color: midnightblue; }
+    .box p { margin: 0 0 6px; }
+    .box p:last-child { margin-bottom: 0; }
+    .box.good { background: honeydew; border: 2px solid seagreen; }
+    .box.bad { background: mistyrose; border: 2px solid firebrick; }
+    .lead { font-weight: 700; }
+    .good .lead { color: darkgreen; }
+    .bad .lead { color: firebrick; }
+    #choices { display: grid; grid-template-columns: 1fr; gap: 6px; }
+    #choices button, #controls button { font: inherit; font-size: 14px; padding: 7px 10px; border-radius: 6px; border: 1px solid #888;
+      background: #f2f2f2; cursor: pointer; text-align: left; color: #1b1b1b; }
+    #choices button:hover:not(:disabled), #controls button:hover:not(:disabled) { background: #e4e4e4; }
+    #choices button:disabled, #controls button:disabled { cursor: default; color: #999; }
+    #choices button.right { background: honeydew; border-color: seagreen; color: darkgreen; font-weight: 600; }
+    #choices button.wrong { background: mistyrose; border-color: firebrick; color: firebrick; }
+    #controls { display: flex; gap: 10px; margin-top: 10px; }
+    #controls button { flex: 1; text-align: center; height: 40px; font-size: 15px; }
+    #score { font-size: 13px; color: dimgray; text-align: right; margin-top: -2px; }
+    @media (max-width: 620px) {
+      #layout { flex-direction: column; align-items: stretch; }
+      h1 { font-size: 19px; }
+      #layout { gap: 8px; }
+      #note { padding: 8px; }
+      #panel { gap: 6px; }
+      .part { padding: 3px 8px; margin-bottom: 5px; }
+      .part .tag { display: inline; margin: 0 6px 0 0; font-size: 11px; }
+      .part .val { font-size: 14px; }
+      .part.title .val { font-size: 15px; }
+      .box { font-size: 14px; padding: 7px 10px; line-height: 1.3; }
+      .box h2 { font-size: 15px; margin-bottom: 4px; }
+      #choices { gap: 4px; }
+      #choices button { font-size: 13px; padding: 5px 8px; }
+      #controls { margin-top: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div id="sim">
+      <h1>Anatomy of a Note</h1>
+      <div id="layout">
+        <div id="note" role="group" aria-label="Sample note"></div>
+        <div id="panel">
+          <div id="info" class="box" aria-live="polite"></div>
+          <div id="choices" role="group" aria-label="Consequences"></div>
+          <div id="score"></div>
+        </div>
+      </div>
+      <div id="controls">
+        <button id="action" type="button">Start the removals</button>
+        <button id="reset" type="button">Reset</button>
+      </div>
+    </div>
+  </main>
+  <a href="./index.md">Back to Lesson Plan</a>
+  <script src="note-anatomy-infographic.js"></script>
+</body>
+</html>

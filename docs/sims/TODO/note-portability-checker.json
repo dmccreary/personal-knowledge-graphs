@@ -1,0 +1,15 @@
+{
+  "sim_id": "note-portability-checker",
+  "diagram_name": "Note Portability Checker",
+  "chapter_number": 6,
+  "chapter_title": "Open Formats and Local-First Storage",
+  "chapter_dir": "06-open-formats-storage",
+  "chapter_rel_dir": "chapters/06-open-formats-storage",
+  "library": "p5.js",
+  "bloom_level": "Evaluate",
+  "bloom_verb": "judge",
+  "learning_objective": "The learner will judge whether each of eight features of a note survives a move to a plain Markdown editor fully, partly or not at all.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** note-portability-checker<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Evaluate<br/>\n**Bloom Verb:** judge<br/>\n**Learning Objective:** The learner will judge whether each of eight features of a note survives a move to a plain Markdown editor fully, partly or not at all.\n\n**Prerequisites:** plain text, Markdown, extension, frontmatter, attachment, open format (sections above).\n\n**Evidence of Mastery:** The learner rates each of eight features. A rating is correct when it matches the table. Mastery is 6 of 8.\n\n**Misconceptions:** (1) If the file opens, nothing was lost. (2) Every Markdown feature is standard.\n\n**Instructional Rationale:** Judging features one at a time makes the learner apply the difference between keeping content and keeping behavior.\n\n**Content:**\n\nThe receiving editor reads UTF-8 text and core Markdown, shows relative images, and knows nothing about wiki links, callouts or queries.\n\n| # | Feature | Rating | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | Headings written with # | Survives | Core Markdown |\n| 2 | Paragraphs and bulleted lists | Survives | Core Markdown |\n| 3 | Frontmatter properties | Partly | The text is kept but the editor does not treat it as properties |\n| 4 | A wiki link in double brackets | Partly | The title is readable but not clickable |\n| 5 | A warning callout | Partly | Shown as an ordinary quotation |\n| 6 | An image with a relative path, copied with the note | Survives | The path still resolves |\n| 7 | An image referenced by an address on the old vendor's server, after the account closes | Lost | The file is no longer reachable |\n| 8 | A live query that lists open tasks | Lost | Only the query text remains; no list is produced |\n\n**Provenance:** Constructed from the chapter's description of core Markdown and extensions; the receiving editor is hypothetical and labeled \"illustrative\".\n\n**Rules:** Ratings are Survives, Partly or Lost. One attempt per feature.\n\n**Learner Activity:**\n\n1. The learner sees a feature in the original tool and predicts its rating.\n2. The sim shows how the receiving editor displays it.\n3. After eight features, the sim lists what would need repair.\n\n**Feedback:** Correct: \"Yes: \" plus the reason. Incorrect: the rating and the reason. Score \"n of 8\".\n\n**Starting State:** The first feature with the question \"What will the new editor show?\"\n\n**Chapter Anchors:** A tool can preserve content while discarding structure."
+}

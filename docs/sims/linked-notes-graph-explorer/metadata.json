@@ -1,0 +1,108 @@
+{
+  "title": "Linked Notes Graph Explorer",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Examine a small vault graph to find its hub, its orphan, its connected components and the notes two links from a given note.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/linked-notes-graph-explorer/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Degree, hubs, orphans and connected components",
+    "learningObjectives": [
+      "The learner will examine a small vault graph and correctly identify its hub, its orphan, its number of connected components and the neighbors two links from a given note."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Vertex, edge, neighbor, degree, orphan note, hub note and connected component, from Chapter 3."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "9.1.9",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 756
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "vis-network",
+        "version": "9.1.9",
+        "url": "https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Answer structural questions from the edges on a layout where distance is deliberately misleading",
+    "keyQuestions": [
+      "What does the line say, regardless of where the notes sit?",
+      "How many edges does it take to get from one note to another?"
+    ],
+    "commonMisconceptions": [
+      "Notes drawn near each other are related",
+      "Direction of a link matters when counting connected components"
+    ],
+    "assessmentOpportunities": [
+      "Why is Recipe: dal an orphan even though it is drawn next to the hub?",
+      "Why does direction not matter when counting components?",
+      "Why is Orders table two links from Sam?",
+      "How many components are there without Project Atlas?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Notes",
+      "type": "clicking also selects the note for your answer; for question 4 click again to remove a note.",
+      "description": "click a note to see its links and degree. During a question"
+    },
+    {
+      "name": "Start the questions",
+      "type": "button",
+      "description": "begins the four questions."
+    },
+    {
+      "name": "Components box",
+      "type": "input",
+      "description": "the number you enter for question 3."
+    },
+    {
+      "name": "Submit answer and Next question",
+      "type": "button",
+      "description": "check the current answer (two attempts each) and move on."
+    },
+    {
+      "name": "Remove Project Atlas",
+      "type": "hides the hub and colors each remaining component.",
+      "description": "after the questions"
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "starts again with the full graph."
+    },
+    {
+      "name": "Navigation buttons",
+      "type": "button",
+      "description": "pan and zoom the graph. Scrolling the page never zooms it."
+    }
+  ],
+  "chapter": "03-graph-foundations",
+  "completion_status": "built",
+  "canvasHeight": 756
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Edge Property Versus Reification",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Predict how many RDF triples and how many property-graph edges are needed as facts are added about one link, and compare the two models.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/edge-property-versus-reification/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "RDF reification and edge properties",
+    "learningObjectives": [
+      "The learner will compare how many statements RDF reification and a labeled property graph need to record facts about one link, predicting both counts as facts are added."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "compare",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Triple, reification and edge property, from Chapter 5."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 680
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Step-through prediction with concrete triples and edges shown after each check",
+    "keyQuestions": [
+      "Where does the fact attach in each model?",
+      "What does RDF have to build before it can describe a triple?"
+    ],
+    "commonMisconceptions": [
+      "Adding a date to an RDF statement takes one more triple",
+      "A property graph needs a new edge for each fact"
+    ],
+    "assessmentOpportunities": [
+      "How many triples for five facts about one link?",
+      "How many edges for five facts in a property graph?",
+      "Why does the first fact cost RDF five triples and not one?",
+      "Name one way RDF-star or named graphs change this."
+    ]
+  },
+  "controls": [
+    {
+      "name": "Triples and Edges menus",
+      "type": "select",
+      "description": "your two predictions for the totals after the next fact is added."
+    },
+    {
+      "name": "Add the fact and check",
+      "type": "button",
+      "description": "records the next fact and checks both predictions. Each prediction is checked once."
+    },
+    {
+      "name": "Next fact",
+      "type": "button",
+      "description": "moves on to the next fact; after the third it shows your score."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "returns to the bare link with no facts and a score of zero."
+    }
+  ],
+  "chapter": "05-property-graphs-queries",
+  "completion_status": "built"
+}

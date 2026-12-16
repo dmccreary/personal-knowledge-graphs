@@ -1,0 +1,86 @@
+{
+  "title": "Pilot Return Calculator",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Assess how sensitive a knowledge-management pilot's return on investment is to its assumptions by finding the break-even weekly time saving.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/pilot-return-calculator/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Return on investment for a knowledge management pilot",
+    "learningObjectives": [
+      "The learner will assess how sensitive a pilot's return on investment is to its assumptions, by finding the smallest weekly time saving at which the return is not negative."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "assess",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Business value and return on investment, from Chapter 18."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 720
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Explore a model with sliders, find its break-even point, then judge which assumption matters most",
+    "keyQuestions": [
+      "Which assumption is least known?",
+      "How far can it fall before the return turns negative?"
+    ],
+    "commonMisconceptions": [
+      "A positive ROI estimate is a result",
+      "All assumptions matter equally"
+    ],
+    "assessmentOpportunities": [
+      "With the defaults and 25 minutes, is the return positive?",
+      "What is one minute per person per week worth with the defaults?",
+      "Why measure time saved before headcount?",
+      "Is a +34% estimate a result?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Five sliders",
+      "type": "minutes saved per person per week",
+      "description": "set the number of people"
+    },
+    {
+      "name": "Reset to defaults",
+      "type": "button",
+      "description": "returns every slider to its default value."
+    },
+    {
+      "name": "Minutes box and Check break-even",
+      "type": "input",
+      "description": "enter the break-even minutes. Two tries; then the calculation is shown."
+    },
+    {
+      "name": "Three assumption buttons",
+      "type": "button",
+      "description": "choose what to measure first. One try."
+    }
+  ],
+  "chapter": "18-km-programs-change",
+  "completion_status": "built"
+}

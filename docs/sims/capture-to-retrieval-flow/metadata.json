@@ -1,0 +1,23 @@
+{
+  "title": "Capture to Retrieval Flow",
+  "description": "The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures.",
+  "creator": "Personal Knowledge Graphs",
+  "author": "Dan McCreary",
+  "date": "2026-12-15",
+  "subject": [
+    "Personal Knowledge Graphs"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "capture-to-retrieval-flow",
+  "library": "Mermaid",
+  "bloomLevel": "Analyze",
+  "bloomVerb": "examine",
+  "completion_status": "scaffold",
+  "chapter_number": 1,
+  "chapter_title": "Foundations of Personal Knowledge Management",
+  "chapter_dir": "01-foundations-of-pkm",
+  "chapter_rel_dir": "chapters/01-foundations-of-pkm"
+}

@@ -1,0 +1,15 @@
+{
+  "sim_id": "source-grading-sorter",
+  "diagram_name": "Source Grading Sorter",
+  "chapter_number": 16,
+  "chapter_title": "Evidence and Source Grading",
+  "chapter_dir": "16-evidence-source-grading",
+  "chapter_rel_dir": "chapters/16-evidence-source-grading",
+  "library": "p5.js",
+  "bloom_level": "Evaluate",
+  "bloom_verb": "judge",
+  "learning_objective": "The learner will judge the grade of nine claim and source pairs as primary, secondary or unverified, getting at least seven correct.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** source-grading-sorter<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Evaluate<br/>\n**Bloom Verb:** judge<br/>\n**Learning Objective:** The learner will judge the grade of nine claim and source pairs as primary, secondary or unverified, getting at least seven correct.\n\n**Prerequisites:** primary source, secondary source, unverified claim, vendor claim, preprint (sections above).\n\n**Evidence of Mastery:** The learner grades nine pairs. Mastery is 7 of 9 on first attempt.\n\n**Misconceptions:** (1) Primary means true. (2) Widely repeated means verified.\n\n**Instructional Rationale:** Judging mixed pairs against the grading criteria is the act the chapter teaches.\n\n**Content:**\n\n| # | Claim and source | Grade | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | A tool added a kanban view, read in the vendor's changelog | Primary | The claimant's own record |\n| 2 | A vendor says its router is as good at lower cost, read in its release note | Primary | Direct, though interested and untested |\n| 3 | An encyclopedia says a product reached version 1.0, citing its source | Secondary | A third party with a named source |\n| 4 | A newsletter says a company announced a feature in a post you did not read | Secondary | The original was not read |\n| 5 | A blog says users save 40 minutes a day, with no study | Unverified | No traceable basis |\n| 6 | A preprint reports what seven interviewees did, read directly | Primary | The paper's own findings, small and unreviewed |\n| 7 | A press article reports a waitlist figure for a company | Secondary | A third party reporting |\n| 8 | A comparison chart of user counts with no method or source | Unverified | Cannot be traced |\n| 9 | A company's own blog announces its service will shut down | Primary | The party's own statement |\n\n**Provenance:** Cases 1 to 4, 6, 7 and 9 are modeled on sources in this book; 5 and 8 are illustrative. All are labeled \"illustrative\".\n\n**Rules:** One attempt each; shuffled.\n\n**Learner Activity:**\n\n1. The learner grades a pair.\n2. The sim explains and, for primary items, asks \"Does that make it true?\" (not scored).\n3. A summary shows the score.\n\n**Feedback:** Correct or incorrect with the reason. Score \"n of 9\".\n\n**Starting State:** The first pair with \"How close are you to the origin of this claim?\"\n\n**Chapter Anchors:** Three grades; grade and strength are separate."
+}

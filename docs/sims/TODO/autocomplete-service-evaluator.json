@@ -1,0 +1,15 @@
+{
+  "sim_id": "autocomplete-service-evaluator",
+  "diagram_name": "Autocomplete Service Evaluator",
+  "chapter_number": 10,
+  "chapter_title": "APIs, NLP Services and Autocomplete",
+  "chapter_dir": "10-apis-nlp-autocomplete",
+  "chapter_rel_dir": "chapters/10-apis-nlp-autocomplete",
+  "library": "p5.js",
+  "bloom_level": "Evaluate",
+  "bloom_verb": "assess",
+  "learning_objective": "The learner will assess four suggestion services against stated targets for acceptance rate, response time and weekly cost, and recommend a use for each.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** autocomplete-service-evaluator<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Evaluate<br/>\n**Bloom Verb:** assess<br/>\n**Learning Objective:** The learner will assess four suggestion services against stated targets for acceptance rate, response time and weekly cost, and recommend a use for each.\n\n**Prerequisites:** acceptance rate, response time, cost per request (section above).\n\n**Evidence of Mastery:** For each service the learner chooses \"Use while typing\", \"Use in a nightly batch\" or \"Do not use\". A choice is correct when it matches the table. Mastery is 3 of 4.\n\n**Misconceptions:** (1) The most accurate service is always best. (2) A cheap service is worth running even if rarely accepted.\n\n**Instructional Rationale:** Recommending under several criteria requires weighing them, not reading one number.\n\n**Content:**\n\nTargets: acceptance rate >= 30%; response time <= 100 ms for typing; weekly cost <= 2.00 units.\n\n| Service | Shown | Accepted | Response ms | Cost per request | Correct choice | Why |\n|---|---|---|---|---|---|---|\n| Titles | 1000 | 420 | 20 | 0.00001 | Use while typing | Meets all targets |\n| Glossary | 800 | 280 | 90 | 0.0005 | Use while typing | 35%, fast enough, 0.40 weekly |\n| Model suggester | 500 | 260 | 900 | 0.002 | Use in a nightly batch | 52% and 1.00 weekly but too slow to type against |\n| Web lookup | 1500 | 90 | 300 | 0.002 | Do not use | 6% and 3.00 weekly |\n\n**Provenance:** Synthetic figures labeled \"illustrative\". The 30% and 100 ms targets are the practitioner heuristics cited in this chapter.\n\n**Rules:** Acceptance rate = accepted / shown. Weekly cost = shown x cost per request. A service with acceptance below 30% is not used. One that passes acceptance and cost but exceeds 100 ms goes to batch.\n\n**Learner Activity:**\n\n1. The learner computes or reveals each service's rate and cost.\n2. The learner chooses a use for each.\n3. The learner changes the acceptance target (min 10%, max 60%, step 5%, default 30%) and sees which recommendations change; this is exploration, not scored.\n\n**Feedback:** One attempt per service, with the reason. Score \"n of 4\".\n\n**Starting State:** The four services' raw figures and \"Which would you let interrupt you?\"\n\n**Chapter Anchors:** Targets of about 30 percent acceptance and about 100 ms."
+}

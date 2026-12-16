@@ -1,0 +1,95 @@
+{
+  "title": "Sampling and Self Selection Simulator",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Predict, then see, why a larger sample narrows the spread of survey estimates but does not remove self-selection bias.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/sampling-self-selection-simulator/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Sample size and self-selection bias",
+    "learningObjectives": [
+      "The learner will explain why increasing sample size narrows the spread of survey estimates but does not remove self-selection bias, by predicting both effects before sampling."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Sample, population, sample size and self-selection bias, from Chapter 17."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 710
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict before sampling, then compare many samples at two sizes to separate random error from bias",
+    "keyQuestions": [
+      "Who chose to answer?",
+      "Is the error random, or does it push in one direction?"
+    ],
+    "commonMisconceptions": [
+      "Enough responses will cancel any bias"
+    ],
+    "assessmentOpportunities": [
+      "A survey of 5,000 volunteers finds 70% use daily notes. What can you conclude about all users?",
+      "What does a larger random sample change?",
+      "What does a larger self-selected sample change?",
+      "Why is about 56% the self-selected value here?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Three prediction buttons",
+      "type": "button",
+      "description": "answer the current question before drawing. One try each."
+    },
+    {
+      "name": "Mode menu",
+      "type": "select",
+      "description": "Random or Self-selected. It is set for you during the two questions and free afterward."
+    },
+    {
+      "name": "n slider",
+      "type": "from 25 to 400 in steps of 25.",
+      "description": "the sample size"
+    },
+    {
+      "name": "Draw 100 samples",
+      "type": "button",
+      "description": "draws 100 samples of size n and shows each estimate. The four most recent draws are shown."
+    },
+    {
+      "name": "Next question and Explore freely",
+      "type": "then to free exploration.",
+      "description": "move to the self-selected question"
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "clears the draws and the answers and restarts the random sequence (seed 17)."
+    }
+  ],
+  "chapter": "17-study-methods-retrieval",
+  "completion_status": "built"
+}

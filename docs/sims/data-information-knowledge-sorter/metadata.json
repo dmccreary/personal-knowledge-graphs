@@ -1,0 +1,81 @@
+{
+  "title": "Data, Information or Knowledge Sorter",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Sort nine statements into data, information or knowledge by asking what context each has and whether it tells you why or what to do.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/data-information-knowledge-sorter/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Data, information and knowledge",
+    "learningObjectives": [
+      "The learner will classify nine statements as data, information or knowledge, getting at least seven correct on the first attempt."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "classify",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "The definitions of data, information and knowledge from Chapter 1."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 612
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Classify new examples, commit an answer, and read the reason",
+    "keyQuestions": [
+      "Does the statement have a subject, unit or time?",
+      "Does it explain why, or tell you what to do?"
+    ],
+    "commonMisconceptions": [
+      "Any full sentence is knowledge",
+      "Numbers are always data, even when a subject, unit and time are attached"
+    ],
+    "assessmentOpportunities": [
+      "\"The backup finished at 02:14 last night.\" Which level?",
+      "\"42\" Which level?",
+      "Why is \"Export before renaming folders, because the old tool breaks links\" knowledge?",
+      "Is every full sentence knowledge?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Data",
+      "type": "place the statement in that bin. The placement is final.",
+      "description": "Information and Knowledge buttons"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next statement."
+    },
+    {
+      "name": "Play again",
+      "type": "Previous missed and Next missed step through the statements you missed.",
+      "description": "starts a new round in a new order. On the results screen"
+    }
+  ],
+  "chapter": "01-foundations-of-pkm",
+  "completion_status": "built"
+}

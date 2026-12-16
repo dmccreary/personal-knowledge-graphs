@@ -1,0 +1,82 @@
+{
+  "title": "Source Grading Sorter",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Grade nine claim and source pairs as primary, secondary or unverified, and keep the grade separate from whether the claim is true.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/source-grading-sorter/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Grading sources of evidence",
+    "learningObjectives": [
+      "The learner will judge the grade of nine claim and source pairs as primary, secondary or unverified, getting at least seven correct."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Primary source, secondary source, unverified claim, vendor claim and preprint, from Chapter 16."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 652
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Judge each pair against the grading criteria, commit an answer, and separate grade from strength",
+    "keyQuestions": [
+      "Who made this claim first?",
+      "Did I read their own words?",
+      "Does the grade tell me the claim is true?"
+    ],
+    "commonMisconceptions": [
+      "Primary means true",
+      "Widely repeated means verified"
+    ],
+    "assessmentOpportunities": [
+      "A podcast host says a company raised its prices, and you have not seen the company's page.",
+      "You read a tool's own pricing page.",
+      "A vendor's own benchmark is primary. Is it strong evidence?",
+      "A claim repeated in ten blogs, none with a source."
+    ]
+  },
+  "controls": [
+    {
+      "name": "Primary",
+      "type": "grade the pair. The choice is final.",
+      "description": "Secondary and Unverified buttons"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next pair."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round in a new order. Previous missed and Next missed review your misses on the results screen."
+    }
+  ],
+  "chapter": "16-evidence-source-grading",
+  "completion_status": "built"
+}

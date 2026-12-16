@@ -1,0 +1,86 @@
+{
+  "title": "Retrieval Augmented Generation Over Notes",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Examine three cited answers produced by retrieval over five notes, and locate whether each one failed at retrieval or at generation.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/rag-over-notes/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Retrieval-augmented generation over personal notes",
+    "learningObjectives": [
+      "The learner will examine a retrieval-augmented answer over five notes and locate whether each of three flawed answers failed at retrieval or at generation."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Embedding, semantic search, retrieval-augmented generation, grounding and hallucination, from Chapter 12."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 772
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Inspect the pipeline's parts separately, diagnose the failure, then change k to test the diagnosis",
+    "keyQuestions": [
+      "Was the note that answers the question retrieved?",
+      "Does the cited note say what the answer says?"
+    ],
+    "commonMisconceptions": [
+      "A cited answer cannot be wrong",
+      "Every wrong answer is the model inventing things"
+    ],
+    "assessmentOpportunities": [
+      "The right note scored 0.40 and the top two scored 0.70 and 0.65. The answer is wrong.",
+      "The right note was retrieved and cited, but the answer reverses what it says.",
+      "Does a citation prove support?",
+      "Why might a system not simply retrieve every note?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Retrieval failed and Generation failed buttons",
+      "type": "button",
+      "description": "your diagnosis. The choice is final."
+    },
+    {
+      "name": "Retrieve top k slider",
+      "type": "from 1 to 5. It resets to 2 for each case.",
+      "description": "changes how many notes are retrieved"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next case."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round."
+    }
+  ],
+  "chapter": "12-llms-agents-mcp",
+  "completion_status": "built"
+}

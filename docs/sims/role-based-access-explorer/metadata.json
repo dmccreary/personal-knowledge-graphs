@@ -1,0 +1,81 @@
+{
+  "title": "Role Based Access Explorer",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Apply a role permission table to eight access requests, including requests made by an AI agent, and decide whether each is allowed.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/role-based-access-explorer/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Role-based access control for notes",
+    "learningObjectives": [
+      "The learner will apply role permissions to decide whether each of eight access requests is allowed."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "apply",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Authorization, role, least privilege and column-level permission, from Chapter 11."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 602
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Apply a rule table to individual cases, then see the deciding cell",
+    "keyQuestions": [
+      "Which role does the actor have?",
+      "Is this permission granted anywhere in the table?"
+    ],
+    "commonMisconceptions": [
+      "Being signed in means being allowed",
+      "An agent has the access of the person who started it"
+    ],
+    "assessmentOpportunities": [
+      "A stakeholder edits a project note.",
+      "A team member adds a new decision record.",
+      "An AI agent reads a decision record.",
+      "Why can't an agent started by the owner read the owner's personal notes?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Allow and Deny buttons",
+      "type": "button",
+      "description": "answer the request. The choice is final."
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next request."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round. Previous missed and Next missed review your misses on the results screen."
+    }
+  ],
+  "chapter": "11-security-privacy-ownership",
+  "completion_status": "built"
+}

@@ -1,0 +1,15 @@
+{
+  "sim_id": "tool-release-timeline",
+  "diagram_name": "Tool Release Timeline",
+  "chapter_number": 8,
+  "chapter_title": "Obsidian, Roam Research, Notion and Tool Releases",
+  "chapter_dir": "08-obsidian-roam-notion",
+  "chapter_rel_dir": "chapters/08-obsidian-roam-notion",
+  "library": "vis-timeline",
+  "bloom_level": "Analyze",
+  "bloom_verb": "examine",
+  "learning_objective": "The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: timeline\n**sim-id:** tool-release-timeline<br/>\n**Library:** vis-timeline<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Analyze<br/>\n**Bloom Verb:** examine<br/>\n**Learning Objective:** The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.\n\n**Prerequisites:** release note, early access release, source grade (this chapter).\n\n**Evidence of Mastery:** For three prompts the learner selects all matching events. A selection is correct when it equals the set marked in the table. Mastery is 3 of 3 within two attempts each.\n\n**Misconceptions:** All items on a changelog are equally available and equally well sourced.\n\n**Instructional Rationale:** Selecting events by property requires relating dates, status and source across tools.\n\n**Content:**\n\n| Date | Tool | Event text | Early access | Secondary source | Agent access |\n|---|---|---|---|---|---|\n| 2026-07-28 | Roam | Roam announces agent connection (MCP) | no | yes | yes |\n| 2026-09-15 | Notion | Notion 3.7: skills library and agent SDK beta | no | no | yes |\n| 2026-10-05 | Obsidian | 1.14: kanban view for Bases | no | no | no |\n| 2026-10-13 | Notion | 3.8: outside connections and column permissions | no | no | yes |\n| 2026-11-02 | Obsidian | 1.15: commands to add text under a heading | no | no | yes |\n| 2026-12-01 | Notion | Notion Notetaker | no | no | no |\n| 2026-12-02 | Obsidian | 1.16.0: default template and tag renaming | yes | no | no |\n| 2026-12-09 | Obsidian | 1.16.1: reorganized menus | yes | no | no |\n\nEach event's detail names its source: Obsidian changelog, Notion release notes, or the Roam 'n' Around newsletter.\n\n**Provenance:** The Obsidian, Notion and Roam tables in this chapter.\n\n**Rules:** Prompts in order: \"Which are early access?\", \"Which rest on a secondary source?\", \"Which opened a path for agents?\"\n\n**Learner Activity:**\n\n1. The learner reveals the detail of each event.\n2. The learner answers each prompt by selecting events.\n3. The sim marks missed and wrong selections.\n\n**Feedback:** Two attempts per prompt, then the correct set is shown with \"Check the status and source on each event.\" Score \"n of 3\".\n\n**Starting State:** All events on a timeline from July to December 2026, with the first prompt.\n\n**Chapter Anchors:** Dates and versions exactly as in the chapter tables; 1.16.0 and 1.16.1 are early access; Roam items are secondary."
+}

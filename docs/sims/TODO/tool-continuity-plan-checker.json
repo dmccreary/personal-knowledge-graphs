@@ -1,0 +1,15 @@
+{
+  "sim_id": "tool-continuity-plan-checker",
+  "diagram_name": "Tool Continuity Plan Checker",
+  "chapter_number": 20,
+  "chapter_title": "Practice Projects and Capstone Work",
+  "chapter_dir": "20-practice-capstone",
+  "chapter_rel_dir": "chapters/20-practice-capstone",
+  "library": "p5.js",
+  "bloom_level": "Evaluate",
+  "bloom_verb": "assess",
+  "learning_objective": "The learner will assess whether each of four continuity situations can complete a move within the notice period, and name the step that blocks it.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** tool-continuity-plan-checker<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Evaluate<br/>\n**Bloom Verb:** assess<br/>\n**Learning Objective:** The learner will assess whether each of four continuity situations can complete a move within the notice period, and name the step that blocks it.\n\n**Prerequisites:** export, round trip, backup, restore, service shutdown risk (section above).\n\n**Evidence of Mastery:** For each situation the learner chooses \"Safe\" or \"At risk\" and, if at risk, the blocking item. Mastery is 4 of 4 within two attempts each.\n\n**Misconceptions:** (1) Having an export button means the data is safe. (2) Sync counts as backup.\n\n**Instructional Rationale:** Judging complete situations against the plan requires weighing export, testing and time together.\n\n**Content:**\n\nNotice period in every case: 60 days.\n\n| # | Situation | Correct judgment | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | Local Markdown files, restore tested last month, second editor tried | Safe | Data and a tested alternative exist |\n| 2 | Hosted tool, export never run | At risk: round trip | Losses are unknown |\n| 3 | Hosted tool, export tested, repair of relations needs 90 working days | At risk: timeline | The repair does not fit in 60 days |\n| 4 | Cloud sync only, no separate copy | At risk: backup | Sync copies deletions and ends with the service |\n\nBlocking item choices: inventory, export, round trip, backup, timeline.\n\n**Provenance:** Synthetic situations; labeled \"illustrative\".\n\n**Rules:** A situation is safe when export is possible, a round trip has been tested, an independent backup exists and repair time <= notice period.\n\n**Learner Activity:**\n\n1. The learner reads a situation.\n2. The learner judges it and names any blocking item.\n3. The sim explains.\n\n**Feedback:** Two attempts, then the answer and reason. Score \"n of 4\".\n\n**Starting State:** Situation 1 with \"The service announces it will close in 60 days. Are you ready?\"\n\n**Chapter Anchors:** The plan has six items; Mem gave about two months."
+}

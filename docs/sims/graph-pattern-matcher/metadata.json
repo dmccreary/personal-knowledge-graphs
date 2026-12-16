@@ -1,0 +1,99 @@
+{
+  "title": "Graph Pattern Matcher",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Use Cypher and GQL patterns to predict exactly which notes each of five queries returns from a seven-note vault.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/graph-pattern-matcher/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Pattern matching with Cypher and GQL",
+    "learningObjectives": [
+      "The learner will use a Cypher or GQL pattern to predict exactly which notes a query returns, for five queries over a seven-note vault."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "use",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Labeled property graph, node label, relationship type, MATCH, RETURN and orphan note, from Chapter 5."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "9.1.9",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 812
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "vis-network",
+        "version": "9.1.9",
+        "url": "https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict a query's result set before running it, then compare the prediction with the matched paths",
+    "keyQuestions": [
+      "Which way does the arrow point?",
+      "Exactly how many links does the pattern allow?"
+    ],
+    "commonMisconceptions": [
+      "The arrow direction can be ignored",
+      "A two-link pattern also returns notes one link away",
+      "Each path produces a separate result even with DISTINCT"
+    ],
+    "assessmentOpportunities": [
+      "Why does query 2 return Incident 9 June and Design review but not Orders table?",
+      "Why does query 3 return only Orders table?",
+      "How many paths match query 3, and how many rows come back?",
+      "Why does query 5 find Recipe: dal?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Notes",
+      "type": "click",
+      "description": "click a note to add it to your predicted result; click again to remove it."
+    },
+    {
+      "name": "Run the query",
+      "type": "button",
+      "description": "highlights the matched paths and compares your selection with the result. One attempt per query."
+    },
+    {
+      "name": "Next query and See my score",
+      "type": "button",
+      "description": "move on."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "returns to query 1."
+    },
+    {
+      "name": "Navigation buttons",
+      "type": "button",
+      "description": "pan and zoom the graph. Scrolling the page never zooms it."
+    }
+  ],
+  "chapter": "05-property-graphs-queries",
+  "completion_status": "built",
+  "canvasHeight": 812
+}

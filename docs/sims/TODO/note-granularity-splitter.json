@@ -1,0 +1,15 @@
+{
+  "sim_id": "note-granularity-splitter",
+  "diagram_name": "Note Granularity Splitter",
+  "chapter_number": 2,
+  "chapter_title": "Note-Taking Methods and Linked Notes",
+  "chapter_dir": "02-note-taking-methods",
+  "chapter_rel_dir": "chapters/02-note-taking-methods",
+  "library": "p5.js",
+  "bloom_level": "Apply",
+  "bloom_verb": "apply",
+  "learning_objective": "The learner will apply the one-idea-per-note rule to group the sentences of a mixed meeting note into atomic notes that match the reference grouping.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** note-granularity-splitter<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Apply<br/>\n**Bloom Verb:** apply<br/>\n**Learning Objective:** The learner will apply the one-idea-per-note rule to group the sentences of a mixed meeting note into atomic notes that match the reference grouping.\n\n**Prerequisites:** note granularity, atomic note (section above).\n\n**Evidence of Mastery:** The learner assigns each of seven sentences to a note. The grouping is correct when sentences share a note exactly when they share a letter in the table. Mastery is a fully correct grouping within two submissions.\n\n**Misconceptions:** (1) One meeting means one note. (2) Atomic means one sentence per note.\n\n**Instructional Rationale:** Splitting a real note forces the learner to decide where one idea ends.\n\n**Content:**\n\n| # | Sentence | Idea |\n|---|---|---|\n| 1 | We will not use vendor B. | A: vendor decision |\n| 2 | Vendor B cannot keep data in the EU. | A: vendor decision |\n| 3 | The build takes 40 minutes. | B: slow build |\n| 4 | Most of that time is rebuilding unchanged packages. | B: slow build |\n| 5 | Caching packages is worth a one-week trial. | B: slow build |\n| 6 | Ana's birthday is 3 May. | C: Ana's birthday |\n| 7 | Legal confirmed the EU requirement applies to backups too. | A: vendor decision |\n\n**Provenance:** Synthetic meeting note; labeled \"illustrative\".\n\n**Rules:** The learner may create up to seven groups. Group names do not matter, only which sentences are together.\n\n**Learner Activity:**\n\n1. The learner puts each sentence in a numbered group.\n2. The learner submits. The sim marks sentences that are grouped wrongly.\n3. The learner revises once, then sees the reference grouping with a suggested title for each note: \"Vendor B rejected\", \"Slow build\", \"Ana birthday\".\n\n**Feedback:** Two submissions. Too few groups: \"One of your notes needs 'and' in its title.\" Too many groups: \"These sentences explain each other; keep them together.\" Correct: \"Three notes, one idea each.\"\n\n**Starting State:** All seven sentences in one note, with the question \"How many ideas are here?\"\n\n**Chapter Anchors:** An atomic note holds exactly one idea; if the title needs \"and\", it probably holds two."
+}

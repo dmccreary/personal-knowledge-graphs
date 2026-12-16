@@ -1,0 +1,23 @@
+{
+  "title": "Private to Shared Merge Simulator",
+  "description": "The learner will judge the right action for each of five links when a private note is published to a shared graph.",
+  "creator": "Personal Knowledge Graphs",
+  "author": "Dan McCreary",
+  "date": "2026-12-15",
+  "subject": [
+    "Personal Knowledge Graphs"
+  ],
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "private-to-shared-merge",
+  "library": "vis-network",
+  "bloomLevel": "Evaluate",
+  "bloomVerb": "judge",
+  "completion_status": "scaffold",
+  "chapter_number": 19,
+  "chapter_title": "Enterprise Integration of Personal Knowledge Graphs",
+  "chapter_dir": "19-enterprise-integration",
+  "chapter_rel_dir": "chapters/19-enterprise-integration"
+}

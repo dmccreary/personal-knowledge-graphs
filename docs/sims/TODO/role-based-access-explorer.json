@@ -1,0 +1,15 @@
+{
+  "sim_id": "role-based-access-explorer",
+  "diagram_name": "Role Based Access Explorer",
+  "chapter_number": 11,
+  "chapter_title": "Security, Privacy and Ownership of Personal Knowledge",
+  "chapter_dir": "11-security-privacy-ownership",
+  "chapter_rel_dir": "chapters/11-security-privacy-ownership",
+  "library": "p5.js",
+  "bloom_level": "Apply",
+  "bloom_verb": "apply",
+  "learning_objective": "The learner will apply role permissions to decide whether each of eight access requests is allowed.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** role-based-access-explorer<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Apply<br/>\n**Bloom Verb:** apply<br/>\n**Learning Objective:** The learner will apply role permissions to decide whether each of eight access requests is allowed.\n\n**Prerequisites:** authorization, role, least privilege, column-level permission (sections above).\n\n**Template:** https://github.com/dmccreary/conversational-ai/tree/main/docs/sims/rbac-architecture\n\n**Evidence of Mastery:** The learner answers Allow or Deny for each request. Mastery is 7 of 8.\n\n**Misconceptions:** (1) Being signed in means being allowed. (2) An agent has the access of the person who started it.\n\n**Instructional Rationale:** Deciding individual requests requires applying the permission table.\n\n**Content:**\n\nThe permission table is the chapter's role table. In addition, only Note owner and Team member may read the \"budget\" column of project notes.\n\n| # | Request | Answer | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | Team member edits a project note | Allow | Team members read and write project notes |\n| 2 | Team member deletes a decision record | Deny | They may read and add only |\n| 3 | Stakeholder reads a decision record | Allow | Stakeholders read decision records |\n| 4 | Stakeholder reads an incident note | Deny | No access to incident notes |\n| 5 | AI agent writes a summary into a project note | Deny | The agent role is read only |\n| 6 | Stakeholder reads the budget column | Deny | The column is limited to owner and team |\n| 7 | Team member reads an incident note | Allow | Team members read incident notes |\n| 8 | AI agent run by the note owner reads a personal note | Deny | The agent has its own role, not the owner's |\n\n**Provenance:** Illustrative policy written for this chapter.\n\n**Rules:** Anything not granted is denied. Permissions follow the role of the actor making the request.\n\n**Learner Activity:**\n\n1. The learner reads a request and the table.\n2. The learner chooses Allow or Deny.\n3. The sim highlights the deciding cell.\n\n**Feedback:** One attempt each, with the reason. Score \"n of 8\".\n\n**Starting State:** Request 1 with \"Would the system let this happen?\"\n\n**Chapter Anchors:** Four roles: note owner, team member, stakeholder, AI agent."
+}

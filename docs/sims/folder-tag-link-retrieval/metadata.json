@@ -1,0 +1,87 @@
+{
+  "title": "Folder, Tag and Link Retrieval Comparison",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Compare folder, tag and link retrieval by choosing, for five search tasks in an eight-note vault, the route that reaches the target in the fewest steps.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/folder-tag-link-retrieval/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Folders, tags and links as retrieval routes",
+    "learningObjectives": [
+      "The learner will compare folder, tag and link retrieval by choosing, for each of five search tasks, the route that reaches the target note in the fewest steps."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "compare",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Folder, tag, link and backlink, from Chapter 2."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 772
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Commit to a route, then compare all three traced routes with their step counts",
+    "keyQuestions": [
+      "What does the searcher remember?",
+      "Is there a note to start from?",
+      "Does the route require guessing a name?"
+    ],
+    "commonMisconceptions": [
+      "Folders are always the fastest way to find a note",
+      "Links help only when you remember the target's title"
+    ],
+    "assessmentOpportunities": [
+      "You remember only that a note was about security. Which route?",
+      "You are reading a decision and want the meeting that produced it. Which route?",
+      "Why can't one folder hold every database note?",
+      "When does a link not help?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Folder",
+      "type": "pick the route. The pick is final.",
+      "description": "Tag and Link buttons"
+    },
+    {
+      "name": "Note cards",
+      "type": "tags",
+      "description": "click a note to show its folder"
+    },
+    {
+      "name": "Next",
+      "type": "button",
+      "description": "moves to the next task."
+    },
+    {
+      "name": "Play again",
+      "type": "button",
+      "description": "starts a new round."
+    }
+  ],
+  "chapter": "02-note-taking-methods",
+  "completion_status": "built"
+}

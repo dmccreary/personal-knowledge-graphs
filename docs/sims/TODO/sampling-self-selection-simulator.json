@@ -1,0 +1,15 @@
+{
+  "sim_id": "sampling-self-selection-simulator",
+  "diagram_name": "Sampling and Self Selection Simulator",
+  "chapter_number": 17,
+  "chapter_title": "Study Methods and Retrieval Routes",
+  "chapter_dir": "17-study-methods-retrieval",
+  "chapter_rel_dir": "chapters/17-study-methods-retrieval",
+  "library": "p5.js",
+  "bloom_level": "Understand",
+  "bloom_verb": "explain",
+  "learning_objective": "The learner will explain why increasing sample size narrows the spread of survey estimates but does not remove self-selection bias, by predicting both effects before sampling.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** sampling-self-selection-simulator<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Understand<br/>\n**Bloom Verb:** explain<br/>\n**Learning Objective:** The learner will explain why increasing sample size narrows the spread of survey estimates but does not remove self-selection bias, by predicting both effects before sampling.\n\n**Prerequisites:** sample, population, sample size, self-selection bias (sections above).\n\n**Evidence of Mastery:** For two predictions the learner chooses \"gets closer to the true value\", \"stays about as far\" or \"moves farther\". Both must match the table.\n\n**Misconceptions:** Enough responses will cancel any bias.\n\n**Instructional Rationale:** Predicting and then seeing many samples separates random error from bias, which a single result cannot do.\n\n**Content:**\n\nA population of 10,000 tool users, of whom 3,000 say linking helps them (true value 30 percent). In self-selected mode, a person who says it helps is three times as likely to answer as one who does not.\n\n| Prediction | Correct answer | Why (shown as feedback) |\n|---|---|---|\n| Random sampling: n rises from 25 to 400 | Gets closer to the true value | Chance error shrinks |\n| Self-selected sampling: n rises from 25 to 400 | Stays about as far | Estimates cluster tightly around the wrong value, about 56 percent |\n\nThe learner can change sample size: min 25, max 400, step 25, default 25 people.\n\n**Provenance:** Synthetic population labeled \"synthetic\"; random seed 17.\n\n**Rules:** Expected self-selected estimate = (3000 x 3) / (3000 x 3 + 7000 x 1) = 9000 / 16000 = 56.25 percent. Each run draws 100 samples of size n and shows each estimate and their average.\n\n**Learner Activity:**\n\n1. The learner predicts for random sampling, then draws samples at 25 and at 400.\n2. The learner predicts for self-selected sampling, then draws.\n3. The learner changes n freely and watches spread and average.\n\n**Feedback:** One attempt per prediction, with the reason.\n\n**Starting State:** The population with \"If you ask more volunteers, will you get closer to 30 percent?\"\n\n**Chapter Anchors:** A larger biased sample looks more precise but stays biased."
+}

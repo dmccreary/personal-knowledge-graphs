@@ -1,0 +1,15 @@
+{
+  "sim_id": "edge-property-versus-reification",
+  "diagram_name": "Edge Property Versus Reification",
+  "chapter_number": 5,
+  "chapter_title": "Property Graphs, Cypher and GQL, and the Legacy Semantic Web",
+  "chapter_dir": "05-property-graphs-queries",
+  "chapter_rel_dir": "chapters/05-property-graphs-queries",
+  "library": "p5.js",
+  "bloom_level": "Understand",
+  "bloom_verb": "compare",
+  "learning_objective": "The learner will compare how many statements RDF reification and a labeled property graph need to record facts about one link, predicting both counts as facts are added.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: microsim\n**sim-id:** edge-property-versus-reification<br/>\n**Library:** p5.js<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Understand<br/>\n**Bloom Verb:** compare<br/>\n**Learning Objective:** The learner will compare how many statements RDF reification and a labeled property graph need to record facts about one link, predicting both counts as facts are added.\n\n**Prerequisites:** triple, reification, edge property (sections above).\n\n**Evidence of Mastery:** For 1, 2 and 3 facts about the link, the learner predicts the triple count and the edge count. Correct answers are in the table. Mastery is 5 of 6 predictions.\n\n**Misconceptions:** (1) Adding a date to an RDF statement takes one more triple. (2) A property graph needs a new edge for each fact.\n\n**Instructional Rationale:** Predicting counts as facts accumulate makes the difference in structure concrete.\n\n**Content:**\n\nThe link: D12 supersedes D7. Facts added in order: recordedOn 2026-09-01; meeting \"Architecture review\"; confidence 0.9.\n\n| Facts about the link | RDF triples | Property graph edges | Why (shown as feedback) |\n|---|---|---|---|\n| 1 | 6 | 1 | One original triple, four to describe it, one for the fact |\n| 2 | 7 | 1 | Each further fact adds one triple or one property |\n| 3 | 8 | 1 | The edge gains a third property and is still one edge |\n\n**Provenance:** Computed from the reification pattern shown in the chapter. The decision data are illustrative.\n\n**Rules:** Triples = 1 original + 4 describing + number of facts, when facts >= 1. Edges = 1 for any number of facts. Vertex creation is not counted in either model.\n\n**Learner Activity:**\n\n1. The learner predicts both counts for one fact.\n2. The sim lists every triple and draws the edge with its property.\n3. The learner adds the second and third facts, predicting each time.\n\n**Feedback:** Each prediction is checked once. Correct: \"Yes\" plus the reason. Incorrect: the count and the reason.\n\n**Starting State:** The bare link, with the question \"Now record when this happened. How much do you have to write?\"\n\n**Chapter Anchors:** One dated link takes six triples in RDF and one edge in a labeled property graph."
+}

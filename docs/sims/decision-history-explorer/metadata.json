@@ -1,0 +1,97 @@
+{
+  "title": "Decision History Explorer",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Examine a six-decision history and identify which accepted decisions need review when one of their foundations is superseded.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/decision-history-explorer/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Decision records, based_on links and superseded decisions",
+    "learningObjectives": [
+      "The learner will examine a six-decision history and identify which accepted decisions need review after one of their foundations is superseded."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "12 minutes",
+    "prerequisites": [
+      "Decision record, decision history, supersedes, based_on and status, from Chapter 15."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "9.1.9",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 780
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "vis-network",
+        "version": "9.1.9",
+        "url": "https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Trace dependency chains through a decision history to decide which records to reopen",
+    "keyQuestions": [
+      "What rests on this decision, directly or through a chain?",
+      "Is the dependent decision accepted, or only proposed?"
+    ],
+    "commonMisconceptions": [
+      "Only direct dependents need review",
+      "A superseded decision should be deleted"
+    ],
+    "assessmentOpportunities": [
+      "D1 is superseded. Why does D3 need review when it is not based on D1?",
+      "D4 is superseded. Why is D6 not reopened?",
+      "D2 is superseded. Why is D1 unaffected?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Decisions",
+      "type": "click",
+      "description": "click a decision to read its record and to add it to (or remove it from) your selection."
+    },
+    {
+      "name": "Check my selection",
+      "type": "button",
+      "description": "compares your selection with the decisions that need review. Two attempts per scenario."
+    },
+    {
+      "name": "Next scenario and See my score",
+      "type": "button",
+      "description": "move on after a scenario is resolved."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "returns to scenario 1."
+    },
+    {
+      "name": "Navigation buttons",
+      "type": "button",
+      "description": "pan and zoom the graph. Scrolling the page never zooms it."
+    }
+  ],
+  "chapter": "15-decision-records",
+  "completion_status": "built",
+  "canvasHeight": 780
+}

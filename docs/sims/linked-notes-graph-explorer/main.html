@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+  <title>Linked Notes Graph Explorer MicroSim</title>
+  <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/vis-network@9.1.9/styles/vis-network.min.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif; color: #1b1b1b; background: white; }
+    #sim { background: aliceblue; border: 1px solid silver; padding: 8px 12px 12px; min-height: var(--sim-h, 600px); }
+    h1 { font-size: 22px; text-align: center; margin: 0 0 8px; }
+    #layout { display: flex; gap: 12px; align-items: flex-start; }
+    #graph { flex: 1 1 58%; height: var(--graph-h, 440px); background: white; border: 1px solid silver; border-radius: 10px; position: relative; }
+    #side { flex: 1 1 42%; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .box { background: white; border: 1px solid silver; border-radius: 10px; padding: 8px 12px; font-size: 15px; line-height: 1.35; }
+    .box h2 { font-size: 16px; margin: 0 0 4px; color: midnightblue; }
+    .box p { margin: 0 0 4px; }
+    .box p:last-child { margin-bottom: 0; }
+    .box.good { background: honeydew; border: 2px solid seagreen; }
+    .box.bad { background: mistyrose; border: 2px solid firebrick; }
+    .box.hint { background: lemonchiffon; border: 2px solid darkgoldenrod; }
+    .box.quiet { color: dimgray; }
+    .lead { font-weight: 700; }
+    .good .lead { color: darkgreen; }
+    .bad .lead { color: firebrick; }
+    .hint .lead { color: saddlebrown; }
+    .muted { color: dimgray; font-size: 13px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 6px; border: 1px solid #888; background: #f2f2f2; cursor: pointer; color: #1b1b1b; }
+    button:hover:not(:disabled) { background: #e4e4e4; }
+    button:disabled { cursor: default; color: #999; }
+    button.choice { flex: 1 1 0; }
+    button.picked { background: lightcyan; border-color: steelblue; }
+    button.right { background: honeydew; border-color: seagreen; color: darkgreen; font-weight: 600; }
+    button.wrong { background: mistyrose; border-color: firebrick; color: firebrick; }
+    select, input[type=number] { font: inherit; font-size: 15px; padding: 5px 6px; border-radius: 6px; border: 1px solid #888; background: white; }
+    input[type=number] { width: 70px; }
+    .chips span { display: inline-block; background: lightcyan; border: 1px solid steelblue; border-radius: 12px; padding: 1px 8px; margin: 2px 4px 2px 0; font-size: 13px; }
+    code { background: whitesmoke; border: 1px solid gainsboro; border-radius: 4px; padding: 0 3px; font-size: 13px; }
+    @media (max-width: 640px) {
+      #layout { flex-direction: column; align-items: stretch; }
+      #graph { flex: none; height: var(--graph-h-narrow, 320px); }
+      h1 { font-size: 19px; }
+      .box { font-size: 14px; padding: 7px 10px; }
+      button { font-size: 14px; padding: 6px 10px; }
+    }
+.col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    #sim { height: var(--sim-h, 760px); min-height: 0; display: flex; flex-direction: column; }
+    #layout { flex-direction: column; align-items: stretch; flex: 1 1 auto; min-height: 0; }
+    #graph { flex: 1 1 auto; height: auto; min-height: var(--graph-min, 260px); }
+    #side { flex: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+    #side > .full { grid-column: 1 / -1; }
+    @media (max-width: 640px) {
+      #graph { flex: 1 1 auto; height: auto; }
+      #side { grid-template-columns: 1fr; }
+    }
+
+  </style>
+</head>
+<body>
+  <main>
+    <div id="sim">
+      <h1>Linked Notes Graph Explorer</h1>
+      <div id="layout">
+        <div id="graph" role="img" aria-label="Linked Notes Graph Explorer diagram"></div>
+        <div id="side"></div>
+      </div>
+    </div>
+  </main>
+  <a href="./index.md">Back to Lesson Plan</a>
+  <script src="linked-notes-graph-explorer.js"></script>
+</body>
+</html>

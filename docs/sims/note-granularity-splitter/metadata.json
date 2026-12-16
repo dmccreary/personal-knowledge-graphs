@@ -1,0 +1,80 @@
+{
+  "title": "Note Granularity Splitter",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Apply the one-idea-per-note rule by splitting a mixed meeting note of seven sentences into atomic notes.",
+  "date": "2026-12-15",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/note-granularity-splitter/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Note granularity and atomic notes",
+    "learningObjectives": [
+      "The learner will apply the one-idea-per-note rule to group the sentences of a mixed meeting note into atomic notes that match the reference grouping."
+    ],
+    "bloomsTaxonomy": "Apply",
+    "bloomVerb": "apply",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Note granularity and atomic notes, from Chapter 2."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "p5.js",
+    "version": "2.3.4",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 760
+    },
+    "responsive": true,
+    "dependencies": [],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Split a real mixed note, submit, revise once with targeted feedback, then compare with a reference grouping",
+    "keyQuestions": [
+      "Does this sentence explain or support another one?",
+      "Would the title of this note need \"and\"?"
+    ],
+    "commonMisconceptions": [
+      "One meeting means one note",
+      "Atomic means one sentence per note"
+    ],
+    "assessmentOpportunities": [
+      "Why does sentence 7 belong with sentences 1 and 2?",
+      "Why are sentences 3 to 5 one note rather than three?",
+      "A classmate puts every sentence in its own note. What is lost?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Note menu (one per sentence)",
+      "type": "select",
+      "description": "puts that sentence into Note 1 to Note 7. Up to seven notes are allowed."
+    },
+    {
+      "name": "Submit grouping",
+      "type": "button",
+      "description": "checks which sentences share a note. Two submissions."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "puts all seven sentences back in Note 1 and restores both submissions."
+    }
+  ],
+  "chapter": "02-note-taking-methods",
+  "completion_status": "built"
+}

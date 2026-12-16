@@ -1,0 +1,15 @@
+{
+  "sim_id": "capture-to-retrieval-flow",
+  "diagram_name": "Capture to Retrieval Flow",
+  "chapter_number": 1,
+  "chapter_title": "Foundations of Personal Knowledge Management",
+  "chapter_dir": "01-foundations-of-pkm",
+  "chapter_rel_dir": "chapters/01-foundations-of-pkm",
+  "library": "Mermaid",
+  "bloom_level": "Analyze",
+  "bloom_verb": "examine",
+  "learning_objective": "The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures.",
+  "completion_status": "specified",
+  "extracted_date": "2026-12-15",
+  "specification": "Type: workflow\n**sim-id:** capture-to-retrieval-flow<br/>\n**Library:** Mermaid<br/>\n**Status:** Specified<br/>\n**Bloom Level:** Analyze<br/>\n**Bloom Verb:** examine<br/>\n**Learning Objective:** The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures.\n\n**Prerequisites:** capture, organize, connect, retrieve, use (sections \"Personal Knowledge Management\" and \"Retrieval\").\n\n**Evidence of Mastery:** For each failure, the learner selects the step that caused it. Correct answers are in the table. Mastery is 3 of 3.\n\n**Misconceptions:** A retrieval failure is caused at the moment of searching.\n\n**Instructional Rationale:** Tracing a failure back to its cause requires breaking the cycle into parts and relating them.\n\n**Content:**\n\nSteps and the text revealed for each:\n\n| Step | Text revealed |\n|---|---|\n| Capture | Get it down before it is lost |\n| Organize | Give it a place or a label |\n| Connect | Link it to related notes |\n| Retrieve | Search, browse or follow links |\n| Use | Make something, which creates new material |\n\nThe order is Capture, Organize, Connect, Retrieve, Use, then back to Capture.\n\n| Failure | Causing step | Why |\n|---|---|---|\n| The idea from the hallway chat is nowhere | Capture | It was never recorded |\n| A search for the vendor name finds nothing, and no related note points to it | Connect | No link led to it from what you did remember |\n| The note sits among 400 unsorted files with a title of \"untitled 31\" | Organize | It has no usable place or label |\n\n**Provenance:** From the chapter; failures are illustrative.\n\n**Rules:** One attempt per failure.\n\n**Learner Activity:**\n\n1. The learner selects each step to read what it does.\n2. The learner reads a failure and selects the step that caused it.\n3. The sim highlights the causing step and explains.\n\n**Feedback:** Correct: \"Yes, \" plus the reason. Incorrect: names the causing step and the reason.\n\n**Starting State:** The five-step cycle with the question \"Where do lost notes get lost?\"\n\n**Chapter Anchors:** The cycle has five steps: capture, organize, connect, retrieve, use."
+}
