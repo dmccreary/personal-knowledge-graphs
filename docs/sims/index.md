@@ -1,3 +1,7 @@
+---
+hide:
+    toc
+---
 # MicroSims
 
 MicroSims are small interactive simulations, each focused on one concept. Every MicroSim in this book asks you to predict, sort or choose before it shows you the answer, and none of them moves until you act. Each one lives under `docs/sims/<sim-name>/` and is embedded in its chapter with an iframe.

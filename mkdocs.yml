@@ -37,26 +37,66 @@ nav:
   - Course Description: course-description.md
   - Chapters:
     - List of Chapters: chapters/index.md
-    - 1. Foundations of Personal Knowledge Management: chapters/01-foundations-of-pkm/index.md
-    - 2. Note-Taking Methods and Linked Notes: chapters/02-note-taking-methods/index.md
-    - 3. Graph Foundations for Linked Notes: chapters/03-graph-foundations/index.md
-    - 4. Knowledge Graphs and Knowledge Representation: chapters/04-knowledge-graphs/index.md
-    - 5. Property Graphs, Cypher and GQL, and the Legacy Semantic Web: chapters/05-property-graphs-queries/index.md
-    - 6. Open Formats and Local-First Storage: chapters/06-open-formats-storage/index.md
-    - 7. Links, Blocks, Properties and Canvases: chapters/07-links-blocks-properties/index.md
-    - 8. Obsidian, Roam Research, Notion and Tool Releases: chapters/08-obsidian-roam-notion/index.md
-    - 9. Importing, Exporting and Mapping Notes: chapters/09-import-export-mapping/index.md
-    - 10. APIs, NLP Services and Autocomplete: chapters/10-apis-nlp-autocomplete/index.md
-    - 11. Security, Privacy and Ownership of Personal Knowledge: chapters/11-security-privacy-ownership/index.md
-    - 12. Language Models, AI Assistants, Agents and MCP: chapters/12-llms-agents-mcp/index.md
-    - 13. Agent Access, the LLM Wiki and Agent Memory: chapters/13-agent-access-llm-wiki/index.md
-    - 14. AI Meeting Notetakers: chapters/14-ai-meeting-notetakers/index.md
-    - 15. Decision Records, Decision History and Decision Prediction: chapters/15-decision-records/index.md
-    - 16. Evidence and Source Grading: chapters/16-evidence-source-grading/index.md
-    - 17. Study Methods and Retrieval Routes: chapters/17-study-methods-retrieval/index.md
-    - 18. Knowledge Management Programs and Change: chapters/18-km-programs-change/index.md
-    - 19. Enterprise Integration of Personal Knowledge Graphs: chapters/19-enterprise-integration/index.md
-    - 20. Practice Projects and Capstone Work: chapters/20-practice-capstone/index.md
+    - 1. Foundations of Personal Knowledge Management:
+      - Content: chapters/01-foundations-of-pkm/index.md
+      - Quiz: chapters/01-foundations-of-pkm/quiz.md
+    - 2. Note-Taking Methods and Linked Notes:
+      - Content: chapters/02-note-taking-methods/index.md
+      - Quiz: chapters/02-note-taking-methods/quiz.md
+    - 3. Graph Foundations for Linked Notes:
+      - Content: chapters/03-graph-foundations/index.md
+      - Quiz: chapters/03-graph-foundations/quiz.md
+    - 4. Knowledge Graphs and Knowledge Representation:
+      - Content: chapters/04-knowledge-graphs/index.md
+      - Quiz: chapters/04-knowledge-graphs/quiz.md
+    - 5. Property Graphs, Cypher and GQL, and the Legacy Semantic Web:
+      - Content: chapters/05-property-graphs-queries/index.md
+      - Quiz: chapters/05-property-graphs-queries/quiz.md
+    - 6. Open Formats and Local-First Storage:
+      - Content: chapters/06-open-formats-storage/index.md
+      - Quiz: chapters/06-open-formats-storage/quiz.md
+    - 7. Links, Blocks, Properties and Canvases:
+      - Content: chapters/07-links-blocks-properties/index.md
+      - Quiz: chapters/07-links-blocks-properties/quiz.md
+    - 8. Obsidian, Roam Research, Notion and Tool Releases:
+      - Content: chapters/08-obsidian-roam-notion/index.md
+      - Quiz: chapters/08-obsidian-roam-notion/quiz.md
+    - 9. Importing, Exporting and Mapping Notes:
+      - Content: chapters/09-import-export-mapping/index.md
+      - Quiz: chapters/09-import-export-mapping/quiz.md
+    - 10. APIs, NLP Services and Autocomplete:
+      - Content: chapters/10-apis-nlp-autocomplete/index.md
+      - Quiz: chapters/10-apis-nlp-autocomplete/quiz.md
+    - 11. Security, Privacy and Ownership of Personal Knowledge:
+      - Content: chapters/11-security-privacy-ownership/index.md
+      - Quiz: chapters/11-security-privacy-ownership/quiz.md
+    - 12. Language Models, AI Assistants, Agents and MCP:
+      - Content: chapters/12-llms-agents-mcp/index.md
+      - Quiz: chapters/12-llms-agents-mcp/quiz.md
+    - 13. Agent Access, the LLM Wiki and Agent Memory:
+      - Content: chapters/13-agent-access-llm-wiki/index.md
+      - Quiz: chapters/13-agent-access-llm-wiki/quiz.md
+    - 14. AI Meeting Notetakers:
+      - Content: chapters/14-ai-meeting-notetakers/index.md
+      - Quiz: chapters/14-ai-meeting-notetakers/quiz.md
+    - 15. Decision Records, Decision History and Decision Prediction:
+      - Content: chapters/15-decision-records/index.md
+      - Quiz: chapters/15-decision-records/quiz.md
+    - 16. Evidence and Source Grading:
+      - Content: chapters/16-evidence-source-grading/index.md
+      - Quiz: chapters/16-evidence-source-grading/quiz.md
+    - 17. Study Methods and Retrieval Routes:
+      - Content: chapters/17-study-methods-retrieval/index.md
+      - Quiz: chapters/17-study-methods-retrieval/quiz.md
+    - 18. Knowledge Management Programs and Change:
+      - Content: chapters/18-km-programs-change/index.md
+      - Quiz: chapters/18-km-programs-change/quiz.md
+    - 19. Enterprise Integration of Personal Knowledge Graphs:
+      - Content: chapters/19-enterprise-integration/index.md
+      - Quiz: chapters/19-enterprise-integration/quiz.md
+    - 20. Practice Projects and Capstone Work:
+      - Content: chapters/20-practice-capstone/index.md
+      - Quiz: chapters/20-practice-capstone/quiz.md
   
   - MicroSims:
       - List of MicroSims: sims/index.md
@@ -115,6 +155,8 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Glossary Quality Report: learning-graph/glossary-quality-report.md
+      - Quiz Generation Report: learning-graph/quiz-generation-report.md
       - Mascot Test Page: learning-graph/mascot-test.md
 
   - Glossary: glossary.md
@@ -133,7 +175,7 @@ theme:
   # declares img/cover.png).
   custom_dir: overrides
   logo: img/mascot/neutral.png
-  # favicon: img/favicon.ico
+  favicon: img/favicon.ico
   palette:
     primary: 'deep purple'
     accent: 'cyan'
