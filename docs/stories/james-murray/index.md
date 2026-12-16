@@ -10,7 +10,7 @@ social:
 
 # Slips from Everywhere: James Murray and the Dictionary Built by Strangers
 
-<!-- ![](./cover.png) -->
+![Slips from Everywhere: James Murray and the Dictionary Built by Strangers](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -32,7 +32,7 @@ Imagine a reference work that records where each English word came from and how 
 
 ## Panel 1: A Dictionary Adrift
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A Dictionary Adrift](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -50,7 +50,7 @@ The Philological Society sets out in the late 1850s to make a dictionary on hist
 
 ## Panel 2: The Schoolmaster's Bargain
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: The Schoolmaster's Bargain](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -63,7 +63,7 @@ Murray left school at 14 in the Scottish Borders and kept studying languages on 
 
 ## Panel 3: The Iron Scriptorium
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: The Iron Scriptorium](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -76,7 +76,7 @@ Murray puts up a shed of corrugated iron and calls it the Scriptorium, after the
 
 ## Panel 4: An Appeal to Readers
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: An Appeal to Readers](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -89,7 +89,7 @@ In April 1879 Murray appeals to English readers to search books and send in quot
 
 ## Panel 5: The Daily Flood
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: The Daily Flood](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Post arrives in quantities that no one person can read and file, by some account
 
 ## Panel 6: Too Many Oddities
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Too Many Oddities](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -115,7 +115,7 @@ Contributors vary enormously in care and volume. Many readers notice the strange
 
 ## Panel 7: One Word, One Entry
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: One Word, One Entry](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -128,7 +128,7 @@ The merge happens word by word: editors group a word's slips by sense, choose th
 
 ## Panel 8: The One That Got Away
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: The One That Got Away](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -141,7 +141,7 @@ The first installment, A to Ant, appears in 1884, and the first volume follows i
 
 ## Panel 9: Finished by Others
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Finished by Others](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)

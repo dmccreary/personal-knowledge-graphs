@@ -10,7 +10,7 @@ social:
 
 # Why Did We Decide That?
 
-<!-- ![](./cover.png) -->
+![Why Did We Decide That?](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -34,7 +34,7 @@ Every team inherits choices it did not make. Some are leftovers that should go, 
 
 ## Panel 1: One File a Night
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: One File a Night](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -54,7 +54,7 @@ Jordan has led the team for two weeks. Clinics want invoices to reach their bill
 
 ## Panel 2: Nobody Knows
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Nobody Knows](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ Jordan asks why the file goes only once a night. Dev thinks it saves server cost
 
 ## Panel 3: One Line in a Summary
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: One Line in a Summary](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -84,7 +84,7 @@ The meeting archive turns up an AI-written summary dated March 12. It contains o
 
 ## Panel 4: Check the Transcript
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: Check the Transcript](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -99,7 +99,7 @@ Mei suggests checking the summary against its transcript, which the team's reten
 
 ## Panel 5: The Expensive Mistake
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: The Expensive Mistake](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -114,7 +114,7 @@ The rest of the transcript explains the meeting. A test had sent invoices twice 
 
 ## Panel 6: Ask Before Acting
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Ask Before Acting](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -129,7 +129,7 @@ A transcript shows what was true in March, not what is true now. Jordan announce
 
 ## Panel 7: Write the Record
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Write the Record](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -144,7 +144,7 @@ The team writes decision record D-001 for the March choice and labels it as reco
 
 ## Panel 8: A Different Fix
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: A Different Fix](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -159,7 +159,7 @@ Now the team can ask what the clinics need, which is to see that each invoice is
 
 ## Panel 9: The Day the Reason Expires
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: The Day the Reason Expires](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)

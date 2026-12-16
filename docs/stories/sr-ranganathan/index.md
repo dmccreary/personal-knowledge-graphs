@@ -10,7 +10,7 @@ social:
 
 # The Librarian Who Took Subjects Apart: S. R. Ranganathan
 
-<!-- ![](./cover.png) -->
+![The Librarian Who Took Subjects Apart: S. R. Ranganathan](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ A book sits on one shelf, but its subject rarely sits in one box. A study of how
 
 ## Panel 1: The Mathematician
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: The Mathematician](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -47,7 +47,7 @@ Shiyali Ramamrita Ranganathan, born in 1892, studied mathematics at Madras Chris
 
 ## Panel 2: The Job Nobody Trained For
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: The Job Nobody Trained For](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -58,7 +58,7 @@ In 1923 the University of Madras created the post of University Librarian. About
 
 ## Panel 3: One Slot for Many Subjects
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: One Slot for Many Subjects](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ Ranganathan sailed to England in September 1924 and studied at University Colleg
 
 ## Panel 4: A Toy Shop Revelation
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: A Toy Shop Revelation](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -80,7 +80,7 @@ In a London store, Ranganathan watched a salesman build different toys from one 
 
 ## Panel 5: Facets on the Voyage Home
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Facets on the Voyage Home](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -91,7 +91,7 @@ He had begun drafting a new scheme in England and kept refining it on the voyage
 
 ## Panel 6: Books Are for Use
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Books Are for Use](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Back in Madras, Ranganathan did not ask to return to mathematics. He opened the 
 
 ## Panel 7: The Colon Classification
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: The Colon Classification](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -113,7 +113,7 @@ The first edition of the Colon Classification appeared in 1933. Its mature form 
 
 ## Panel 8: The Idea Outlives the Codes
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: The Idea Outlives the Codes](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)

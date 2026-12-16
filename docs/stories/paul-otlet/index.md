@@ -10,7 +10,7 @@ social:
 
 # The Paper Internet: Paul Otlet's Mundaneum
 
-<!-- ![](./cover.png) -->
+![The Paper Internet: Paul Otlet's Mundaneum](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -32,7 +32,7 @@ Around 1900, printed matter was multiplying faster than anyone could track it. T
 
 ## Panel 1: The Boy Among Books
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: The Boy Among Books](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -50,7 +50,7 @@ Paul Otlet is born in Brussels on 23 August 1868, and his mother dies when he is
 
 ## Panel 2: Two Lawyers
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Two Lawyers](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -63,7 +63,7 @@ Otlet earns a law degree in 1890, but legal work holds his interest less than th
 
 ## Panel 3: One Fact, One Card
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: One Fact, One Card](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -76,7 +76,7 @@ Otlet argues that a book is a container, and that the valuable information sits 
 
 ## Panel 4: The Universal Repertory
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: The Universal Repertory](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -89,7 +89,7 @@ In 1895 the two found the International Institute of Bibliography and start the 
 
 ## Panel 5: Numbers That Link
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Numbers That Link](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Filing millions of cards needs more than the alphabet. Otlet and La Fontaine exp
 
 ## Panel 6: Ask the Index
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Ask the Index](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -115,7 +115,7 @@ The institute answers questions by mail and telegraph for a fee, sending back co
 
 ## Panel 7: Peace and War
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Peace and War](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -128,7 +128,7 @@ La Fontaine wins the 1913 Nobel Peace Prize and puts the winnings into their ven
 
 ## Panel 8: The Mundaneum
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: The Mundaneum](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -141,7 +141,7 @@ The government grants space in the Cinquantenaire palace, where the index, museu
 
 ## Panel 9: The Radiated Library
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: The Radiated Library](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -154,7 +154,7 @@ In 1934 Otlet publishes <em>Traité de documentation</em>, which describes reade
 
 ## Panel 10: Cleared Out
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: Cleared Out](./panel-10.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
@@ -167,7 +167,7 @@ German forces occupy Belgium in 1940, and the occupiers clear the Mundaneum's ro
 
 ## Panel 11: An Unfinished Desk
 
-<!-- ![](./panel-11.png) -->
+![Panel 11: An Unfinished Desk](./panel-11.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
@@ -180,7 +180,7 @@ Otlet keeps writing notes among the salvaged collections, helped by a few loyal 
 
 ## Panel 12: The Office Under Dust
 
-<!-- ![](./panel-12.png) -->
+![Panel 12: The Office Under Dust](./panel-12.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)

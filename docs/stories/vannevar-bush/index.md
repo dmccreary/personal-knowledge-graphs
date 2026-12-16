@@ -10,7 +10,7 @@ social:
 
 # As We May Think: Vannevar Bush Imagines the Memex
 
-<!-- ![](./cover.png) -->
+![As We May Think: Vannevar Bush Imagines the Memex](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ By 1945, science had shown what large teams could do, and it had produced a moun
 
 ## Panel 1: The Analog Engineer
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: The Analog Engineer](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -47,7 +47,7 @@ Vannevar Bush was an electrical engineer at MIT who liked machines that helped p
 
 ## Panel 2: Running the War's Science
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Running the War's Science](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -58,7 +58,7 @@ In 1940 Bush persuaded President Roosevelt to create the National Defense Resear
 
 ## Panel 3: Drowning in Record
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Drowning in Record](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ The idea had been brewing for years. Bush had worked on a microfilm selector in 
 
 ## Panel 4: One Item, One Place
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: One Item, One Place](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -80,7 +80,7 @@ Libraries and files sorted items by alphabet or number, so each item sat in one 
 
 ## Panel 5: The Desk
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: The Desk](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -91,7 +91,7 @@ He called the device a *memex*: a desk holding a person's books, records and let
 
 ## Panel 6: Blazing a Trail
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Blazing a Trail](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Bush's example follows someone studying why the short Turkish bow apparently out
 
 ## Panel 7: Sent into the World
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: Sent into the World](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -113,7 +113,7 @@ In July 1945, *The Atlantic Monthly* published the essay as "As We May Think," a
 
 ## Panel 8: Other People Build It
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: Other People Build It](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)

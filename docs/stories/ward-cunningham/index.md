@@ -10,7 +10,7 @@ social:
 
 # The Quickest Way to Edit: Ward Cunningham and the First Wiki
 
-<!-- ![](./cover.png) -->
+![The Quickest Way to Edit: Ward Cunningham and the First Wiki](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -34,7 +34,7 @@ Programmers often solve the same problem twice, down the hall or across the worl
 
 ## Panel 1: Knowledge Walking Around
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: Knowledge Walking Around](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -54,7 +54,7 @@ At Tektronix, an Oregon maker of electronic instruments, Ward Cunningham worked 
 
 ## Panel 2: A Stack of Cards
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: A Stack of Cards](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ Fellow programmer Kent Beck showed Cunningham HyperCard, a program for making st
 
 ## Panel 3: The Line at the Desk
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: The Line at the Desk](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -84,7 +84,7 @@ Cunningham asked coworkers to write cards about themselves, their projects and t
 
 ## Panel 4: Quick, Quick
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: Quick, Quick](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -99,7 +99,7 @@ In 1994 Cunningham began writing a web version to support the Portland Pattern R
 
 ## Panel 5: Name It and It Exists
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Name It and It Exists](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -114,7 +114,7 @@ WikiWikiWeb opened to the public on March 25, 1995. Anyone visiting could edit a
 
 ## Panel 6: An Invitation
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: An Invitation](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -129,7 +129,7 @@ On May 1, 1995, Cunningham invited a group of programmers to take part. "The pla
 
 ## Panel 7: What Grew From It
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: What Grew From It](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)

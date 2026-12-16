@@ -10,7 +10,7 @@ social:
 
 # The Demo: Douglas Engelbart Shows the Future in 90 Minutes
 
-<!-- ![](./cover.png) -->
+![The Demo: Douglas Engelbart Shows the Future in 90 Minutes](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -31,7 +31,7 @@ Douglas Engelbart thought the world's problems were growing faster than our abil
 
 ## Panel 1: A Magazine in the Pacific
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A Magazine in the Pacific](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -47,7 +47,7 @@ Engelbart served as a navy radar technician in the Philippines at the end of the
 
 ## Panel 2: The Drive to Work
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: The Drive to Work](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -58,7 +58,7 @@ After college he went to work at the Ames laboratory of the National Advisory Co
 
 ## Panel 3: A Radar Screen for Thought
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: A Radar Screen for Thought](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ His radar training suggested a picture: a person at a screen, moving through inf
 
 ## Panel 4: Writing the Blueprint
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: Writing the Blueprint](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -80,7 +80,7 @@ Engelbart joined Stanford Research Institute in 1957. In 1962, with Air Force re
 
 ## Panel 5: A Lab of Their Own
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: A Lab of Their Own](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -91,7 +91,7 @@ Funding from the Defense Department's Advanced Research Projects Agency, and the
 
 ## Panel 6: A Mouse and Five Keys
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: A Mouse and Five Keys](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ People needed a fast way to point at things on a screen. Bill English built the 
 
 ## Panel 7: They Use What They Build
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: They Use What They Build](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -113,7 +113,7 @@ The team wrote its plans, programs and notes inside NLS itself. Documents were b
 
 ## Panel 8: Staging the Gamble
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: Staging the Gamble](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -124,7 +124,7 @@ Engelbart decided to show the system at a major computing conference in San Fran
 
 ## Panel 9: December 9, 1968
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: December 9, 1968](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -135,7 +135,7 @@ The lights went down at the Fall Joint Computer Conference. Instead of standing 
 
 ## Panel 10: The Shopping List
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: The Shopping List](./panel-10.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
@@ -146,7 +146,7 @@ One example was the errand list his wife had asked him to pick up on the way hom
 
 ## Panel 11: Two Places, One Document
 
-<!-- ![](./panel-11.png) -->
+![Panel 11: Two Places, One Document](./panel-11.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
@@ -157,7 +157,7 @@ Then colleagues appeared on the screen from Menlo Park. Bill Paxton spoke with E
 
 ## Panel 12: The Slow Payoff
 
-<!-- ![](./panel-12.png) -->
+![Panel 12: The Slow Payoff](./panel-12.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)

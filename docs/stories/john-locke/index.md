@@ -10,7 +10,7 @@ social:
 
 # The Philosopher's Index: John Locke Tames His Notebooks
 
-<!-- ![](./cover.png) -->
+![The Philosopher's Index: John Locke Tames His Notebooks](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -32,7 +32,7 @@ Educated readers in the seventeenth century copied quotations, facts, and ideas 
 
 ## Panel 1: A Student's First Notebooks
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A Student's First Notebooks](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -50,7 +50,7 @@ Locke arrives at Christ Church, Oxford, in 1652 and soon begins keeping commonpl
 
 ## Panel 2: Somewhere in Here
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Somewhere in Here](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -63,7 +63,7 @@ A passage Locke remembers copying refuses to turn up. Notes written in order of 
 
 ## Panel 3: Two Pages for Everything
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Two Pages for Everything](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -76,7 +76,7 @@ Locke's answer is an index that fits on the first two facing pages. He lists twe
 
 ## Panel 4: Head in the Margin
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: Head in the Margin](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -89,7 +89,7 @@ To file a note about letters under the Latin head <em>Epistola</em>, Locke looks
 
 ## Panel 5: A Trifle Worth Publishing
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: A Trifle Worth Publishing](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Locke shares the method with friends, among them the French scholar Nicolas Toin
 
 ## Panel 6: Readers He Never Met
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Readers He Never Met](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)

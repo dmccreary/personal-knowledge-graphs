@@ -10,7 +10,7 @@ social:
 
 # Everything Is Deeply Intertwingled: Ted Nelson and Xanadu
 
-<!-- ![](./cover.png) -->
+![Everything Is Deeply Intertwingled: Ted Nelson and Xanadu](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -32,7 +32,7 @@ Every time you click a link, you use a word that Ted Nelson invented. He imagine
 
 ## Panel 1: Water Through His Fingers
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: Water Through His Fingers](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -50,7 +50,7 @@ Years later, Ted Nelson described a memory from when he was four or five. His gr
 
 ## Panel 2: The Term Paper That Would Not End
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: The Term Paper That Would Not End](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -63,7 +63,7 @@ In 1960 Nelson began graduate study at Harvard. For a course project he set out 
 
 ## Panel 3: A New Word
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: A New Word](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -76,7 +76,7 @@ Nelson rejected the straight line of pages and chapters as the only shape for wr
 
 ## Panel 4: A Palace Called Xanadu
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: A Palace Called Xanadu](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -89,7 +89,7 @@ While advising the publisher Harcourt, Brace in 1967, Nelson gave his system a n
 
 ## Panel 5: The Machine Goes Back
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: The Machine Goes Back](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ A programmer named Cal Daniels completed the first demonstration version of Xana
 
 ## Panel 6: Two Books in One
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Two Books in One](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -115,7 +115,7 @@ Nelson turned to ordinary readers with *Computer Lib/Dream Machines*, two books 
 
 ## Panel 7: The Swarthmore Summer
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: The Swarthmore Summer](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -128,7 +128,7 @@ In 1979 Nelson gathered a small band of programmers in Swarthmore, Pennsylvania,
 
 ## Panel 8: Money at Last, Then Gone
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: Money at Last, Then Gone](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -141,7 +141,7 @@ In 1988 the software company Autodesk, led by John Walker, agreed to buy 80 perc
 
 ## Panel 9: The Web, and the Idea That Stayed
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: The Web, and the Idea That Stayed](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)

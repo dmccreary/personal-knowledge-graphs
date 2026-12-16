@@ -10,7 +10,7 @@ social:
 
 # Stacks of Cards: Bill Atkinson Gives Everyone HyperCard
 
-<!-- ![](./cover.png) -->
+![Stacks of Cards: Bill Atkinson Gives Everyone HyperCard](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -32,7 +32,7 @@ Before most people had heard of the web, many Macintosh owners were already maki
 
 ## Panel 1: From Neurons to Pixels
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: From Neurons to Pixels](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -50,7 +50,7 @@ Bill Atkinson was born in Iowa in 1951 and grew up in California. At the Univers
 
 ## Panel 2: Employee Number 51
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: Employee Number 51](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -63,7 +63,7 @@ Steve Jobs persuaded Atkinson to join at once, and he became employee number 51.
 
 ## Panel 3: Drawing at Speed
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Drawing at Speed](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -76,7 +76,7 @@ A screen made of dots has to be redrawn fast, or a computer feels stuck. Atkinso
 
 ## Panel 4: A Paintbox for Everyone
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: A Paintbox for Everyone](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -89,7 +89,7 @@ When the Macintosh arrived in 1984, it came with MacPaint, Atkinson's drawing pr
 
 ## Panel 5: A Night Under the Stars
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: A Night Under the Stars](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Atkinson's next idea, a light handheld computer he called Magic Slate, was beyon
 
 ## Panel 6: Cards, Buttons, Links
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Cards, Buttons, Links](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -115,7 +115,7 @@ The idea was plain enough to explain with paper. A *card* held fields, pictures 
 
 ## Panel 7: A Language You Can Read
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: A Language You Can Read](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -128,7 +128,7 @@ Dan Winkler began building the program's scripting language, HyperTalk, in 1986.
 
 ## Panel 8: Free with Every Mac
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: Free with Every Mac](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -141,7 +141,7 @@ Atkinson agreed to give HyperCard to Apple only if the company released it free 
 
 ## Panel 9: Everyone Is a Maker
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Everyone Is a Maker](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -154,7 +154,7 @@ Teachers made lessons, hobbyists made catalogs and publishers made electronic bo
 
 ## Panel 10: Drifting
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: Drifting](./panel-10.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
@@ -167,7 +167,7 @@ Apple moved HyperCard to its software subsidiary Claris, which split the develop
 
 ## Panel 11: Switched Off
 
-<!-- ![](./panel-11.png) -->
+![Panel 11: Switched Off](./panel-11.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
@@ -180,7 +180,7 @@ Apple reassigned the HyperCard engineers in 2000 and withdrew the product from s
 
 ## Panel 12: What the Stacks Taught
 
-<!-- ![](./panel-12.png) -->
+![Panel 12: What the Stacks Taught](./panel-12.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)

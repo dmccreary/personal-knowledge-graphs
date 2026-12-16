@@ -10,7 +10,7 @@ social:
 
 # The Slip Box That Talked Back: Niklas Luhmann's Zettelkasten
 
-<!-- ![](./cover.png) -->
+![The Slip Box That Talked Back: Niklas Luhmann's Zettelkasten](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -32,7 +32,7 @@ Niklas Luhmann published hundreds of works on law, love, money, art and the whol
 
 ## Panel 1: After the War
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: After the War](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -50,7 +50,7 @@ Luhmann was born in Lüneburg, Germany, in 1927. As a teenager he was drafted to
 
 ## Panel 2: The Trouble with Folders
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: The Trouble with Folders](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -63,7 +63,7 @@ Luhmann read far beyond law, into philosophy, organization theory and sociology.
 
 ## Panel 3: One Idea, One Slip
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: One Idea, One Slip](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -76,7 +76,7 @@ By day Luhmann worked as a civil servant, from 1955 at the Lower Saxony Ministry
 
 ## Panel 4: An Address for Every Slip
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: An Address for Every Slip](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -89,7 +89,7 @@ Each slip received a fixed number that never changed. If slip 1/1 was followed b
 
 ## Panel 5: Branches Inside Branches
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: Branches Inside Branches](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -102,7 +102,7 @@ Because there was always room between two slips, the file could grow inward with
 
 ## Panel 6: Links Across the Box
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: Links Across the Box](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -115,7 +115,7 @@ Position was only half the system. On one slip Luhmann wrote the numbers of othe
 
 ## Panel 7: The Index at the Door
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: The Index at the Door](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -128,7 +128,7 @@ With no table of contents, how could anything be found again? Luhmann kept a key
 
 ## Panel 8: A New Box for a New Science
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: A New Box for a New Science](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
@@ -141,7 +141,7 @@ In 1960 and 1961 Luhmann spent a leave year at Harvard, where he heard the socio
 
 ## Panel 9: Thirty Years, No Cost
 
-<!-- ![](./panel-09.png) -->
+![Panel 9: Thirty Years, No Cost](./panel-09.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 09. Do not include the panel number in the image.)
@@ -154,7 +154,7 @@ Luhmann became a professor of sociology at the new University of Bielefeld, one 
 
 ## Panel 10: A Partner That Surprises
 
-<!-- ![](./panel-10.png) -->
+![Panel 10: A Partner That Surprises](./panel-10.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 10. Do not include the panel number in the image.)
@@ -167,7 +167,7 @@ In 1981 Luhmann published a short account called "Communication with Slip Boxes.
 
 ## Panel 11: The Work Pours Out
 
-<!-- ![](./panel-11.png) -->
+![Panel 11: The Work Pours Out](./panel-11.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 11. Do not include the panel number in the image.)
@@ -180,7 +180,7 @@ Books and articles followed year after year, including *Social Systems* in 1984.
 
 ## Panel 12: The Box Outlives Him
 
-<!-- ![](./panel-12.png) -->
+![Panel 12: The Box Outlives Him](./panel-12.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 12. Do not include the panel number in the image.)

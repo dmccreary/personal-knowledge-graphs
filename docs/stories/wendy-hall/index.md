@@ -10,7 +10,7 @@ social:
 
 # Links of Their Own: Wendy Hall and Microcosm
 
-<!-- ![](./cover.png) -->
+![Links of Their Own: Wendy Hall and Microcosm](./cover.png)
 
 <details>
 <summary>Cover Image Prompt</summary>
@@ -34,7 +34,7 @@ Click a link on a web page and it feels like part of the page. It was put there 
 
 ## Panel 1: A Mathematician Changes Course
 
-<!-- ![](./panel-01.png) -->
+![Panel 1: A Mathematician Changes Course](./panel-01.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 01. Do not include the panel number in the image.)
@@ -54,7 +54,7 @@ Wendy Hall trained as a mathematician, with a doctorate from the University of S
 
 ## Panel 2: An Archive Arrives
 
-<!-- ![](./panel-02.png) -->
+![Panel 2: An Archive Arrives](./panel-02.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 02. Do not include the panel number in the image.)
@@ -69,7 +69,7 @@ In the late 1980s the papers of Lord Mountbatten, the last Viceroy of India, cam
 
 ## Panel 3: Too Many Links to Draw
 
-<!-- ![](./panel-03.png) -->
+![Panel 3: Too Many Links to Draw](./panel-03.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 03. Do not include the panel number in the image.)
@@ -84,7 +84,7 @@ Linking by hand meant marking one spot in one document and pointing it at one de
 
 ## Panel 4: The Linkbase
 
-<!-- ![](./panel-04.png) -->
+![Panel 4: The Linkbase](./panel-04.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 04. Do not include the panel number in the image.)
@@ -99,7 +99,7 @@ With Andrew Fountain, Hugh Davis and Ian Heath, Hall built Microcosm. Its links 
 
 ## Panel 5: One Word, Many Readers
 
-<!-- ![](./panel-05.png) -->
+![Panel 5: One Word, Many Readers](./panel-05.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 05. Do not include the panel number in the image.)
@@ -114,7 +114,7 @@ Microcosm offered what its makers called generic links, attached to a word or ph
 
 ## Panel 6: A Demonstration Across the Room
 
-<!-- ![](./panel-06.png) -->
+![Panel 6: A Demonstration Across the Room](./panel-06.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 06. Do not include the panel number in the image.)
@@ -129,7 +129,7 @@ The team presented Microcosm to the research community at a European hypertext c
 
 ## Panel 7: The Simpler Path Wins
 
-<!-- ![](./panel-07.png) -->
+![Panel 7: The Simpler Path Wins](./panel-07.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 07. Do not include the panel number in the image.)
@@ -144,7 +144,7 @@ The web grew with astonishing speed. Hall and colleagues did not ignore it: a 19
 
 ## Panel 8: The Question Stays Open
 
-<!-- ![](./panel-08.png) -->
+![Panel 8: The Question Stays Open](./panel-08.png){ loading=lazy }
 
 <details><summary>Image Prompt</summary>
 (This is Panel 08. Do not include the panel number in the image.)
