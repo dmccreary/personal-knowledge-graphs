@@ -1,5 +1,5 @@
 ---
-title: Stories
+title: PKG Stories
 hide:
   - toc
 description: Graphic-novel stories about the people and problems behind personal knowledge graphs, from commonplace books to HyperCard and decision records.
