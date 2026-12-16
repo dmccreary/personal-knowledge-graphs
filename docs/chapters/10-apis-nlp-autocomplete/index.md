@@ -168,7 +168,7 @@ A accepts too little and interrupts often. B is liked but too slow for the typin
 
 #### Diagram: Autocomplete Service Evaluator
 
-<iframe src="../../sims/autocomplete-service-evaluator/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/autocomplete-service-evaluator/main.html" width="100%" height="666px"></iframe>
 
 [Run Autocomplete Service Evaluator Fullscreen](../../sims/autocomplete-service-evaluator/main.html){ .md-button .md-button--primary }
 

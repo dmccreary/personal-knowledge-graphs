@@ -135,7 +135,7 @@ A quick method: for each decision and action item, find the line that supports i
 
 #### Diagram: Meeting Summary Verifier
 
-<iframe src="../../sims/meeting-summary-verifier/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/meeting-summary-verifier/main.html" width="100%" height="850px"></iframe>
 
 [Run Meeting Summary Verifier Fullscreen](../../sims/meeting-summary-verifier/main.html){ .md-button .md-button--primary }
 

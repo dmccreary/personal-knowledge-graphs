@@ -164,7 +164,7 @@ RETURN DISTINCT earlier.id, earlier.status
 
 #### Diagram: Decision History Explorer
 
-<iframe src="../../sims/decision-history-explorer/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/decision-history-explorer/main.html" width="100%" height="784px"></iframe>
 
 [Run Decision History Explorer Fullscreen](../../sims/decision-history-explorer/main.html){ .md-button .md-button--primary }
 

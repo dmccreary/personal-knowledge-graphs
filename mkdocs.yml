@@ -33,71 +33,31 @@ copyright: 'Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/
 # optimized for wide landscape screens.
 nav:
   - Home: index.md
+  - About This Book: about.md
   - Course Description: course-description.md
-
-  - Introduction:
-      - About This Book: intro/about.md
-      - Book Outline: intro/outline.md
-      - What is a PKG?: intro/what-is-a-pkg.md
-
-  - Key Concepts:
-      - Registry vs. Repository: concepts/registry-vs-repository.md
-
-  - Trends and Evidence:
-      - Trends Since 2022: trends/index.md
-      - Evidence About Practice: evidence/index.md
-
-  - Tools:
-      - Overview: tools/index.md
-      - Obsidian: tools/obsidian.md
-      - Roam Research: tools/roam-research.md
-      - Notion: tools/notion.md
-      - Newer and AI-Native Tools: tools/newer-tools.md
-
-  - Integration:
-      - Introduction: integration/index.md
-      - Markdown: integration/markdown.md
-      - Importing: integration/importing.md
-      - Exporting: integration/exporting.md
-      - Flat Files: integration/flat-files.md
-      - RDF: integration/rdf.md
-      - Labeled Property Graphs: integration/lpg.md
-      - Formal Ontologies: integration/formal-ontologies.md
-      - NLP: integration/nlp.md
-      - Autocomplete: integration/autocomplete.md
-
   - Chapters:
-      - List of Chapters: chapters/index.md
-      - 1. Foundations of Personal Knowledge Management: chapters/01-foundations-of-pkm/index.md
-      - 2. Note-Taking Methods and Linked Notes: chapters/02-note-taking-methods/index.md
-      - 3. Graph Foundations for Linked Notes: chapters/03-graph-foundations/index.md
-      - 4. Knowledge Graphs and Knowledge Representation: chapters/04-knowledge-graphs/index.md
-      - 5. Property Graphs, Cypher and GQL, and the Legacy Semantic Web: chapters/05-property-graphs-queries/index.md
-      - 6. Open Formats and Local-First Storage: chapters/06-open-formats-storage/index.md
-      - 7. Links, Blocks, Properties and Canvases: chapters/07-links-blocks-properties/index.md
-      - 8. Obsidian, Roam Research, Notion and Tool Releases: chapters/08-obsidian-roam-notion/index.md
-      - 9. Importing, Exporting and Mapping Notes: chapters/09-import-export-mapping/index.md
-      - 10. APIs, NLP Services and Autocomplete: chapters/10-apis-nlp-autocomplete/index.md
-      - 11. Security, Privacy and Ownership of Personal Knowledge: chapters/11-security-privacy-ownership/index.md
-      - 12. Language Models, AI Assistants, Agents and MCP: chapters/12-llms-agents-mcp/index.md
-      - 13. Agent Access, the LLM Wiki and Agent Memory: chapters/13-agent-access-llm-wiki/index.md
-      - 14. AI Meeting Notetakers: chapters/14-ai-meeting-notetakers/index.md
-      - 15. Decision Records, Decision History and Decision Prediction: chapters/15-decision-records/index.md
-      - 16. Evidence and Source Grading: chapters/16-evidence-source-grading/index.md
-      - 17. Study Methods and Retrieval Routes: chapters/17-study-methods-retrieval/index.md
-      - 18. Knowledge Management Programs and Change: chapters/18-km-programs-change/index.md
-      - 19. Enterprise Integration of Personal Knowledge Graphs: chapters/19-enterprise-integration/index.md
-      - 20. Practice Projects and Capstone Work: chapters/20-practice-capstone/index.md
-
-  - Learning Graph:
-      - Introduction: learning-graph/index.md
-      - Course Description Assessment: learning-graph/course-description-assessment.md
-      - Concept Enumeration: learning-graph/concept-list.md
-      - Graph Quality Analysis: learning-graph/quality-metrics.md
-      - Concept Taxonomy: learning-graph/concept-taxonomy.md
-      - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
-      - Mascot Test Page: learning-graph/mascot-test.md
-
+    - List of Chapters: chapters/index.md
+    - 1. Foundations of Personal Knowledge Management: chapters/01-foundations-of-pkm/index.md
+    - 2. Note-Taking Methods and Linked Notes: chapters/02-note-taking-methods/index.md
+    - 3. Graph Foundations for Linked Notes: chapters/03-graph-foundations/index.md
+    - 4. Knowledge Graphs and Knowledge Representation: chapters/04-knowledge-graphs/index.md
+    - 5. Property Graphs, Cypher and GQL, and the Legacy Semantic Web: chapters/05-property-graphs-queries/index.md
+    - 6. Open Formats and Local-First Storage: chapters/06-open-formats-storage/index.md
+    - 7. Links, Blocks, Properties and Canvases: chapters/07-links-blocks-properties/index.md
+    - 8. Obsidian, Roam Research, Notion and Tool Releases: chapters/08-obsidian-roam-notion/index.md
+    - 9. Importing, Exporting and Mapping Notes: chapters/09-import-export-mapping/index.md
+    - 10. APIs, NLP Services and Autocomplete: chapters/10-apis-nlp-autocomplete/index.md
+    - 11. Security, Privacy and Ownership of Personal Knowledge: chapters/11-security-privacy-ownership/index.md
+    - 12. Language Models, AI Assistants, Agents and MCP: chapters/12-llms-agents-mcp/index.md
+    - 13. Agent Access, the LLM Wiki and Agent Memory: chapters/13-agent-access-llm-wiki/index.md
+    - 14. AI Meeting Notetakers: chapters/14-ai-meeting-notetakers/index.md
+    - 15. Decision Records, Decision History and Decision Prediction: chapters/15-decision-records/index.md
+    - 16. Evidence and Source Grading: chapters/16-evidence-source-grading/index.md
+    - 17. Study Methods and Retrieval Routes: chapters/17-study-methods-retrieval/index.md
+    - 18. Knowledge Management Programs and Change: chapters/18-km-programs-change/index.md
+    - 19. Enterprise Integration of Personal Knowledge Graphs: chapters/19-enterprise-integration/index.md
+    - 20. Practice Projects and Capstone Work: chapters/20-practice-capstone/index.md
+  
   - MicroSims:
       - List of MicroSims: sims/index.md
       - Autocomplete Service Evaluator: sims/autocomplete-service-evaluator/index.md
@@ -129,7 +89,33 @@ nav:
       - Typed Versus Untyped Links: sims/typed-versus-untyped-links/index.md
 
   - Appendices:
+      - Trends Since 2022: trends/index.md
+      - Evidence About Practice: evidence/index.md
+      - Tools Overview: tools/index.md
+      - Obsidian: tools/obsidian.md
+      - Roam Research: tools/roam-research.md
+      - Notion: tools/notion.md
+      - Newer and AI-Native Tools: tools/newer-tools.md
+      - Introduction Overview: integration/index.md
+      - Markdown: integration/markdown.md
+      - Importing: integration/importing.md
+      - Exporting: integration/exporting.md
+      - Flat Files: integration/flat-files.md
+      - RDF: integration/rdf.md
+      - Labeled Property Graphs: integration/lpg.md
+      - Formal Ontologies: integration/formal-ontologies.md
+      - NLP: integration/nlp.md
+      - Autocomplete: integration/autocomplete.md
       - 'Chapter 14: Integrating PKGs into the Enterprise': appendices/chapter-14/index.md
+
+  - Learning Graph and Administration:
+      - Introduction: learning-graph/index.md
+      - Course Description Assessment: learning-graph/course-description-assessment.md
+      - Concept Enumeration: learning-graph/concept-list.md
+      - Graph Quality Analysis: learning-graph/quality-metrics.md
+      - Concept Taxonomy: learning-graph/concept-taxonomy.md
+      - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Mascot Test Page: learning-graph/mascot-test.md
 
   - Glossary: glossary.md
   - References: references.md

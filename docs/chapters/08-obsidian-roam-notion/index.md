@@ -116,7 +116,7 @@ The October 19 note says its model router gives results similar to two named mod
 
 #### Diagram: Tool Release Timeline
 
-<iframe src="../../sims/tool-release-timeline/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/tool-release-timeline/main.html" width="100%" height="820px"></iframe>
 
 [Run Tool Release Timeline Fullscreen](../../sims/tool-release-timeline/main.html){ .md-button .md-button--primary }
 
@@ -195,7 +195,7 @@ A useful **tool comparison** uses criteria that follow from your needs, not a fe
 
 #### Diagram: Release Note Claim Sorter
 
-<iframe src="../../sims/release-note-claim-sorter/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/release-note-claim-sorter/main.html" width="100%" height="636px"></iframe>
 
 [Run Release Note Claim Sorter Fullscreen](../../sims/release-note-claim-sorter/main.html){ .md-button .md-button--primary }
 

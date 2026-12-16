@@ -215,7 +215,7 @@ Build URIs from stable identifiers and not titles. An untyped link should become
 
 #### Diagram: Markdown to Property Graph Converter
 
-<iframe src="../../sims/markdown-to-property-graph/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/markdown-to-property-graph/main.html" width="100%" height="940px"></iframe>
 
 [Run Markdown to Property Graph Converter Fullscreen](../../sims/markdown-to-property-graph/main.html){ .md-button .md-button--primary }
 

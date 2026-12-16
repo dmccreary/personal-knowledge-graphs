@@ -132,7 +132,7 @@ A **query block** is a query written inside a note whose results are displayed i
 
 #### Diagram: Link and Block Structure Explorer
 
-<iframe src="../../sims/link-block-structure-explorer/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/link-block-structure-explorer/main.html" width="100%" height="716px"></iframe>
 
 [Run Link and Block Structure Explorer Fullscreen](../../sims/link-block-structure-explorer/main.html){ .md-button .md-button--primary }
 

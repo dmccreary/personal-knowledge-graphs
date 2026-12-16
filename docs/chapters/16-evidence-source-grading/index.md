@@ -135,7 +135,7 @@ The last column is the one that changes minds. Writing it forces you to see the 
 
 #### Diagram: Source Grading Sorter
 
-<iframe src="../../sims/source-grading-sorter/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/source-grading-sorter/main.html" width="100%" height="656px"></iframe>
 
 [Run Source Grading Sorter Fullscreen](../../sims/source-grading-sorter/main.html){ .md-button .md-button--primary }
 

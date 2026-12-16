@@ -1,5 +1,5 @@
 // Capture to Retrieval Flow MicroSim (Mermaid)
-// CANVAS_HEIGHT: 600
+// CANVAS_HEIGHT: 660
 // The five-step cycle of personal knowledge management: Capture, Organize, Connect, Retrieve, Use, and
 // back to Capture. The learner clicks steps to reveal what each does, then reads three retrieval failures
 // and clicks the earlier step that caused each one (one attempt each). Correct: "Yes, " plus the reason;
@@ -128,9 +128,9 @@ const style = document.createElement('style');
 style.textContent = '#graph { display: flex; align-items: center; justify-content: center; padding: 8px; overflow: hidden; } ' +
   '#graph .node:focus { outline: 2px solid #483d8b; } #graph small { font-size: 13px; color: #333; }';
 document.head.appendChild(style);
-document.documentElement.style.setProperty('--sim-h', '600px');
-document.documentElement.style.setProperty('--graph-h', '420px');
-document.documentElement.style.setProperty('--graph-h-narrow', '330px');
+document.documentElement.style.setProperty('--sim-h', '660px');
+document.documentElement.style.setProperty('--graph-h', '560px');
+document.documentElement.style.setProperty('--graph-h-narrow', '272px');
 let lastW = 0;
 new ResizeObserver(() => { const w = document.getElementById('graph').clientWidth; if (Math.abs(w - lastW) > 30) { lastW = w; drawDiagram(); } }).observe(document.getElementById('graph'));
 render();

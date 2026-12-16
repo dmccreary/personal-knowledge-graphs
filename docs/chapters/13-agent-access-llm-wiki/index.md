@@ -146,7 +146,7 @@ The third row deserves thought. Chapter 1 noted that putting an idea in your own
 
 #### Diagram: LLM Wiki Operations
 
-<iframe src="../../sims/llm-wiki-operations/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/llm-wiki-operations/main.html" width="100%" height="704px"></iframe>
 
 [Run LLM Wiki Operations Fullscreen](../../sims/llm-wiki-operations/main.html){ .md-button .md-button--primary }
 

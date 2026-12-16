@@ -141,7 +141,7 @@ Use the explorer below to practice reading these features.
 
 #### Diagram: Linked Notes Graph Explorer
 
-<iframe src="../../sims/linked-notes-graph-explorer/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/linked-notes-graph-explorer/main.html" width="100%" height="760px"></iframe>
 
 [Run Linked Notes Graph Explorer Fullscreen](../../sims/linked-notes-graph-explorer/main.html){ .md-button .md-button--primary }
 
@@ -261,7 +261,7 @@ With types in place, you can now ask "which systems read a data store that has n
 
 #### Diagram: Entity and Relationship Extractor
 
-<iframe src="../../sims/entity-relationship-extractor/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/entity-relationship-extractor/main.html" width="100%" height="646px"></iframe>
 
 [Run Entity and Relationship Extractor Fullscreen](../../sims/entity-relationship-extractor/main.html){ .md-button .md-button--primary }
 

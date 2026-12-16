@@ -1,23 +1,90 @@
 {
   "title": "Capture to Retrieval Flow",
-  "description": "The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures.",
-  "creator": "Personal Knowledge Graphs",
-  "author": "Dan McCreary",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Examine the five-step path of a note from capture to use, and trace three retrieval failures back to the step that caused them.",
   "date": "2026-12-15",
-  "subject": [
-    "Personal Knowledge Graphs"
-  ],
   "type": "Interactive Simulation",
   "format": "text/html",
   "language": "en",
   "rights": "CC BY-NC-SA 4.0",
-  "identifier": "capture-to-retrieval-flow",
-  "library": "Mermaid",
-  "bloomLevel": "Analyze",
-  "bloomVerb": "examine",
-  "completion_status": "scaffold",
-  "chapter_number": 1,
-  "chapter_title": "Foundations of Personal Knowledge Management",
-  "chapter_dir": "01-foundations-of-pkm",
-  "chapter_rel_dir": "chapters/01-foundations-of-pkm"
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/capture-to-retrieval-flow/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The capture, organize, connect, retrieve and use cycle",
+    "learningObjectives": [
+      "The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures."
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerb": "examine",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Capture, organize, connect, retrieve and use, from the sections \"Personal Knowledge Management\" and \"Retrieval\" in Chapter 1."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Mermaid",
+    "version": "11",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 660
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "Mermaid",
+        "version": "11",
+        "url": "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Trace a failure that shows up at retrieval back to the earlier step that caused it",
+    "keyQuestions": [
+      "What should have happened earlier for this search to succeed?"
+    ],
+    "commonMisconceptions": [
+      "A retrieval failure is caused at the moment of searching"
+    ],
+    "assessmentOpportunities": [
+      "The idea from the hallway chat is nowhere. Which step failed?",
+      "Why is \"untitled 31\" an organize failure rather than a search failure?",
+      "A search for the vendor name finds nothing, and no related note points to it. Why is that a connect failure?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Steps",
+      "type": "click the step that caused the failure. One attempt each.",
+      "description": "click a step to reveal what it does. During the failures"
+    },
+    {
+      "name": "Start the failures",
+      "type": "button",
+      "description": "begins the three failures."
+    },
+    {
+      "name": "Next failure and See my score",
+      "type": "button",
+      "description": "move on after each answer."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "hides the step descriptions and starts again."
+    }
+  ],
+  "chapter": "01-foundations-of-pkm",
+  "completion_status": "built",
+  "canvasHeight": 660
 }

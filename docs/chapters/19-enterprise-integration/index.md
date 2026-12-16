@@ -111,7 +111,7 @@ Copying the text alone leaves broken links. Copying every linked note drags in m
 
 #### Diagram: Private to Shared Merge Simulator
 
-<iframe src="../../sims/private-to-shared-merge/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/private-to-shared-merge/main.html" width="100%" height="834px"></iframe>
 
 [Run Private to Shared Merge Simulator Fullscreen](../../sims/private-to-shared-merge/main.html){ .md-button .md-button--primary }
 

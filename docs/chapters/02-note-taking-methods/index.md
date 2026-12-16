@@ -127,7 +127,7 @@ They are complements. In the case study of researchers using Obsidian, participa
 
 #### Diagram: Folder, Tag and Link Retrieval Comparison
 
-<iframe src="../../sims/folder-tag-link-retrieval/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/folder-tag-link-retrieval/main.html" width="100%" height="776px"></iframe>
 
 [Run Folder, Tag and Link Retrieval Comparison Fullscreen](../../sims/folder-tag-link-retrieval/main.html){ .md-button .md-button--primary }
 
@@ -262,7 +262,7 @@ The test for atomicity is the title. If you need "and" to name the note, it prob
 
 #### Diagram: Note Granularity Splitter
 
-<iframe src="../../sims/note-granularity-splitter/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/note-granularity-splitter/main.html" width="100%" height="764px"></iframe>
 
 [Run Note Granularity Splitter Fullscreen](../../sims/note-granularity-splitter/main.html){ .md-button .md-button--primary }
 

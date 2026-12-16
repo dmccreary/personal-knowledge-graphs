@@ -94,7 +94,7 @@ Try the distinction on your own material with the sorter below.
 
 #### Diagram: Data Information Knowledge Sorter
 
-<iframe src="../../sims/data-information-knowledge-sorter/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/data-information-knowledge-sorter/main.html" width="100%" height="616px"></iframe>
 
 [Run Data Information Knowledge Sorter Fullscreen](../../sims/data-information-knowledge-sorter/main.html){ .md-button .md-button--primary }
 
@@ -213,7 +213,7 @@ The second version took about a minute longer to write. That trade, a little eff
 
 #### Diagram: Note Anatomy Infographic
 
-<iframe src="../../sims/note-anatomy-infographic/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/note-anatomy-infographic/main.html" width="100%" height="504px"></iframe>
 
 [Run Note Anatomy Infographic Fullscreen](../../sims/note-anatomy-infographic/main.html){ .md-button .md-button--primary }
 
@@ -302,7 +302,7 @@ A small study of seven researchers who use the Obsidian note tool reported that 
 
 The diagram below follows one idea from capture to use, so you can see where each decision is made.
 
-<iframe src="../../sims/capture-to-retrieval-flow/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/capture-to-retrieval-flow/main.html" width="100%" height="664px"></iframe>
 
 [Run Capture to Retrieval Flow Fullscreen](../../sims/capture-to-retrieval-flow/main.html){ .md-button .md-button--primary }
 

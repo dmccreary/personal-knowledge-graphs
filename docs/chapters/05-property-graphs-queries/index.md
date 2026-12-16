@@ -196,7 +196,7 @@ The answer has three edges. In this small vault more than one path of that lengt
 
 #### Diagram: Graph Pattern Matcher
 
-<iframe src="../../sims/graph-pattern-matcher/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/graph-pattern-matcher/main.html" width="100%" height="816px"></iframe>
 
 [Run Graph Pattern Matcher Fullscreen](../../sims/graph-pattern-matcher/main.html){ .md-button .md-button--primary }
 
@@ -372,7 +372,7 @@ Extensions such as RDF-star address the problem and are outside the scope of thi
 
 #### Diagram: Edge Property Versus Reification
 
-<iframe src="../../sims/edge-property-versus-reification/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/edge-property-versus-reification/main.html" width="100%" height="684px"></iframe>
 
 [Run Edge Property Versus Reification Fullscreen](../../sims/edge-property-versus-reification/main.html){ .md-button .md-button--primary }
 

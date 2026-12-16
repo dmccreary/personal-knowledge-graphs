@@ -92,7 +92,7 @@ An **audit log** is a time-stamped record of who accessed or changed what. It le
 
 #### Diagram: Role Based Access Explorer
 
-<iframe src="../../sims/role-based-access-explorer/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/role-based-access-explorer/main.html" width="100%" height="606px"></iframe>
 
 [Run Role Based Access Explorer Fullscreen](../../sims/role-based-access-explorer/main.html){ .md-button .md-button--primary }
 

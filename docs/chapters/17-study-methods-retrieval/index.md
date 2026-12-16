@@ -129,7 +129,7 @@ The Obsidian study chose participants *because* they used Obsidian, which is rea
 
 #### Diagram: Sampling and Self Selection Simulator
 
-<iframe src="../../sims/sampling-self-selection-simulator/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/sampling-self-selection-simulator/main.html" width="100%" height="714px"></iframe>
 
 [Run Sampling and Self Selection Simulator Fullscreen](../../sims/sampling-self-selection-simulator/main.html){ .md-button .md-button--primary }
 

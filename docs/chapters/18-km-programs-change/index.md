@@ -112,7 +112,7 @@ Now change one assumption. If the saving is 20 minutes and not 30, the benefit i
 
 #### Diagram: Pilot Return Calculator
 
-<iframe src="../../sims/pilot-return-calculator/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/pilot-return-calculator/main.html" width="100%" height="724px"></iframe>
 
 [Run Pilot Return Calculator Fullscreen](../../sims/pilot-return-calculator/main.html){ .md-button .md-button--primary }
 

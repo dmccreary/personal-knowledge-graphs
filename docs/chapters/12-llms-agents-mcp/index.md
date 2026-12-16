@@ -121,7 +121,7 @@ A **hallucination** is output that is fluent and confident but false or unsuppor
 
 #### Diagram: Retrieval Augmented Generation Over Notes
 
-<iframe src="../../sims/rag-over-notes/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/rag-over-notes/main.html" width="100%" height="776px"></iframe>
 
 [Run Retrieval Augmented Generation Over Notes Fullscreen](../../sims/rag-over-notes/main.html){ .md-button .md-button--primary }
 

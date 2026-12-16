@@ -179,7 +179,7 @@ This is not only theoretical. The AI note app Mem announced in November 2026 tha
 
 #### Diagram: Note Portability Checker
 
-<iframe src="../../sims/note-portability-checker/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/note-portability-checker/main.html" width="100%" height="656px"></iframe>
 
 [Run Note Portability Checker Fullscreen](../../sims/note-portability-checker/main.html){ .md-button .md-button--primary }
 

@@ -155,7 +155,7 @@ A **tool continuity plan** says what you will do if that happens:
 
 #### Diagram: Tool Continuity Plan Checker
 
-<iframe src="../../sims/tool-continuity-plan-checker/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/tool-continuity-plan-checker/main.html" width="100%" height="734px"></iframe>
 
 [Run Tool Continuity Plan Checker Fullscreen](../../sims/tool-continuity-plan-checker/main.html){ .md-button .md-button--primary }
 

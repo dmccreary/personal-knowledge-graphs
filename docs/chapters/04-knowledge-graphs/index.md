@@ -227,7 +227,7 @@ The cost is that someone must choose the type. Untyped links are faster to write
 
 #### Diagram: Typed Versus Untyped Links
 
-<iframe src="../../sims/typed-versus-untyped-links/main.html" width="100%" height="604"></iframe>
+<iframe src="../../sims/typed-versus-untyped-links/main.html" width="100%" height="774px"></iframe>
 
 [Run Typed Versus Untyped Links Fullscreen](../../sims/typed-versus-untyped-links/main.html){ .md-button .md-button--primary }
 

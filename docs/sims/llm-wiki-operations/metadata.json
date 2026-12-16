@@ -1,23 +1,102 @@
 {
   "title": "LLM Wiki Operations",
-  "description": "The learner will explain which layers each of the three LLM wiki operations reads and writes.",
-  "creator": "Personal Knowledge Graphs",
-  "author": "Dan McCreary",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Explain which of the three layers of an LLM wiki each operation, ingest, query and lint, reads and writes.",
   "date": "2026-12-15",
-  "subject": [
-    "Personal Knowledge Graphs"
-  ],
   "type": "Interactive Simulation",
   "format": "text/html",
   "language": "en",
   "rights": "CC BY-NC-SA 4.0",
-  "identifier": "llm-wiki-operations",
-  "library": "Mermaid",
-  "bloomLevel": "Understand",
-  "bloomVerb": "explain",
-  "completion_status": "scaffold",
-  "chapter_number": 13,
-  "chapter_title": "Agent Access, the LLM Wiki and Agent Memory",
-  "chapter_dir": "13-agent-access-llm-wiki",
-  "chapter_rel_dir": "chapters/13-agent-access-llm-wiki"
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/llm-wiki-operations/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "The LLM wiki pattern",
+    "learningObjectives": [
+      "The learner will explain which layers each of the three LLM wiki operations reads and writes."
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerb": "explain",
+    "duration": "10 minutes",
+    "prerequisites": [
+      "Raw source, wiki, wiki schema, ingest, query, lint, index file and log file, from Chapter 13."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Mermaid",
+    "version": "11",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 700
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "Mermaid",
+        "version": "11",
+        "url": "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Predict the data flow of each operation before the diagram shows it",
+    "keyQuestions": [
+      "Which layer is the record of what actually arrived?",
+      "Which layer is the model's own work?"
+    ],
+    "commonMisconceptions": [
+      "Ingest edits the raw source",
+      "A query never changes the wiki"
+    ],
+    "assessmentOpportunities": [
+      "Does ingest edit the raw source it reads?",
+      "Can a query change the wiki?",
+      "What does lint write?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Layers",
+      "type": "click",
+      "description": "click a layer in the diagram to read what it holds."
+    },
+    {
+      "name": "Start with ingest",
+      "type": "button",
+      "description": "begins the three predictions."
+    },
+    {
+      "name": "Reads and Writes checkboxes",
+      "type": "checkbox",
+      "description": "your prediction for the current operation."
+    },
+    {
+      "name": "Show the path",
+      "type": "button",
+      "description": "draws the actual reads and writes and marks each checkbox green (right) or red (wrong). One attempt per operation."
+    },
+    {
+      "name": "Next operation and See my score",
+      "type": "button",
+      "description": "move on."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "starts again."
+    }
+  ],
+  "chapter": "13-agent-access-llm-wiki",
+  "completion_status": "built",
+  "canvasHeight": 700
 }
