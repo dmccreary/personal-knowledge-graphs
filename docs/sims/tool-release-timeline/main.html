@@ -1,138 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- microsim-scaffold-stub -->
-    <title>Tool Release Timeline</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #f8f9fa;
-            color: #212529;
-        }
-        #container {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            background: white;
-        }
-        h1 {
-            font-size: 22px;
-            margin-bottom: 10px;
-            color: #1a3a6c;
-        }
-        .placeholder {
-            border: 2px dashed #adb5bd;
-            border-radius: 8px;
-            padding: 40px 20px;
-            text-align: center;
-            color: #6c757d;
-            margin: 20px 0;
-            min-height: 400px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-        }
-        .placeholder .badge {
-            display: inline-block;
-            background: #ffc107;
-            color: #212529;
-            padding: 4px 12px;
-            border-radius: 12px;
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-        .placeholder h2 {
-            font-size: 18px;
-            color: #495057;
-            margin-bottom: 8px;
-        }
-        .placeholder p {
-            font-size: 14px;
-            max-width: 480px;
-        }
-        .meta {
-            margin-top: 20px;
-            font-size: 13px;
-            color: #6c757d;
-            border-top: 1px solid #dee2e6;
-            padding-top: 12px;
-        }
-        .meta strong { color: #495057; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+  <title>Tool Release Timeline MicroSim</title>
+  <script src="https://unpkg.com/vis-timeline@7.7.3/standalone/umd/vis-timeline-graph2d.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/vis-timeline@7.7.3/styles/vis-timeline-graph2d.min.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif; color: #1b1b1b; background: white; }
+    #sim { background: aliceblue; border: 1px solid silver; padding: 8px 12px 12px; min-height: var(--sim-h, 600px); }
+    h1 { font-size: 22px; text-align: center; margin: 0 0 8px; }
+    #layout { display: flex; gap: 12px; align-items: flex-start; }
+    #graph { flex: 1 1 58%; height: var(--graph-h, 440px); background: white; border: 1px solid silver; border-radius: 10px; position: relative; }
+    #side { flex: 1 1 42%; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .box { background: white; border: 1px solid silver; border-radius: 10px; padding: 8px 12px; font-size: 15px; line-height: 1.35; }
+    .box h2 { font-size: 16px; margin: 0 0 4px; color: midnightblue; }
+    .box p { margin: 0 0 4px; }
+    .box p:last-child { margin-bottom: 0; }
+    .box.good { background: honeydew; border: 2px solid seagreen; }
+    .box.bad { background: mistyrose; border: 2px solid firebrick; }
+    .box.hint { background: lemonchiffon; border: 2px solid darkgoldenrod; }
+    .box.quiet { color: dimgray; }
+    .lead { font-weight: 700; }
+    .good .lead { color: darkgreen; }
+    .bad .lead { color: firebrick; }
+    .hint .lead { color: saddlebrown; }
+    .muted { color: dimgray; font-size: 13px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 6px; border: 1px solid #888; background: #f2f2f2; cursor: pointer; color: #1b1b1b; }
+    button:hover:not(:disabled) { background: #e4e4e4; }
+    button:disabled { cursor: default; color: #999; }
+    button.choice { flex: 1 1 0; }
+    button.picked { background: lightcyan; border-color: steelblue; }
+    button.right { background: honeydew; border-color: seagreen; color: darkgreen; font-weight: 600; }
+    button.wrong { background: mistyrose; border-color: firebrick; color: firebrick; }
+    select, input[type=number] { font: inherit; font-size: 15px; padding: 5px 6px; border-radius: 6px; border: 1px solid #888; background: white; }
+    input[type=number] { width: 70px; }
+    .chips span { display: inline-block; background: lightcyan; border: 1px solid steelblue; border-radius: 12px; padding: 1px 8px; margin: 2px 4px 2px 0; font-size: 13px; }
+    code { background: whitesmoke; border: 1px solid gainsboro; border-radius: 4px; padding: 0 3px; font-size: 13px; }
+    @media (max-width: 640px) {
+      #layout { flex-direction: column; align-items: stretch; }
+      #graph { flex: none; height: var(--graph-h-narrow, 320px); }
+      h1 { font-size: 19px; }
+      .box { font-size: 14px; padding: 7px 10px; }
+      button { font-size: 14px; padding: 6px 10px; }
+    }
+.col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    #sim { height: var(--sim-h, 760px); min-height: 0; display: flex; flex-direction: column; }
+    #layout { flex-direction: column; align-items: stretch; flex: 1 1 auto; min-height: 0; }
+    #graph { flex: 1 1 auto; height: auto; min-height: var(--graph-min, 260px); }
+    #side { flex: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+    #side > .full { grid-column: 1 / -1; }
+    @media (max-width: 640px) {
+      #graph { flex: 1 1 auto; height: auto; }
+      #side { grid-template-columns: 1fr; }
+    }
+
+  </style>
 </head>
 <body>
-    <div id="container">
-        <h1>Tool Release Timeline</h1>
-        <div class="placeholder">
-            <span class="badge">SCAFFOLD</span>
-            <h2>MicroSim Not Yet Implemented</h2>
-            <p>This MicroSim has been scaffolded from its specification but the
-            interactive content has not been built yet. See the chapter source
-            and the <code>index.md</code> in this directory for the full spec.</p>
-        </div>
-        <div class="meta">
-            <p><strong>Sim ID:</strong> tool-release-timeline</p>
-            <p><strong>Library:</strong> vis-timeline</p>
-            <p><strong>Bloom Level:</strong> Analyze</p>
-            <p><strong>Learning Objective:</strong> The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.</p>
-        </div>
+  <main>
+    <div id="sim">
+      <h1>Tool Release Timeline, July to December 2026</h1>
+      <div id="layout">
+        <div id="graph" role="img" aria-label="Tool Release Timeline, July to December 2026 diagram"></div>
+        <div id="side"></div>
+      </div>
     </div>
-
-    <!--
-    SPECIFICATION (from chapter index.md):
-
-    Type: timeline
-    **sim-id:** tool-release-timeline<br/>
-    **Library:** vis-timeline<br/>
-    **Status:** Specified<br/>
-    **Bloom Level:** Analyze<br/>
-    **Bloom Verb:** examine<br/>
-    **Learning Objective:** The learner will examine dated releases to identify which events are early access, which rest on secondary sources and which gave agents access to notes.
-    
-    **Prerequisites:** release note, early access release, source grade (this chapter).
-    
-    **Evidence of Mastery:** For three prompts the learner selects all matching events. A selection is correct when it equals the set marked in the table. Mastery is 3 of 3 within two attempts each.
-    
-    **Misconceptions:** All items on a changelog are equally available and equally well sourced.
-    
-    **Instructional Rationale:** Selecting events by property requires relating dates, status and source across tools.
-    
-    **Content:**
-    
-    | Date | Tool | Event text | Early access | Secondary source | Agent access |
-    |---|---|---|---|---|---|
-    | 2026-07-28 | Roam | Roam announces agent connection (MCP) | no | yes | yes |
-    | 2026-09-15 | Notion | Notion 3.7: skills library and agent SDK beta | no | no | yes |
-    | 2026-10-05 | Obsidian | 1.14: kanban view for Bases | no | no | no |
-    | 2026-10-13 | Notion | 3.8: outside connections and column permissions | no | no | yes |
-    | 2026-11-02 | Obsidian | 1.15: commands to add text under a heading | no | no | yes |
-    | 2026-12-01 | Notion | Notion Notetaker | no | no | no |
-    | 2026-12-02 | Obsidian | 1.16.0: default template and tag renaming | yes | no | no |
-    | 2026-12-09 | Obsidian | 1.16.1: reorganized menus | yes | no | no |
-    
-    Each event's detail names its source: Obsidian changelog, Notion release notes, or the Roam 'n' Around newsletter.
-    
-    **Provenance:** The Obsidian, Notion and Roam tables in this chapter.
-    
-    **Rules:** Prompts in order: "Which are early access?", "Which rest on a secondary source?", "Which opened a path for agents?"
-    
-    **Learner Activity:**
-    
-    1. The learner reveals the detail of each event.
-    2. The learner answers each prompt by selecting events.
-    3. The sim marks missed and wrong selections.
-    
-    **Feedback:** Two attempts per prompt, then the correct set is shown with "Check the status and source on each event." Score "n of 3".
-    
-    **Starting State:** All events on a timeline from July to December 2026, with the first prompt.
-    
-    **Chapter Anchors:** Dates and versions exactly as in the chapter tables; 1.16.0 and 1.16.1 are early access; Roam items are secondary.
-    -->
+  </main>
+  <a href="./index.md">Back to Lesson Plan</a>
+  <script src="tool-release-timeline.js"></script>
 </body>
 </html>

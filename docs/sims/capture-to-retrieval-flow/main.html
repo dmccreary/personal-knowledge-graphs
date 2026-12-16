@@ -1,143 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- microsim-scaffold-stub -->
-    <title>Capture to Retrieval Flow</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #f8f9fa;
-            color: #212529;
-        }
-        #container {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            background: white;
-        }
-        h1 {
-            font-size: 22px;
-            margin-bottom: 10px;
-            color: #1a3a6c;
-        }
-        .placeholder {
-            border: 2px dashed #adb5bd;
-            border-radius: 8px;
-            padding: 40px 20px;
-            text-align: center;
-            color: #6c757d;
-            margin: 20px 0;
-            min-height: 400px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-        }
-        .placeholder .badge {
-            display: inline-block;
-            background: #ffc107;
-            color: #212529;
-            padding: 4px 12px;
-            border-radius: 12px;
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-        .placeholder h2 {
-            font-size: 18px;
-            color: #495057;
-            margin-bottom: 8px;
-        }
-        .placeholder p {
-            font-size: 14px;
-            max-width: 480px;
-        }
-        .meta {
-            margin-top: 20px;
-            font-size: 13px;
-            color: #6c757d;
-            border-top: 1px solid #dee2e6;
-            padding-top: 12px;
-        }
-        .meta strong { color: #495057; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+  <title>Capture to Retrieval Flow MicroSim</title>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif; color: #1b1b1b; background: white; }
+    #sim { background: aliceblue; border: 1px solid silver; padding: 8px 12px 12px; min-height: var(--sim-h, 600px); }
+    h1 { font-size: 22px; text-align: center; margin: 0 0 8px; }
+    #layout { display: flex; gap: 12px; align-items: flex-start; }
+    #graph { flex: 1 1 58%; height: var(--graph-h, 440px); background: white; border: 1px solid silver; border-radius: 10px; position: relative; }
+    #side { flex: 1 1 42%; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .box { background: white; border: 1px solid silver; border-radius: 10px; padding: 8px 12px; font-size: 15px; line-height: 1.35; }
+    .box h2 { font-size: 16px; margin: 0 0 4px; color: midnightblue; }
+    .box p { margin: 0 0 4px; }
+    .box p:last-child { margin-bottom: 0; }
+    .box.good { background: honeydew; border: 2px solid seagreen; }
+    .box.bad { background: mistyrose; border: 2px solid firebrick; }
+    .box.hint { background: lemonchiffon; border: 2px solid darkgoldenrod; }
+    .box.quiet { color: dimgray; }
+    .lead { font-weight: 700; }
+    .good .lead { color: darkgreen; }
+    .bad .lead { color: firebrick; }
+    .hint .lead { color: saddlebrown; }
+    .muted { color: dimgray; font-size: 13px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 6px; border: 1px solid #888; background: #f2f2f2; cursor: pointer; color: #1b1b1b; }
+    button:hover:not(:disabled) { background: #e4e4e4; }
+    button:disabled { cursor: default; color: #999; }
+    button.choice { flex: 1 1 0; }
+    button.picked { background: lightcyan; border-color: steelblue; }
+    button.right { background: honeydew; border-color: seagreen; color: darkgreen; font-weight: 600; }
+    button.wrong { background: mistyrose; border-color: firebrick; color: firebrick; }
+    select, input[type=number] { font: inherit; font-size: 15px; padding: 5px 6px; border-radius: 6px; border: 1px solid #888; background: white; }
+    input[type=number] { width: 70px; }
+    .chips span { display: inline-block; background: lightcyan; border: 1px solid steelblue; border-radius: 12px; padding: 1px 8px; margin: 2px 4px 2px 0; font-size: 13px; }
+    code { background: whitesmoke; border: 1px solid gainsboro; border-radius: 4px; padding: 0 3px; font-size: 13px; }
+    @media (max-width: 640px) {
+      #layout { flex-direction: column; align-items: stretch; }
+      #graph { flex: none; height: var(--graph-h-narrow, 320px); }
+      h1 { font-size: 19px; }
+      .box { font-size: 14px; padding: 7px 10px; }
+      button { font-size: 14px; padding: 6px 10px; }
+    }
+.col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+
+  </style>
 </head>
 <body>
-    <div id="container">
-        <h1>Capture to Retrieval Flow</h1>
-        <div class="placeholder">
-            <span class="badge">SCAFFOLD</span>
-            <h2>MicroSim Not Yet Implemented</h2>
-            <p>This MicroSim has been scaffolded from its specification but the
-            interactive content has not been built yet. See the chapter source
-            and the <code>index.md</code> in this directory for the full spec.</p>
-        </div>
-        <div class="meta">
-            <p><strong>Sim ID:</strong> capture-to-retrieval-flow</p>
-            <p><strong>Library:</strong> Mermaid</p>
-            <p><strong>Bloom Level:</strong> Analyze</p>
-            <p><strong>Learning Objective:</strong> The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures.</p>
-        </div>
+  <main>
+    <div id="sim">
+      <h1>From Capture to Retrieval</h1>
+      <div id="layout">
+        <div id="graph" role="img" aria-label="From Capture to Retrieval diagram"></div>
+        <div id="side"></div>
+      </div>
     </div>
-
-    <!--
-    SPECIFICATION (from chapter index.md):
-
-    Type: workflow
-    **sim-id:** capture-to-retrieval-flow<br/>
-    **Library:** Mermaid<br/>
-    **Status:** Specified<br/>
-    **Bloom Level:** Analyze<br/>
-    **Bloom Verb:** examine<br/>
-    **Learning Objective:** The learner will examine the path of one note from capture to use and identify which earlier step caused a given retrieval failure, for three failures.
-    
-    **Prerequisites:** capture, organize, connect, retrieve, use (sections "Personal Knowledge Management" and "Retrieval").
-    
-    **Evidence of Mastery:** For each failure, the learner selects the step that caused it. Correct answers are in the table. Mastery is 3 of 3.
-    
-    **Misconceptions:** A retrieval failure is caused at the moment of searching.
-    
-    **Instructional Rationale:** Tracing a failure back to its cause requires breaking the cycle into parts and relating them.
-    
-    **Content:**
-    
-    Steps and the text revealed for each:
-    
-    | Step | Text revealed |
-    |---|---|
-    | Capture | Get it down before it is lost |
-    | Organize | Give it a place or a label |
-    | Connect | Link it to related notes |
-    | Retrieve | Search, browse or follow links |
-    | Use | Make something, which creates new material |
-    
-    The order is Capture, Organize, Connect, Retrieve, Use, then back to Capture.
-    
-    | Failure | Causing step | Why |
-    |---|---|---|
-    | The idea from the hallway chat is nowhere | Capture | It was never recorded |
-    | A search for the vendor name finds nothing, and no related note points to it | Connect | No link led to it from what you did remember |
-    | The note sits among 400 unsorted files with a title of "untitled 31" | Organize | It has no usable place or label |
-    
-    **Provenance:** From the chapter; failures are illustrative.
-    
-    **Rules:** One attempt per failure.
-    
-    **Learner Activity:**
-    
-    1. The learner selects each step to read what it does.
-    2. The learner reads a failure and selects the step that caused it.
-    3. The sim highlights the causing step and explains.
-    
-    **Feedback:** Correct: "Yes, " plus the reason. Incorrect: names the causing step and the reason.
-    
-    **Starting State:** The five-step cycle with the question "Where do lost notes get lost?"
-    
-    **Chapter Anchors:** The cycle has five steps: capture, organize, connect, retrieve, use.
-    -->
+  </main>
+  <a href="./index.md">Back to Lesson Plan</a>
+  <script src="capture-to-retrieval-flow.js"></script>
 </body>
 </html>

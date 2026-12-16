@@ -1,23 +1,98 @@
 {
-  "title": "Private to Shared Merge Simulator",
-  "description": "The learner will judge the right action for each of five links when a private note is published to a shared graph.",
-  "creator": "Personal Knowledge Graphs",
-  "author": "Dan McCreary",
+  "title": "Private to Shared Merge",
+  "creator": "Dan McCreary",
+  "subject": "Personal Knowledge Graphs",
+  "description": "Judge the right action for each of five links when a private note is published to a shared team graph.",
   "date": "2026-12-15",
-  "subject": [
-    "Personal Knowledge Graphs"
-  ],
   "type": "Interactive Simulation",
   "format": "text/html",
   "language": "en",
   "rights": "CC BY-NC-SA 4.0",
-  "identifier": "private-to-shared-merge",
-  "library": "vis-network",
-  "bloomLevel": "Evaluate",
-  "bloomVerb": "judge",
-  "completion_status": "scaffold",
-  "chapter_number": 19,
-  "chapter_title": "Enterprise Integration of Personal Knowledge Graphs",
-  "chapter_dir": "19-enterprise-integration",
-  "chapter_rel_dir": "chapters/19-enterprise-integration"
+  "identifier": "https://dmccreary.github.io/personal-knowledge-graphs/sims/private-to-shared-merge/main.html",
+  "educational": {
+    "gradeLevel": [
+      "Undergraduate",
+      "Graduate",
+      "Adult"
+    ],
+    "subjectArea": "Computer Science",
+    "topic": "Publishing private notes to a shared graph",
+    "learningObjectives": [
+      "The learner will judge the right action for each of five links when a private note is published to a shared graph."
+    ],
+    "bloomsTaxonomy": "Evaluate",
+    "bloomVerb": "judge",
+    "duration": "15 minutes",
+    "prerequisites": [
+      "Canonical entity, the merge problem, and private and shared notes, from Chapter 19."
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "vis-network",
+    "version": "9.1.9",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 830
+    },
+    "responsive": true,
+    "dependencies": [
+      {
+        "name": "vis-network",
+        "version": "9.1.9",
+        "url": "https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"
+      }
+    ],
+    "accessibility": {
+      "hasAltText": true,
+      "keyboardNavigable": true
+    }
+  },
+  "pedagogical": {
+    "teachingStrategy": "Judge each link against privacy and meaning, then see the shared graph your choices produce",
+    "keyQuestions": [
+      "Does the shared graph already know this thing?",
+      "What else would come along if I published this target?",
+      "Does the title itself say something private?"
+    ],
+    "commonMisconceptions": [
+      "Publishing should bring along every linked note",
+      "A removed page cannot leak anything through its title"
+    ],
+    "assessmentOpportunities": [
+      "Why link Sam to the directory instead of publishing your note about Sam?",
+      "Why replace month close with a definition rather than publish it?",
+      "The doubts note is removed from the published page. Why is removing the link not enough on its own if the title stays in the text?"
+    ]
+  },
+  "controls": [
+    {
+      "name": "Action buttons",
+      "type": "button",
+      "description": "choose what happens to the current link. One choice per link."
+    },
+    {
+      "name": "Next link and Publish preview",
+      "type": "button",
+      "description": "move on; after the fifth link the publish preview appears."
+    },
+    {
+      "name": "Show the shared preview / Show the private graph",
+      "type": "button",
+      "description": "switches between your private graph and the shared graph your choices produce."
+    },
+    {
+      "name": "Reset",
+      "type": "button",
+      "description": "starts again with no choices made."
+    },
+    {
+      "name": "Navigation buttons",
+      "type": "button",
+      "description": "pan and zoom the graph. Scrolling the page never zooms it."
+    }
+  ],
+  "chapter": "19-enterprise-integration",
+  "completion_status": "built",
+  "canvasHeight": 830
 }

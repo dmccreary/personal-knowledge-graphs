@@ -1,72 +1,102 @@
 ---
-title: "Private to Shared Merge Simulator"
-description: "The learner will judge the right action for each of five links when a private note is published to a shared graph."
-status: scaffold
+title: "Private to Shared Merge"
+description: "Judge the right action for each of five links when a private note is published to a shared team graph."
+image: sims/private-to-shared-merge/private-to-shared-merge.png
+og:image: sims/private-to-shared-merge/private-to-shared-merge.png
+twitter:image: sims/private-to-shared-merge/private-to-shared-merge.png
+social:
+   cards: false
+status: built
 library: vis-network
 bloom_level: Evaluate
 ---
 
-# Private to Shared Merge Simulator
+# Private to Shared Merge
 
+<iframe src="main.html" height="834px" width="100%" scrolling="no"></iframe>
 
+[Run the Private to Shared Merge MicroSim Fullscreen](./main.html){ .md-button .md-button--primary }
+<br/>
+[Chapter 19: Enterprise Integration of Personal Knowledge Graphs](../../chapters/19-enterprise-integration/index.md){ .md-button }
 
-<iframe src="main.html" width="100%" height="604"></iframe>
+The learning content is in the data at the top of `private-to-shared-merge.js`.
 
-[Run MicroSim in Fullscreen](main.html){ .md-button .md-button--primary }
+You can add this MicroSim to any web page with this `iframe`:
 
-## Specification
-
-The full specification below is extracted from
-[Chapter 19: Enterprise Integration of Personal Knowledge Graphs](../../chapters/19-enterprise-integration/index.md).
-
-```text
-Type: graph-model
-**sim-id:** private-to-shared-merge<br/>
-**Library:** vis-network<br/>
-**Status:** Specified<br/>
-**Bloom Level:** Evaluate<br/>
-**Bloom Verb:** judge<br/>
-**Learning Objective:** The learner will judge the right action for each of five links when a private note is published to a shared graph.
-
-**Prerequisites:** canonical entity, merge problem, private and shared notes (sections above).
-
-**Evidence of Mastery:** For each link the learner chooses an action. An action is correct when it matches the table. Mastery is 4 of 5.
-
-**Misconceptions:** (1) Publishing should bring along every linked note. (2) A removed page cannot leak anything through its title.
-
-**Instructional Rationale:** Judging each link against privacy and meaning exposes the trade-off that bulk copying hides.
-
-**Content:**
-
-The private note "Fix for report timeouts" links to five notes.
-
-Actions: "Link to shared entity", "Publish the target too", "Replace with a short definition", "Remove the link".
-
-| Link target | Facts about the target | Correct action | Why (shown as feedback) |
-|---|---|---|---|
-| Read replica | A canonical shared entry exists | Link to shared entity | No need to copy |
-| Sam | Three Sams in the directory; this is Sam Rivera | Link to shared entity | Resolve to the right identifier |
-| month close | Private note; a two-line neutral definition would do; it links to six private notes | Replace with a short definition | Keeps the meaning without dragging links |
-| Timeout runbook | Private note written for the team, no private links | Publish the target too | Readers need it and it is safe |
-| my doubts about vendor tooling | Private opinion | Remove the link | The title alone discloses it |
-
-**Provenance:** Synthetic notes; labeled "illustrative".
-
-**Rules:** One action per link. Publishing a target adds its links to the graph shown, so the learner sees what would follow.
-
-**Learner Activity:**
-
-1. The learner reads each target's facts.
-2. The learner chooses an action.
-3. The sim shows the shared graph that results, marking broken links and disclosures.
-
-**Feedback:** One attempt per link with the reason, then a "Publish preview" listing what will leave. Score "n of 5".
-
-**Starting State:** The private graph with "What will your team see when you press publish?"
-
-**Chapter Anchors:** Copying text alone breaks links; copying everything drags in private material.
+```html
+<iframe src="https://dmccreary.github.io/personal-knowledge-graphs/sims/private-to-shared-merge/main.html"
+        height="834px"
+        width="100%"
+        scrolling="no"></iframe>
 ```
 
-## Related Resources
+## Description
 
-- [Chapter 19: Enterprise Integration of Personal Knowledge Graphs](../../chapters/19-enterprise-integration/index.md)
+When a note moves from a personal graph to a shared one, its links come with it. Copying the text alone breaks the links; copying everything drags in private material. Each link needs its own decision.
+
+In this MicroSim, the private note **Fix for report timeouts** links to five notes. For each link you choose one action:
+
+| Action | What happens |
+|---|---|
+| Link to shared entity | The link points at an entry that already exists in the shared graph. |
+| Publish the target too | The linked note is published as well, along with its own links. |
+| Replace with a short definition | A neutral sentence or two replaces the link. |
+| Remove the link | The link and its title are left out. |
+
+Your own choice is applied to a **shared preview** of the team graph, so you can see what follows from it: green is fine, orange is a duplicate, red is a broken link or a disclosure, and gray is lost meaning. After the fifth link, the **Publish preview** lists what will leave your private graph.
+
+### Controls
+
+- **Action buttons:** choose what happens to the current link. One choice per link.
+- **Next link and Publish preview:** move on; after the fifth link the publish preview appears.
+- **Show the shared preview / Show the private graph:** switches between your private graph and the shared graph your choices produce.
+- **Reset:** starts again with no choices made.
+- **Navigation buttons:** pan and zoom the graph. Scrolling the page never zooms it.
+
+### Good to Know
+
+- Mastery is 4 of 5.
+- Publishing a target brings its links along, which is why month close shows its six private notes.
+- The notes are synthetic. Nothing moves until you act, and the MicroSim does not store your answers.
+
+## Lesson Plan
+
+### Learning Objective
+
+After using this MicroSim, the learner can **judge** the right action for each of five links when a private note is published to a shared graph. (Bloom level: Evaluate.)
+
+### Audience
+
+Upper-level undergraduate and graduate students, and working knowledge professionals.
+
+### Duration
+
+15 minutes
+
+### Prerequisites
+
+- Canonical entity, the merge problem, and private and shared notes, from Chapter 19.
+
+### Activities
+
+1. **Predict (2 min).** Before you choose anything, answer: what will your team see when you press publish?
+2. **Decide (8 min).** Work through the five links. After each choice, read the shared preview before moving on.
+3. **Review (5 min).** Read the publish preview. For any warning, which action would have avoided it?
+
+### Assessment
+
+Ask learners to answer without the MicroSim, then check each answer by using it.
+
+1. Why link Sam to the directory instead of publishing your note about Sam? *(There are three Sams; the shared identifier says which one, and no duplicate appears.)*
+2. Why replace month close with a definition rather than publish it? *(Publishing drags in its six private links.)*
+3. The doubts note is removed from the published page. Why is removing the link not enough on its own if the title stays in the text? *(The title alone discloses the opinion.)*
+
+### Connection to the Chapter
+
+[Chapter 19](../../chapters/19-enterprise-integration/index.md) discusses how personal knowledge graphs connect to enterprise graphs, including canonical entities and the merge problem.
+
+## References
+
+1. [Entity resolution](https://en.wikipedia.org/wiki/Record_linkage). Wikipedia. Deciding when two records describe the same real-world thing.
+2. [Information privacy](https://en.wikipedia.org/wiki/Information_privacy). Wikipedia. Controlling what personal information is shared, and with whom.
+3. [Master data management](https://en.wikipedia.org/wiki/Master_data_management). Wikipedia. Keeping one canonical record for shared entities.

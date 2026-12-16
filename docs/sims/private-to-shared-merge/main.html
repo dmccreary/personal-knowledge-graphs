@@ -1,137 +1,76 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- microsim-scaffold-stub -->
-    <title>Private to Shared Merge Simulator</title>
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: #f8f9fa;
-            color: #212529;
-        }
-        #container {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 20px;
-            background: white;
-        }
-        h1 {
-            font-size: 22px;
-            margin-bottom: 10px;
-            color: #1a3a6c;
-        }
-        .placeholder {
-            border: 2px dashed #adb5bd;
-            border-radius: 8px;
-            padding: 40px 20px;
-            text-align: center;
-            color: #6c757d;
-            margin: 20px 0;
-            min-height: 400px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-        }
-        .placeholder .badge {
-            display: inline-block;
-            background: #ffc107;
-            color: #212529;
-            padding: 4px 12px;
-            border-radius: 12px;
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-        .placeholder h2 {
-            font-size: 18px;
-            color: #495057;
-            margin-bottom: 8px;
-        }
-        .placeholder p {
-            font-size: 14px;
-            max-width: 480px;
-        }
-        .meta {
-            margin-top: 20px;
-            font-size: 13px;
-            color: #6c757d;
-            border-top: 1px solid #dee2e6;
-            padding-top: 12px;
-        }
-        .meta strong { color: #495057; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+  <title>Private to Shared Merge MicroSim</title>
+  <script src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/vis-network@9.1.9/styles/vis-network.min.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Helvetica, Arial, sans-serif; color: #1b1b1b; background: white; }
+    #sim { background: aliceblue; border: 1px solid silver; padding: 8px 12px 12px; min-height: var(--sim-h, 600px); }
+    h1 { font-size: 22px; text-align: center; margin: 0 0 8px; }
+    #layout { display: flex; gap: 12px; align-items: flex-start; }
+    #graph { flex: 1 1 58%; height: var(--graph-h, 440px); background: white; border: 1px solid silver; border-radius: 10px; position: relative; }
+    #side { flex: 1 1 42%; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    .box { background: white; border: 1px solid silver; border-radius: 10px; padding: 8px 12px; font-size: 15px; line-height: 1.35; }
+    .box h2 { font-size: 16px; margin: 0 0 4px; color: midnightblue; }
+    .box p { margin: 0 0 4px; }
+    .box p:last-child { margin-bottom: 0; }
+    .box.good { background: honeydew; border: 2px solid seagreen; }
+    .box.bad { background: mistyrose; border: 2px solid firebrick; }
+    .box.hint { background: lemonchiffon; border: 2px solid darkgoldenrod; }
+    .box.quiet { color: dimgray; }
+    .lead { font-weight: 700; }
+    .good .lead { color: darkgreen; }
+    .bad .lead { color: firebrick; }
+    .hint .lead { color: saddlebrown; }
+    .muted { color: dimgray; font-size: 13px; }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    button { font: inherit; font-size: 15px; padding: 7px 12px; border-radius: 6px; border: 1px solid #888; background: #f2f2f2; cursor: pointer; color: #1b1b1b; }
+    button:hover:not(:disabled) { background: #e4e4e4; }
+    button:disabled { cursor: default; color: #999; }
+    button.choice { flex: 1 1 0; }
+    button.picked { background: lightcyan; border-color: steelblue; }
+    button.right { background: honeydew; border-color: seagreen; color: darkgreen; font-weight: 600; }
+    button.wrong { background: mistyrose; border-color: firebrick; color: firebrick; }
+    select, input[type=number] { font: inherit; font-size: 15px; padding: 5px 6px; border-radius: 6px; border: 1px solid #888; background: white; }
+    input[type=number] { width: 70px; }
+    .chips span { display: inline-block; background: lightcyan; border: 1px solid steelblue; border-radius: 12px; padding: 1px 8px; margin: 2px 4px 2px 0; font-size: 13px; }
+    code { background: whitesmoke; border: 1px solid gainsboro; border-radius: 4px; padding: 0 3px; font-size: 13px; }
+    @media (max-width: 640px) {
+      #layout { flex-direction: column; align-items: stretch; }
+      #graph { flex: none; height: var(--graph-h-narrow, 320px); }
+      h1 { font-size: 19px; }
+      .box { font-size: 14px; padding: 7px 10px; }
+      button { font-size: 14px; padding: 6px 10px; }
+    }
+.col { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+    #sim { height: var(--sim-h, 760px); min-height: 0; display: flex; flex-direction: column; }
+    #layout { flex-direction: column; align-items: stretch; flex: 1 1 auto; min-height: 0; }
+    #graph { flex: 1 1 auto; height: auto; min-height: var(--graph-min, 260px); }
+    #side { flex: none; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; align-items: start; }
+    #side > .full { grid-column: 1 / -1; }
+    @media (max-width: 640px) {
+      #graph { flex: 1 1 auto; height: auto; }
+      #side { grid-template-columns: 1fr; }
+    }
+
+  </style>
 </head>
 <body>
-    <div id="container">
-        <h1>Private to Shared Merge Simulator</h1>
-        <div class="placeholder">
-            <span class="badge">SCAFFOLD</span>
-            <h2>MicroSim Not Yet Implemented</h2>
-            <p>This MicroSim has been scaffolded from its specification but the
-            interactive content has not been built yet. See the chapter source
-            and the <code>index.md</code> in this directory for the full spec.</p>
-        </div>
-        <div class="meta">
-            <p><strong>Sim ID:</strong> private-to-shared-merge</p>
-            <p><strong>Library:</strong> vis-network</p>
-            <p><strong>Bloom Level:</strong> Evaluate</p>
-            <p><strong>Learning Objective:</strong> The learner will judge the right action for each of five links when a private note is published to a shared graph.</p>
-        </div>
+  <main>
+    <div id="sim">
+      <h1>Private to Shared Merge</h1>
+      <div id="layout">
+        <div id="graph" role="img" aria-label="Private to Shared Merge diagram"></div>
+        <div id="side"></div>
+      </div>
     </div>
-
-    <!--
-    SPECIFICATION (from chapter index.md):
-
-    Type: graph-model
-    **sim-id:** private-to-shared-merge<br/>
-    **Library:** vis-network<br/>
-    **Status:** Specified<br/>
-    **Bloom Level:** Evaluate<br/>
-    **Bloom Verb:** judge<br/>
-    **Learning Objective:** The learner will judge the right action for each of five links when a private note is published to a shared graph.
-    
-    **Prerequisites:** canonical entity, merge problem, private and shared notes (sections above).
-    
-    **Evidence of Mastery:** For each link the learner chooses an action. An action is correct when it matches the table. Mastery is 4 of 5.
-    
-    **Misconceptions:** (1) Publishing should bring along every linked note. (2) A removed page cannot leak anything through its title.
-    
-    **Instructional Rationale:** Judging each link against privacy and meaning exposes the trade-off that bulk copying hides.
-    
-    **Content:**
-    
-    The private note "Fix for report timeouts" links to five notes.
-    
-    Actions: "Link to shared entity", "Publish the target too", "Replace with a short definition", "Remove the link".
-    
-    | Link target | Facts about the target | Correct action | Why (shown as feedback) |
-    |---|---|---|---|
-    | Read replica | A canonical shared entry exists | Link to shared entity | No need to copy |
-    | Sam | Three Sams in the directory; this is Sam Rivera | Link to shared entity | Resolve to the right identifier |
-    | month close | Private note; a two-line neutral definition would do; it links to six private notes | Replace with a short definition | Keeps the meaning without dragging links |
-    | Timeout runbook | Private note written for the team, no private links | Publish the target too | Readers need it and it is safe |
-    | my doubts about vendor tooling | Private opinion | Remove the link | The title alone discloses it |
-    
-    **Provenance:** Synthetic notes; labeled "illustrative".
-    
-    **Rules:** One action per link. Publishing a target adds its links to the graph shown, so the learner sees what would follow.
-    
-    **Learner Activity:**
-    
-    1. The learner reads each target's facts.
-    2. The learner chooses an action.
-    3. The sim shows the shared graph that results, marking broken links and disclosures.
-    
-    **Feedback:** One attempt per link with the reason, then a "Publish preview" listing what will leave. Score "n of 5".
-    
-    **Starting State:** The private graph with "What will your team see when you press publish?"
-    
-    **Chapter Anchors:** Copying text alone breaks links; copying everything drags in private material.
-    -->
+  </main>
+  <a href="./index.md">Back to Lesson Plan</a>
+  <script src="private-to-shared-merge.js"></script>
 </body>
 </html>
