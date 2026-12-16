@@ -36,14 +36,17 @@ the mascot described in that guide.
 | Book title | Personal Knowledge Graphs |
 | Published site | https://dmccreary.github.io/personal-knowledge-graphs/ |
 | Repository | https://github.com/dmccreary/personal-knowledge-graphs |
-| Site generator | MkDocs Material |
+| Site generator | Zensical (reads `mkdocs.yml`, Material look via `variant: classic`) |
+| Deploy | GitHub Actions, `.github/workflows/docs.yml`, on every push to `master` |
 
 Where things live:
 
 ```
 mkdocs.yml                  site config and nav (the single source of nav truth)
 CONTENT-GENERATION-GUIDE.md content rules — read before generating
-plugins/social_override.py  og:/twitter: meta-tag hook
+overrides/main.html         og:/twitter: social preview meta tags (template override)
+hooks/mkdocs_serve_warning.py  MkDocs-only warning on `mkdocs serve`
+.github/workflows/docs.yml  Zensical build + GitHub Pages deploy
 docs/chapters/              chapter content, one directory per chapter
 docs/learning-graph/        concept list, taxonomy, dependency graph, metrics
 docs/sims/                  MicroSims, one directory per sim
@@ -53,11 +56,17 @@ docs/img/                   cover image, license badge, mascot poses
 
 ## Build and serve rules
 
-- **Never start or kill `mkdocs serve`.** The author runs it in their own
-  terminal so they can watch the console for rebuild errors. Starting a second
+- **Never start or kill `zensical serve` or `mkdocs serve`.** The author runs
+  the preview server in their own terminal so they can watch the console for rebuild errors. Starting a second
   server silently binds a different port and produces confusing results.
-- To check your work, use `mkdocs build --strict`. Strict mode turns broken
-  nav links and missing files into errors instead of warnings.
+- To check your work, run `zensical build --clean` (in the `zensical` conda
+  env) and read its warnings. `mkdocs build --strict` is a useful second check
+  for broken nav links and missing files while MkDocs is still installed.
+- Do not deploy with `mkdocs gh-deploy`. Pushing to `master` triggers the
+  GitHub Actions workflow, which builds with Zensical and publishes to Pages.
+- Never put page-output logic in a `hooks:` entry: Zensical ignores hooks.
+  Markup changes belong in a template under `overrides/`. The one sanctioned
+  hook is `hooks/mkdocs_serve_warning.py`, which only warns on `mkdocs serve`.
 - Every new page must be added to the `nav:` block in `mkdocs.yml`. A page that
   exists on disk but not in `nav:` is invisible to readers and trips
   `--strict`.
@@ -108,7 +117,8 @@ complex, it needs a MicroSim — do not settle for a wall of text.
 Do not assume your first draft is correctly formatted. After generating a
 chapter or a sim, verify it rather than declaring success:
 
-1. Run `mkdocs build --strict` and confirm it exits clean.
+1. Run `zensical build --clean` and `mkdocs build --strict` and confirm both
+   exit clean.
 2. Check that every file you created is reachable from `nav:`.
 3. Run any validation scripts the book provides under `scripts/`.
 4. Report honestly. If a check fails or you skipped a step, say so plainly.

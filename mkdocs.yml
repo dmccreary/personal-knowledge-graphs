@@ -9,12 +9,14 @@ site_description: 'An intelligent textbook on personal knowledge graphs: how mod
 site_author: 'Dan McCreary'
 site_url: 'https://dmccreary.github.io/personal-knowledge-graphs/'
 
-# Hooks — runs local Python before/after page processing.
-# `plugins/social_override.py` overrides og:image / twitter:image on any page
-# that declares `image:` in its frontmatter (the home page declares
-# img/cover.png). Verify the result with `bk-check-social-cover`.
+# MkDocs-only guard: log a warning when someone previews this book with
+# `mkdocs serve`. The book is built and deployed with Zensical (see
+# .github/workflows/docs.yml). Zensical never loads `hooks:` entries, and the
+# hook stays silent on `mkdocs build`, so `mkdocs build --strict` still passes.
+# Social preview tags (og:image / twitter:image) come from overrides/main.html,
+# a template override that works under both builders.
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
 
 # Repository
 repo_name: 'GitHub Repo'
@@ -137,6 +139,13 @@ nav:
 # Theme configuration
 theme:
   name: material
+  # `variant: classic` tells Zensical to render the Material-for-MkDocs look;
+  # mkdocs-material ignores this key.
+  variant: classic
+  # overrides/main.html adds the og:* / twitter:* social preview meta tags
+  # for any page that declares `image:` in its frontmatter (the home page
+  # declares img/cover.png).
+  custom_dir: overrides
   logo: img/mascot/neutral.png
   # favicon: img/favicon.ico
   palette:
