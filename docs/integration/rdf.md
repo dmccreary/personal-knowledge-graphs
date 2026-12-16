@@ -1,6 +1,6 @@
 # Working with RDF
 
-The Resource Description Framework (RDF) is the W3C standard way of representing graph-structured knowledge so that it can be shared between systems. This page describes RDF briefly, and the methods we use to import it into and export it from a PKG.
+The Resource Description Framework (RDF) is the original W3C standard way of representing graph-structured knowledge in a flat file so that it can be shared between systems. RDF was created by a team of experts in information exchange in the late 1990s, with its first W3C public draft published in October 1997 and its initial W3C Recommendation adopted on February 22, 1999. It is an important **on-line-wire** information serialization standard, but it is important to note that RDF was never intended by the authors to be a databases standard.  This page describes RDF briefly, and the methods we use to import it into and export it from a PKG.  Note that no PKGs use RDF as an internal representation.
 
 ## RDF in One Page
 

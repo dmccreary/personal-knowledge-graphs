@@ -167,18 +167,20 @@ nav:
   - Appendices:
       - Trends Since 2022: trends/index.md
       - Evidence About Practice: evidence/index.md
-      - Tools Overview: tools/index.md
-      - Obsidian: tools/obsidian.md
-      - Roam Research: tools/roam-research.md
-      - Notion: tools/notion.md
-      - Newer and AI-Native Tools: tools/newer-tools.md
-      - Introduction Overview: integration/index.md
-      - Markdown: integration/markdown.md
-      - Importing: integration/importing.md
-      - Exporting: integration/exporting.md
-      - Flat Files: integration/flat-files.md
-      - RDF: integration/rdf.md
-      - Labeled Property Graphs: integration/lpg.md
+      - PKG Tools: 
+          - Overview: tools/index.md
+          - Obsidian: tools/obsidian.md
+          - Roam Research: tools/roam-research.md
+          - Notion: tools/notion.md
+          - Newer and AI-Native Tools: tools/newer-tools.md
+      - PKG Integration Standards: 
+          - Overview: integration/index.md
+          - Markdown: integration/markdown.md
+          - Importing: integration/importing.md
+          - Exporting: integration/exporting.md
+          - Flat Files: integration/flat-files.md
+          - RDF: integration/rdf.md
+          - Labeled Property Graphs: integration/lpg.md
       - Formal Ontologies: integration/formal-ontologies.md
       - NLP: integration/nlp.md
       - Autocomplete: integration/autocomplete.md
