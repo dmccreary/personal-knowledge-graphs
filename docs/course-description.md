@@ -18,6 +18,8 @@ A personal knowledge graph (PKG) is a way of storing what one person knows as co
 
 When Dan McCreary published his first article on personal knowledge graphs on April 6, 2022, note-taking tools could not suggest links on their own, and most had little access control. Since then the field has changed quickly. AI agents can now read and write note collections through the Model Context Protocol (MCP), note tools have added typed properties and database-style views, and a pattern in which a language model maintains a cross-linked Markdown wiki has spread. AI meeting notetakers now turn spoken meetings into transcripts, summaries and action items that feed a person's notes. A second generation of tools, such as Tana, Capacities, Anytype and NotebookLM, is built around typed objects, source-grounded chat or meeting capture, and open-source libraries now build memory graphs for agents from a person's own text. Decisions are the knowledge that organizations lose most often, so the course treats the decision record, the decision history and decision prediction as key concepts. Services also disappear: one AI note app announced in November 2026 that it will shut down in January 2027. This course covers where the tools stand as of December 2026, and the reasons that things changed.
 
+**Personal agents** are central to how a PKG is now used. A personal agent works on one person's behalf, reading that person's graph to prepare, remind and follow up, and helping to keep it detailed and current. Agents can take roles, such as maintaining contacts, keeping the calendar current and turning new email into updates. This makes centralized, connected notes more important than ever, because the graph is the shared structure that coordinates the work of many agents. The course teaches a safe arrangement: many agents may read the graph, but only one writes to it at a time.
+
 The course is grounded in evidence about practice, and it teaches students to judge that evidence. Peer-reviewed studies of how people use PKGs are scarce and small, while vendor release notes, user-count claims and community posts are plentiful and uneven. Students learn to tell a primary source from a secondary one, to read an evidence claim critically, and to design a small study of their own. The course ends with the problem that motivated the original article: how to connect the personal graphs of many employees to an enterprise knowledge graph while respecting access control, ownership and privacy.
 
 !!! note "Where the course spends its time on graph technology"
@@ -32,7 +34,7 @@ The course is grounded in evidence about practice, and it teaches students to ju
 3. **Graph and knowledge-representation foundations:** vertices, edges, typed and untyped links, properties, labeled property graphs, and **graph queries written in Cypher and GQL**, the ISO standard Graph Query Language. SKOS, RDF and the legacy Semantic Web stack are covered briefly as background, including the reification problems that are the reason the course does not build on them.
 4. **Open formats and structure in notes:** Markdown, links, aliases, metadata properties, typed links, database-style views and canvases.
 5. **The tools, as of December 2026:** Obsidian, Roam Research and Notion, their recent releases, their data models and how to compare them; newer AI-integrated tools such as Tana, Capacities, Anytype and NotebookLM; and the risk of a service shutting down.
-6. **AI and agents over personal notes:** language-model assistance, MCP, agent skills, the LLM-maintained wiki pattern, source-grounded chat, agent memory graphs, retrieval over notes, and the limits of each.
+6. **AI and agents over personal notes:** personal agents that use and maintain a PKG, their roles (contacts, calendar, email), coordinating many agents through the graph, the many-readers, single-writer practice, language-model assistance, MCP, agent skills, the LLM-maintained wiki pattern, source-grounded chat, agent memory graphs, retrieval over notes, and the limits of each.
 7. **AI meeting notetakers:** how a tool turns a recorded or live meeting into notes. The outputs covered are these summary types:
 
     - the **transcript**, which is the record the other outputs come from
@@ -90,6 +92,7 @@ After completing this course, students will be able to:
 - List the summary types an AI meeting notetaker can produce, such as the transcript, summary, action items, decisions, follow-ups and pre-meeting briefs.
 - Recall the three evidence grades used in this book: primary, secondary and unverified.
 - State what MCP stands for and what it connects.
+- Define personal agent, and list roles one can play in keeping a PKG current.
 
 ### Understand
 *Constructing meaning from instructional messages, including oral, written, and graphic communication.*
@@ -102,6 +105,8 @@ After completing this course, students will be able to:
 - Explain how a decision record, a decision history and a decision prediction differ, and why each depends on the one before it.
 - Explain why a decision stored as a typed note is easier to find and query than a decision buried in a meeting summary.
 - Explain the difference between a meeting transcript and a summary, and why action items and decisions are listed separately.
+- Explain why personal agents make centralized, connected notes more important, and why a graph helps coordinate the work of many agents.
+- Explain why many agents may read a PKG while only one writes to it at a time.
 - Explain how source-grounded chat differs from a general chat assistant and from an agent memory graph.
 - Explain how an LLM-maintained wiki differs from a human-maintained vault.
 - Summarize the difference between a metadata registry and a repository.
@@ -161,4 +166,5 @@ After completing this course, students will be able to:
 - Design a small study, with a survey or interview protocol, of how a specific group uses a PKG tool.
 - Produce an integration plan that connects many personal graphs to an enterprise knowledge graph, with roles, permissions and a metrics plan.
 - Build a working prototype that connects a vault to an agent and reports which of its answers are grounded in notes.
+- Design a set of personal agent roles for a PKG, stating what each may read, how proposed changes reach the single writer, and where a person must approve.
 - **Capstone project ideas:** (1) a literature and source review, with grades, of how people use a PKG tool; (2) a typed-link vault and a one-page guide for it; (3) an integration proposal for a department of 200 people; (4) a replication of the Obsidian case study with a different group of users; (5) a decision history for a real team, with a decision-record template, at least 20 linked records and a tested prediction; (6) a comparison study of two meeting notetakers on the same recorded meeting; (7) a tool-continuity plan that shows how a vault would be moved if its service shut down.

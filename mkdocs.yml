@@ -134,6 +134,11 @@ nav:
       - "Ward Cunningham": stories/ward-cunningham/index.md
       - "Fictional Case Study": stories/why-did-we-decide-that/index.md
 
+  - Posters:
+      - Poster Gallery: posters/index.md
+      - A Folder of Files, a Graph of Knowledge: posters/folder-of-files-graph-of-knowledge/index.md
+      - Meet Your Agent Team: posters/your-agent-team/index.md
+
   - MicroSims:
       - List of MicroSims: sims/index.md
       - Autocomplete Service Evaluator: sims/autocomplete-service-evaluator/index.md
@@ -165,6 +170,7 @@ nav:
       - Typed Versus Untyped Links: sims/typed-versus-untyped-links/index.md
 
   - Appendices:
+      - Personal Agents and the PKG: appendices/personal-agents/index.md
       - Trends Since 2022: trends/index.md
       - Evidence About Practice: evidence/index.md
       - PKG Tools: 
