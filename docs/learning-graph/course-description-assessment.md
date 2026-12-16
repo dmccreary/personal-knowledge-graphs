@@ -44,7 +44,7 @@ The description should support about 200 concepts for the learning graph.
 | Enterprise integration | 15 to 20 | enterprise knowledge graph, Chief Knowledge Officer, merge problem, metrics |
 | Security, privacy, ownership | 10 to 15 | role-based access control, local-first, data leakage |
 
-The total estimate is 205 to 265, which meets the target. The concept list now has 361 concepts, which is above the estimate because the list also includes concepts from the integration and enterprise pages already in the book.
+The total estimate is 205 to 265, which meets the target. The concept list now has 370 concepts, which is above the estimate because the list also includes concepts from the integration and enterprise pages already in the book.
 
 ## Strengths
 

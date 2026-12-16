@@ -18,7 +18,7 @@ This chapter covers the following 24 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Graph Traversal | 16 |
+| Graph Traversal | 20 |
 | Shortest Path | 1 |
 | Graph Query | 14 |
 | URI | 17 |

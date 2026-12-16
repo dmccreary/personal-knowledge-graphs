@@ -76,21 +76,22 @@ Test your understanding of language models, AI assistants, agents and MCP with t
 
 ---
 
-#### 5. How does an AI agent differ from an AI assistant?
+#### 5. Sam asks a personal agent to prepare a brief every Monday. Two contacts are named Maria. How can the agent find the right person's open tasks?
 
 <div class="upper-alpha" markdown>
-1. An agent answers just one single question and then stops doing any more work
-2. An agent is the model, while an assistant is a product
-3. An agent works offline, while an assistant is hosted
-4. An agent pursues a goal over several steps using tools
+
+1. Search for every note containing Maria and choose the newest task
+2. Search for Monday in the subject lines of all recent messages
+3. Keep a separate task list for each agent and compare names
+4. Follow the meeting's attendee link to the person and then to open tasks
 </div>
 
 ??? question "Show Answer"
-    The correct answer is **D**. An assistant answers; an agent acts, choosing tools, observing results and deciding what to do next. Option A describes the simpler question-and-answer case. Option B is wrong because both wrap a model, which is a component. Location (C) is not the distinction. That autonomy means an early mistake can repeat.
+    The correct answer is **D**. The agent takes several steps toward Sam's goal. Both the calendar and email roles can follow links to the same person record. A name alone is ambiguous, a subject line can omit the date and separate lists can drift apart.
 
-    **Concept Tested:** AI Agent
+    **Concept Tested:** Agent Coordination via a PKG
 
-    **See:** [Tool Calling and AI Agents](index.md#tool-calling-and-ai-agents)
+    **See:** [Personal Agents and the PKG](index.md#personal-agents-and-the-pkg)
 
 ---
 

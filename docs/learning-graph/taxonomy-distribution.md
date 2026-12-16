@@ -2,45 +2,45 @@
 
 ## Overview
 
-- **Total Concepts**: 361
+- **Total Concepts**: 370
 - **Number of Taxonomies**: 14
-- **Average Concepts per Taxonomy**: 25.8
+- **Average Concepts per Taxonomy**: 26.4
 
 ## Distribution Summary
 
 | Category | TaxonomyID | Count | Percentage | Status |
 |----------|-----------|-------|------------|--------|
-| AI and Agents over Notes | AI | 46 | 12.7% | ✅ |
-| Evidence and Source Grading | EVID | 34 | 9.4% | ✅ |
-| Integration Patterns | INTEG | 32 | 8.9% | ✅ |
-| Tools and Releases | TOOL | 30 | 8.3% | ✅ |
-| Open Formats and Note Structure | FORM | 28 | 7.8% | ✅ |
-| Graph Foundations | GRAPH | 26 | 7.2% | ✅ |
-| Knowledge Representation | KR | 26 | 7.2% | ✅ |
-| Enterprise Integration | ENT | 25 | 6.9% | ✅ |
-| Security, Privacy and Ownership | SEC | 24 | 6.6% | ✅ |
-| Note-Taking Methods and Practices | METH | 23 | 6.4% | ✅ |
-| Graph Models and Query Languages | SEM | 21 | 5.8% | ✅ |
-| Foundations of Personal Knowledge | FOUND | 18 | 5.0% | ✅ |
-| Decision Records and Decision History | DEC | 17 | 4.7% | ✅ |
-| Practice and Capstone Skills | PRAC | 11 | 3.0% | ✅ |
+| AI and Agents over Notes | AI | 52 | 14.1% | ✅ |
+| Evidence and Source Grading | EVID | 34 | 9.2% | ✅ |
+| Integration Patterns | INTEG | 32 | 8.6% | ✅ |
+| Tools and Releases | TOOL | 30 | 8.1% | ✅ |
+| Open Formats and Note Structure | FORM | 28 | 7.6% | ✅ |
+| Graph Foundations | GRAPH | 26 | 7.0% | ✅ |
+| Knowledge Representation | KR | 26 | 7.0% | ✅ |
+| Note-Taking Methods and Practices | METH | 25 | 6.8% | ✅ |
+| Enterprise Integration | ENT | 25 | 6.8% | ✅ |
+| Security, Privacy and Ownership | SEC | 25 | 6.8% | ✅ |
+| Graph Models and Query Languages | SEM | 21 | 5.7% | ✅ |
+| Foundations of Personal Knowledge | FOUND | 18 | 4.9% | ✅ |
+| Decision Records and Decision History | DEC | 17 | 4.6% | ✅ |
+| Practice and Capstone Skills | PRAC | 11 | 3.0% | ℹ️ Under |
 
 ## Visual Distribution
 
 ```
-AI and Agents over Notes  ██████  46 ( 12.7%)
-Evidence and Source Gradi ████  34 (  9.4%)
-Integration Patterns      ████  32 (  8.9%)
-Tools and Releases        ████  30 (  8.3%)
-Open Formats and Note Str ███  28 (  7.8%)
-Graph Foundations         ███  26 (  7.2%)
-Knowledge Representation  ███  26 (  7.2%)
-Enterprise Integration    ███  25 (  6.9%)
-Security, Privacy and Own ███  24 (  6.6%)
-Note-Taking Methods and P ███  23 (  6.4%)
-Graph Models and Query La ██  21 (  5.8%)
-Foundations of Personal K ██  18 (  5.0%)
-Decision Records and Deci ██  17 (  4.7%)
+AI and Agents over Notes  ███████  52 ( 14.1%)
+Evidence and Source Gradi ████  34 (  9.2%)
+Integration Patterns      ████  32 (  8.6%)
+Tools and Releases        ████  30 (  8.1%)
+Open Formats and Note Str ███  28 (  7.6%)
+Graph Foundations         ███  26 (  7.0%)
+Knowledge Representation  ███  26 (  7.0%)
+Note-Taking Methods and P ███  25 (  6.8%)
+Enterprise Integration    ███  25 (  6.8%)
+Security, Privacy and Own ███  25 (  6.8%)
+Graph Models and Query La ██  21 (  5.7%)
+Foundations of Personal K ██  18 (  4.9%)
+Decision Records and Deci ██  17 (  4.6%)
 Practice and Capstone Ski █  11 (  3.0%)
 ```
 
@@ -50,11 +50,16 @@ Practice and Capstone Ski █  11 (  3.0%)
 
 All categories are under the 30% threshold. Good balance!
 
+### ℹ️ Under-Represented Categories (<3%)
+
+- **Practice and Capstone Skills** (PRAC): 11 concepts (3.0%)
+  - *Note*: Small categories are acceptable for specialized topics
+
 ## Category Details
 
 ### AI and Agents over Notes (AI)
 
-**Count**: 46 concepts (12.7%)
+**Count**: 52 concepts (14.1%)
 
 **Concepts**:
 
@@ -73,11 +78,11 @@ All categories are under the 30% threshold. Good balance!
 - 185. Model Context Protocol
 - 186. MCP Server
 - 187. MCP Client
-- *...and 31 more*
+- *...and 37 more*
 
 ### Evidence and Source Grading (EVID)
 
-**Count**: 34 concepts (9.4%)
+**Count**: 34 concepts (9.2%)
 
 **Concepts**:
 
@@ -100,7 +105,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Integration Patterns (INTEG)
 
-**Count**: 32 concepts (8.9%)
+**Count**: 32 concepts (8.6%)
 
 **Concepts**:
 
@@ -123,7 +128,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Tools and Releases (TOOL)
 
-**Count**: 30 concepts (8.3%)
+**Count**: 30 concepts (8.1%)
 
 **Concepts**:
 
@@ -146,7 +151,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Open Formats and Note Structure (FORM)
 
-**Count**: 28 concepts (7.8%)
+**Count**: 28 concepts (7.6%)
 
 **Concepts**:
 
@@ -169,7 +174,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Graph Foundations (GRAPH)
 
-**Count**: 26 concepts (7.2%)
+**Count**: 26 concepts (7.0%)
 
 **Concepts**:
 
@@ -192,7 +197,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Knowledge Representation (KR)
 
-**Count**: 26 concepts (7.2%)
+**Count**: 26 concepts (7.0%)
 
 **Concepts**:
 
@@ -213,9 +218,32 @@ All categories are under the 30% threshold. Good balance!
 - 82. Schema
 - *...and 11 more*
 
+### Note-Taking Methods and Practices (METH)
+
+**Count**: 25 concepts (6.8%)
+
+**Concepts**:
+
+- 19. Zettelkasten
+- 20. Atomic Note
+- 21. Fleeting Note
+- 22. Literature Note
+- 23. Permanent Note
+- 24. Evergreen Note
+- 25. Inbox
+- 26. Folder
+- 27. Tag
+- 28. Link
+- 29. Backlink
+- 30. Daily Note
+- 31. Index Note
+- 32. Map of Content
+- 33. Template
+- *...and 10 more*
+
 ### Enterprise Integration (ENT)
 
-**Count**: 25 concepts (6.9%)
+**Count**: 25 concepts (6.8%)
 
 **Concepts**:
 
@@ -238,7 +266,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Security, Privacy and Ownership (SEC)
 
-**Count**: 24 concepts (6.6%)
+**Count**: 25 concepts (6.8%)
 
 **Concepts**:
 
@@ -257,34 +285,11 @@ All categories are under the 30% threshold. Good balance!
 - 339. Audit Log
 - 340. Revocation
 - 341. Consent
-- *...and 9 more*
-
-### Note-Taking Methods and Practices (METH)
-
-**Count**: 23 concepts (6.4%)
-
-**Concepts**:
-
-- 19. Zettelkasten
-- 20. Atomic Note
-- 21. Fleeting Note
-- 22. Literature Note
-- 23. Permanent Note
-- 24. Evergreen Note
-- 25. Inbox
-- 26. Folder
-- 27. Tag
-- 28. Link
-- 29. Backlink
-- 30. Daily Note
-- 31. Index Note
-- 32. Map of Content
-- 33. Template
-- *...and 8 more*
+- *...and 10 more*
 
 ### Graph Models and Query Languages (SEM)
 
-**Count**: 21 concepts (5.8%)
+**Count**: 21 concepts (5.7%)
 
 **Concepts**:
 
@@ -307,7 +312,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Foundations of Personal Knowledge (FOUND)
 
-**Count**: 18 concepts (5.0%)
+**Count**: 18 concepts (4.9%)
 
 **Concepts**:
 
@@ -330,7 +335,7 @@ All categories are under the 30% threshold. Good balance!
 
 ### Decision Records and Decision History (DEC)
 
-**Count**: 17 concepts (4.7%)
+**Count**: 17 concepts (4.6%)
 
 **Concepts**:
 
@@ -371,7 +376,7 @@ All categories are under the 30% threshold. Good balance!
 
 ## Recommendations
 
-- ✅ **Excellent balance**: Categories are evenly distributed (spread: 9.7%)
+- ✅ **Excellent balance**: Categories are evenly distributed (spread: 11.1%)
 - ✅ **MISC category minimal**: Good categorization specificity
 
 ### Educational Use Recommendations

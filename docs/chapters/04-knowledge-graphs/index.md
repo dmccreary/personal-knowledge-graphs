@@ -18,8 +18,8 @@ This chapter covers the following 25 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Knowledge Graph | 49 |
-| Personal Knowledge Graph | 21 |
+| Knowledge Graph | 59 |
+| Personal Knowledge Graph | 31 |
 | Enterprise Knowledge Graph | 19 |
 | Knowledge Base | 5 |
 | Knowledge Repository | 2 |

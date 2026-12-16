@@ -1,6 +1,6 @@
 # Chapters
 
-This textbook is organized into 20 chapters covering 361 concepts.
+This textbook is organized into 20 chapters covering 370 concepts.
 
 ## Chapter Overview
 
@@ -15,8 +15,8 @@ This textbook is organized into 20 chapters covering 361 concepts.
 9. [Importing, Exporting and Mapping Notes](09-import-export-mapping/index.md) - Flat files, CSV, batch conversion, round trips, link integrity, data mapping and ETL, including mapping Markdown notes to a labeled property graph, make notes portable between tools and graphs.
 10. [APIs, NLP Services and Autocomplete](10-apis-nlp-autocomplete/index.md) - APIs, plugins, local APIs, named entity recognition, entity linking and autocomplete show how services extend a personal knowledge graph, measured by acceptance rate, response time and cost.
 11. [Security, Privacy and Ownership of Personal Knowledge](11-security-privacy-ownership/index.md) - Access control, role-based access, authentication, consent, encryption, employer policy, intellectual property and export rights frame who may read, change, keep and take away a person's notes.
-12. [Language Models, AI Assistants, Agents and MCP](12-llms-agents-mcp/index.md) - Large language models, prompts, embeddings, retrieval-augmented generation, source-grounded chat, agents, skills and the Model Context Protocol explain how AI can read and work with a person's notes.
-13. [Agent Access, the LLM Wiki and Agent Memory](13-agent-access-llm-wiki/index.md) - Agent write access, edit corruption, the LLM wiki pattern, temporal knowledge graphs and agent memory show what changes when an agent maintains notes instead of only reading them.
+12. [Language Models, AI Assistants, Agents and MCP](12-llms-agents-mcp/index.md) - Trace how personal agents use linked notes to prepare a meeting brief, coordinate roles and find sources through MCP. Learn how prompts, embeddings and retrieval shape their answers.
+13. [Agent Access, the LLM Wiki and Agent Memory](13-agent-access-llm-wiki/index.md) - Design a policy for personal agents sharing a PKG. Route proposals to one writer, review conflicting edits and explore the LLM wiki and temporal agent memory.
 14. [AI Meeting Notetakers](14-ai-meeting-notetakers/index.md) - AI meeting notetakers turn speech into transcripts, summaries, action items, follow-up drafts and meeting briefs, and raise questions of checking and recording consent.
 15. [Decision Records, Decision History and Decision Prediction](15-decision-records/index.md) - Decision records and their fields, superseding links, decision history, decision queries and decision prediction show how a team's reasoning becomes a graph that can be queried and tested.
 16. [Evidence and Source Grading](16-evidence-source-grading/index.md) - Primary, secondary and unverified sources, vendor claims, user-count estimates, adoption versus features and evidence tables give readers a way to judge claims about how people use tools.

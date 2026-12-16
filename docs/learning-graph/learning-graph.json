@@ -1,10 +1,10 @@
 {
   "metadata": {
     "title": "Personal Knowledge Graphs: Tools, Evidence, and Enterprise Integration",
-    "description": "A learning graph for a textbook on personal knowledge graphs: note-taking foundations, graph models and queries in Cypher and GQL, tools and AI agents as of December 2026, evidence about practice, decision records, and enterprise integration.",
+    "description": "A learning graph for a textbook on personal knowledge graphs: note-taking foundations, graph models and queries in Cypher and GQL, tools and personal agents coordinating through a shared graph as of December 2026, evidence about practice, decision records, and enterprise integration.",
     "creator": "Dan McCreary",
-    "date": "2026-12-15",
-    "version": "1.0",
+    "date": "2026-12-16",
+    "version": "1.1",
     "format": "Learning Graph JSON v1.0",
     "schema": "https://raw.githubusercontent.com/dmccreary/learning-graphs/refs/heads/main/src/schema/learning-graph-schema.json",
     "license": "CC BY-NC-SA 4.0 DEED"
@@ -115,19 +115,19 @@
       "label": "Data",
       "group": "FOUND",
       "shape": "box",
-      "cis": 1522
+      "cis": 1705
     },
     {
       "id": 2,
       "label": "Information",
       "group": "FOUND",
-      "cis": 1006
+      "cis": 1085
     },
     {
       "id": 3,
       "label": "Knowledge",
       "group": "FOUND",
-      "cis": 188
+      "cis": 198
     },
     {
       "id": 4,
@@ -193,13 +193,13 @@
       "id": 14,
       "label": "Note",
       "group": "FOUND",
-      "cis": 290
+      "cis": 319
     },
     {
       "id": 15,
       "label": "Note-Taking",
       "group": "FOUND",
-      "cis": 34
+      "cis": 54
     },
     {
       "id": 16,
@@ -211,13 +211,13 @@
       "id": 17,
       "label": "Retrieval",
       "group": "FOUND",
-      "cis": 72
+      "cis": 92
     },
     {
       "id": 18,
       "label": "Personal Knowledge Base",
       "group": "FOUND",
-      "cis": 22
+      "cis": 42
     },
     {
       "id": 19,
@@ -277,7 +277,7 @@
       "id": 28,
       "label": "Link",
       "group": "METH",
-      "cis": 105
+      "cis": 110
     },
     {
       "id": 29,
@@ -362,19 +362,19 @@
       "label": "Graph",
       "group": "GRAPH",
       "shape": "box",
-      "cis": 291
+      "cis": 327
     },
     {
       "id": 43,
       "label": "Vertex",
       "group": "GRAPH",
-      "cis": 44
+      "cis": 52
     },
     {
       "id": 44,
       "label": "Edge",
       "group": "GRAPH",
-      "cis": 167
+      "cis": 185
     },
     {
       "id": 45,
@@ -398,13 +398,13 @@
       "id": 48,
       "label": "Path",
       "group": "GRAPH",
-      "cis": 22
+      "cis": 26
     },
     {
       "id": 49,
       "label": "Neighbor",
       "group": "GRAPH",
-      "cis": 21
+      "cis": 25
     },
     {
       "id": 50,
@@ -464,7 +464,7 @@
       "id": 59,
       "label": "Graph Traversal",
       "group": "GRAPH",
-      "cis": 16
+      "cis": 20
     },
     {
       "id": 60,
@@ -482,13 +482,13 @@
       "id": 62,
       "label": "Entity",
       "group": "GRAPH",
-      "cis": 333
+      "cis": 353
     },
     {
       "id": 63,
       "label": "Relationship",
       "group": "GRAPH",
-      "cis": 62
+      "cis": 72
     },
     {
       "id": 64,
@@ -518,13 +518,13 @@
       "id": 68,
       "label": "Knowledge Graph",
       "group": "KR",
-      "cis": 49
+      "cis": 59
     },
     {
       "id": 69,
       "label": "Personal Knowledge Graph",
       "group": "KR",
-      "cis": 21
+      "cis": 31
     },
     {
       "id": 70,
@@ -956,7 +956,7 @@
       "id": 141,
       "label": "Version History",
       "group": "FORM",
-      "cis": 6
+      "cis": 10
     },
     {
       "id": 142,
@@ -1148,19 +1148,19 @@
       "id": 173,
       "label": "Large Language Model",
       "group": "AI",
-      "cis": 146
+      "cis": 216
     },
     {
       "id": 174,
       "label": "AI Assistant",
       "group": "AI",
-      "cis": 34
+      "cis": 57
     },
     {
       "id": 175,
       "label": "Prompt",
       "group": "AI",
-      "cis": 35
+      "cis": 59
     },
     {
       "id": 176,
@@ -1202,7 +1202,7 @@
       "id": 182,
       "label": "AI Agent",
       "group": "AI",
-      "cis": 30
+      "cis": 53
     },
     {
       "id": 183,
@@ -1238,7 +1238,7 @@
       "id": 188,
       "label": "Tool Calling",
       "group": "AI",
-      "cis": 37
+      "cis": 60
     },
     {
       "id": 189,
@@ -1394,13 +1394,13 @@
       "id": 214,
       "label": "Agent Write Access",
       "group": "AI",
-      "cis": 4
+      "cis": 12
     },
     {
       "id": 215,
       "label": "Read-Only Access",
       "group": "AI",
-      "cis": 1
+      "cis": 4
     },
     {
       "id": 216,
@@ -1412,7 +1412,7 @@
       "id": 217,
       "label": "Human in the Loop",
       "group": "AI",
-      "cis": 2
+      "cis": 6
     },
     {
       "id": 218,
@@ -1730,7 +1730,7 @@
       "id": 270,
       "label": "Integration",
       "group": "INTEG",
-      "cis": 121
+      "cis": 144
     },
     {
       "id": 271,
@@ -1880,7 +1880,7 @@
       "id": 295,
       "label": "API",
       "group": "INTEG",
-      "cis": 62
+      "cis": 85
     },
     {
       "id": 296,
@@ -2072,7 +2072,7 @@
       "id": 327,
       "label": "Access Control",
       "group": "SEC",
-      "cis": 28
+      "cis": 39
     },
     {
       "id": 328,
@@ -2276,6 +2276,60 @@
       "id": 361,
       "label": "Source-Graded Evidence Table",
       "group": "PRAC",
+      "cis": 1
+    },
+    {
+      "id": 362,
+      "label": "Personal Agent",
+      "group": "AI",
+      "cis": 10
+    },
+    {
+      "id": 363,
+      "label": "Centralized Notes",
+      "group": "METH",
+      "cis": 5
+    },
+    {
+      "id": 364,
+      "label": "Connected Notes",
+      "group": "METH",
+      "cis": 5
+    },
+    {
+      "id": 365,
+      "label": "Personal Agent Role",
+      "group": "AI",
+      "cis": 9
+    },
+    {
+      "id": 366,
+      "label": "Agent Coordination via a PKG",
+      "group": "AI",
+      "cis": 4
+    },
+    {
+      "id": 367,
+      "label": "Concurrent Write Conflict",
+      "group": "AI",
+      "cis": 4
+    },
+    {
+      "id": 368,
+      "label": "Agent Change Proposal",
+      "group": "AI",
+      "cis": 4
+    },
+    {
+      "id": 369,
+      "label": "Single-Writer Pattern",
+      "group": "AI",
+      "cis": 3
+    },
+    {
+      "id": 370,
+      "label": "Prompt Injection",
+      "group": "SEC",
       "cis": 1
     }
   ],
@@ -4681,6 +4735,10 @@
       "to": 216
     },
     {
+      "from": 358,
+      "to": 369
+    },
+    {
       "from": 359,
       "to": 358
     },
@@ -4763,6 +4821,90 @@
     {
       "from": 361,
       "to": 240
+    },
+    {
+      "from": 362,
+      "to": 182
+    },
+    {
+      "from": 362,
+      "to": 69
+    },
+    {
+      "from": 363,
+      "to": 18
+    },
+    {
+      "from": 364,
+      "to": 28
+    },
+    {
+      "from": 364,
+      "to": 18
+    },
+    {
+      "from": 365,
+      "to": 362
+    },
+    {
+      "from": 366,
+      "to": 363
+    },
+    {
+      "from": 366,
+      "to": 364
+    },
+    {
+      "from": 366,
+      "to": 365
+    },
+    {
+      "from": 366,
+      "to": 59
+    },
+    {
+      "from": 367,
+      "to": 214
+    },
+    {
+      "from": 367,
+      "to": 141
+    },
+    {
+      "from": 368,
+      "to": 365
+    },
+    {
+      "from": 368,
+      "to": 217
+    },
+    {
+      "from": 368,
+      "to": 214
+    },
+    {
+      "from": 369,
+      "to": 366
+    },
+    {
+      "from": 369,
+      "to": 367
+    },
+    {
+      "from": 369,
+      "to": 368
+    },
+    {
+      "from": 369,
+      "to": 215
+    },
+    {
+      "from": 370,
+      "to": 175
+    },
+    {
+      "from": 370,
+      "to": 182
     }
   ]
 }

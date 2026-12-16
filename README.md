@@ -36,7 +36,7 @@ Counts as of December 16, 2026, from [book-metrics.json](docs/learning-graph/boo
 
 | Metric | Count |
 |--------|------:|
-| Concepts in learning graph | 361 |
+| Concepts in learning graph | 370 |
 | Chapters | 20 |
 | Words | 198,059 |
 | Equivalent printed pages | 812 |

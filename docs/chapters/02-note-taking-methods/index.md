@@ -24,7 +24,7 @@ This chapter covers the following 23 concepts from the learning graph:
 | Inbox | 2 |
 | Folder | 24 |
 | Tag | 18 |
-| Link | 105 |
+| Link | 110 |
 | Zettelkasten | 1 |
 | Backlink | 16 |
 | Daily Note | 1 |

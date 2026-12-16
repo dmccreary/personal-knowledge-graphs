@@ -28,7 +28,7 @@ This chapter covers the following 17 concepts from the learning graph:
 | Attachment | 1 |
 | Open Format | 11 |
 | Web Clipper | 1 |
-| Version History | 6 |
+| Version History | 10 |
 | Proprietary Software | 10 |
 | Vendor Lock-In | 4 |
 | Cloud Storage | 19 |

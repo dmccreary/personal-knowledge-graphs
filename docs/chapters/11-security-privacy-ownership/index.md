@@ -18,7 +18,7 @@ This chapter covers the following 21 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Access Control | 28 |
+| Access Control | 39 |
 | Role-Based Access Control | 5 |
 | Authentication | 8 |
 | Authorization | 7 |

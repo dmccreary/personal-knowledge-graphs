@@ -10,7 +10,7 @@ There are 26 chapter MicroSims, plus the Learning Graph Viewer. Click a card to 
 
 ## Learning Graph Viewer
 
-- [Learning Graph Viewer](graph-viewer/index.md): explore the 361 concepts and their dependencies, with search and category filters.
+- [Learning Graph Viewer](graph-viewer/index.md): explore the 370 concepts and their dependencies, with search and category filters.
 
 ## Chapter 1: Foundations of Personal Knowledge Management
 

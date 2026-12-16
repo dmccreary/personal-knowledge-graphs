@@ -43,7 +43,7 @@ This poster comes from [AI for Electrical Engineering Research](https://dmccrear
 
 ## Connects to
 
-- [Personal Agents and the PKG](../../appendices/personal-agents/index.md)
+- [Chapter 12: Personal Agents and the PKG](../../chapters/12-llms-agents-mcp/index.md#personal-agents-and-the-pkg)
 - [Chapter 13: Agent Access, the LLM Wiki and Agent Memory](../../chapters/13-agent-access-llm-wiki/index.md)
 
 ## Source

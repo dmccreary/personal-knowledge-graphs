@@ -19,7 +19,7 @@ This chapter covers the following 19 concepts from the learning graph:
 | Concept | Concept Impact Score |
 |---------|-----------------------|
 | Entity Resolution | 13 |
-| Integration | 121 |
+| Integration | 144 |
 | Data Import | 15 |
 | Data Export | 17 |
 | Flat File | 8 |

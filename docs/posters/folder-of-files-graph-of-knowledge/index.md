@@ -43,7 +43,7 @@ The same property has a cost. Whoever can query the graph can see it. This is a 
 
 - [Chapter 4: Knowledge Graphs and Knowledge Representation](../../chapters/04-knowledge-graphs/index.md)
 - [Chapter 11: Security, Privacy and Ownership of Personal Knowledge](../../chapters/11-security-privacy-ownership/index.md)
-- [Personal Agents and the PKG](../../appendices/personal-agents/index.md)
+- [Chapter 12: Personal Agents and the PKG](../../chapters/12-llms-agents-mcp/index.md#personal-agents-and-the-pkg)
 
 ## Source
 

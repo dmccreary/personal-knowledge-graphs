@@ -2,12 +2,12 @@
 
 ## Overview
 
-- **Total Concepts**: 361
+- **Total Concepts**: 370
 - **Foundational Concepts** (no prerequisites, other concepts depend on them): 2
 - **Terminal Nodes** (nothing depends on them, but have prerequisites): 128
 - **Orphaned Nodes** (completely disconnected, no edges): 0
-- **Concepts with Dependencies**: 359
-- **Average Dependencies per Concept**: 1.73
+- **Concepts with Dependencies**: 368
+- **Average Dependencies per Concept**: 1.75
 
 ## Graph Structure Validation
 
@@ -46,7 +46,7 @@ These concepts have no prerequisites:
 
 Terminal nodes are concepts that nothing else depends on but have prerequisites. They represent natural endpoints of learning paths — culminating or specialized concepts.
 
-- **Total Terminal Nodes**: 128 (35.5% of all concepts)
+- **Total Terminal Nodes**: 128 (34.6% of all concepts)
 - **Healthy Range**: 5-40% of total concepts
 
 Concepts at the end of learning paths:
@@ -95,7 +95,7 @@ Top 10 concepts that are prerequisites for the most other concepts:
 | Rank | Concept ID | Concept Label | Indegree |
 |------|-----------|---------------|----------|
 | 1 | 14 | Note | 20 |
-| 2 | 28 | Link | 16 |
+| 2 | 28 | Link | 17 |
 | 3 | 17 | Retrieval | 12 |
 | 4 | 2 | Information | 11 |
 | 5 | 115 | Markdown | 11 |
@@ -110,18 +110,19 @@ Top 10 concepts that are prerequisites for the most other concepts:
 | Dependencies | Number of Concepts |
 |--------------|--------------------|
 | 0 | 2 |
-| 1 | 152 |
-| 2 | 183 |
-| 3 | 16 |
-| 4 | 2 |
-| 5 | 3 |
+| 1 | 154 |
+| 2 | 187 |
+| 3 | 17 |
+| 4 | 4 |
+| 5 | 2 |
+| 6 | 1 |
 | 7 | 1 |
 | 12 | 1 |
 | 13 | 1 |
 
 ## Recommendations
 
-- ✅ **Terminal node percentage** (35.5%): Within healthy range (5-40%)
+- ✅ **Terminal node percentage** (34.6%): Within healthy range (5-40%)
 - ✅ **DAG structure verified**: Graph supports valid learning progressions
 
 ---

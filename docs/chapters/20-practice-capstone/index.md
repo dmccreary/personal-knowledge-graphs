@@ -140,6 +140,12 @@ Write ten questions with known answers, including two that the vault cannot answ
 | Wrong with a citation | The dangerous case |
 | "I could not find it" on an unanswerable question | Desired behavior |
 
+### Test a Personal Agent Team
+
+Extend the [single-writer policy](../13-agent-access-llm-wiki/index.md#many-readers-one-writer) to your prototype. Make a table with one row per role, including the writer. List the notes each may read, the proposals it can submit and the changes that need your approval.
+
+Test the design on a copy of one contact note. Have two roles propose updates to different fields, then repeat with conflicting updates to the same field. You can play the roles yourself. Submit the proposals, the resulting note and the log. A successful run preserves both independent changes and leaves the conflict for you to resolve.
+
 ## Project 8: A Tool Continuity Plan
 
 **Service shutdown risk** is the chance that a tool you depend on stops being available, or changes so that you can no longer use it. It depends on who runs it, where your data lives and how complete the export is. Mem's announcement of November 2026, ending service on January 15, 2027, gave users about two months, with notes read-only from December 18.

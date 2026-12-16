@@ -94,21 +94,22 @@ Test your understanding of agent access, the LLM wiki and agent memory with thes
 
 ---
 
-#### 6. An agent should file new meeting results but never alter existing text. Which write level fits?
+#### 6. Two personal agents read the same contact note. One proposes a phone update and the other a title change. Which policy preserves both changes?
 
 <div class="upper-alpha" markdown>
-1. Edit
-2. Restructure
-3. Suggest
-4. Append
+
+1. Let both agents save their copies in order of arrival
+2. Have one writer replace the note with each submitted copy in turn
+3. Give both agents append access to add complete copies of the contact
+4. Have one writer check and apply each field change to the latest note
 </div>
 
 ??? question "Show Answer"
-    The correct answer is **D**. Append lets an agent add new notes or add under a named heading, so it can file results without touching existing text, and any clutter is easily removed. Edit (A) changes existing text. Restructure (B) renames, moves, merges or deletes. Suggest (C) files nothing until you apply each proposal yourself.
+    The correct answer is **D**. The second field change starts from a note that already contains the first. Saving whole copies can erase the first update even when a single writer saves them in order. Appending copies leaves several competing records for one person.
 
-    **Concept Tested:** Agent Write Access
+    **Concept Tested:** Single-Writer Pattern
 
-    **See:** [Read-Only and Write Access](index.md#read-only-and-write-access)
+    **See:** [Many Readers, One Writer](index.md#many-readers-one-writer)
 
 ---
 

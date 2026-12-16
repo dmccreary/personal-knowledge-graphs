@@ -368,3 +368,12 @@ This is the concept list used to build the learning graph. Each number is the Co
 359. Capstone Project
 360. Replication Study
 361. Source-Graded Evidence Table
+362. Personal Agent
+363. Centralized Notes
+364. Connected Notes
+365. Personal Agent Role
+366. Agent Coordination via a PKG
+367. Concurrent Write Conflict
+368. Agent Change Proposal
+369. Single-Writer Pattern
+370. Prompt Injection

@@ -56,7 +56,9 @@ Contrast with: [Read-Only Access](#read-only-access)
 
 A system that uses a model to pursue a goal over several steps, choosing tools, observing results and deciding what to do next.
 
-**Example:** Searching a vault, reading four notes and then drafting a summary page.
+A [personal agent](chapters/12-llms-agents-mcp/index.md#personal-agents-and-the-pkg) works on one person’s behalf across tasks and over time.
+
+**Example:** Preparing a weekly meeting brief by following links from attendees to their open tasks.
 
 Contrast with: [AI Assistant](#ai-assistant)
 

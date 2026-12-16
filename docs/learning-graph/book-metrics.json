@@ -2,10 +2,10 @@
   "$schema": "https://raw.githubusercontent.com/dmccreary/ibook-skills/main/src/book-metrics/book-metrics.schema.json",
   "metricsVersion": "1.0",
   "metricsGeneratedBy": "Book Metrics Python Program v0.10",
-  "metricsGeneratedOn": "December 16, 2026 at 09:13 AM",
-  "metricsGeneratedOnISO": "2026-12-16T09:13:00",
+  "metricsGeneratedOn": "December 16, 2026 at 11:17 AM",
+  "metricsGeneratedOnISO": "2026-12-16T11:17:25",
   "metrics": {
-    "concepts": 361,
+    "concepts": 370,
     "chapters": 20,
     "microsims": 27,
     "stories": 12,
@@ -18,11 +18,11 @@
     "references": 200,
     "diagrams": 26,
     "equations": 0,
-    "words": 198059,
-    "links": 1478,
+    "words": 203321,
+    "links": 1510,
     "appendices": 1,
     "mascotImages": 7,
     "developmentStage": "Not specified",
-    "equivalentPages": 812
+    "equivalentPages": 833
   }
 }

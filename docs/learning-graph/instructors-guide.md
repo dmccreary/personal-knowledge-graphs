@@ -13,7 +13,7 @@ The book explains how note-taking tools store what a person knows as a graph, ho
 
 - **Audience:** upper-level undergraduate and graduate students, and working professionals
 - **Prerequisites:** comfort reading and writing Markdown and a general idea of what a database is. No graph database or machine learning experience is assumed.
-- **Size:** 20 chapters covering 361 concepts, 26 chapter MicroSims, 200 quiz questions, a 369-term glossary and an 83-question FAQ
+- **Size:** 20 chapters covering 370 concepts, 26 chapter MicroSims, 200 quiz questions, a 369-term glossary and an 83-question FAQ
 - **Currency:** tool coverage reflects December 2026. Check release notes before teaching Chapters 8, 12, 13 and 14, which change fastest.
 
 The full learning outcomes are in the [Course Description](../course-description.md).
@@ -144,7 +144,7 @@ The questions lean toward the lower levels of **Bloom's Taxonomy**, a scale of t
 | Evaluate | 1% |
 | Create | 1% |
 
-The quizzes test 200 of the 361 concepts. Assess evaluation and design skills with written work and projects instead.
+The quizzes test 200 of the 370 concepts. Assess evaluation and design skills with written work and projects instead.
 
 ### Projects and Capstone
 

@@ -18,9 +18,9 @@ This chapter covers the following 18 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Data | 1522 |
-| Information | 1006 |
-| Knowledge | 188 |
+| Data | 1705 |
+| Information | 1085 |
+| Knowledge | 198 |
 | Tacit Knowledge | 3 |
 | Explicit Knowledge | 3 |
 | Knowledge Worker | 38 |
@@ -31,11 +31,11 @@ This chapter covers the following 18 concepts from the learning graph:
 | Memex | 1 |
 | Extended Mind | 2 |
 | Second Brain | 1 |
-| Note | 290 |
-| Note-Taking | 34 |
+| Note | 319 |
+| Note-Taking | 54 |
 | Capture | 9 |
-| Retrieval | 72 |
-| Personal Knowledge Base | 22 |
+| Retrieval | 92 |
+| Personal Knowledge Base | 42 |
 
 ## Prerequisites
 
@@ -374,6 +374,8 @@ A personal knowledge base can be a paper card box, a set of documents, or a link
 | Do you revise old items? | Almost never | When you learn more |
 
 People keep one for reasons that map directly onto the problems above: to reduce what they must hold in memory, to avoid solving the same problem twice, to see connections across projects and to keep knowledge when a job or tool changes. Whether the effort pays off for a given person is an empirical question, and the evidence is thinner than the enthusiasm. This book flags that wherever it matters.
+
+Imagine asking, “What did I promise Maria the last time we met?” You might remember that the promise is in an email with the subject *Friday*. A **personal agent**, an AI system that works on your behalf, can follow a link from Maria’s note to that message even if the subject gives nothing away. In [Chapter 12](../12-llms-agents-mcp/index.md#personal-agents-and-the-pkg) you’ll see how the links you make today help an agent prepare for tomorrow’s meeting.
 
 ## Key Takeaways
 

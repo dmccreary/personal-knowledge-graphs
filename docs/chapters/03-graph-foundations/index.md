@@ -18,14 +18,14 @@ This chapter covers the following 23 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Graph | 291 |
-| Vertex | 44 |
-| Edge | 167 |
+| Graph | 327 |
+| Vertex | 52 |
+| Edge | 185 |
 | Directed Edge | 5 |
 | Undirected Edge | 1 |
 | Edge Label | 55 |
-| Path | 22 |
-| Neighbor | 21 |
+| Path | 26 |
+| Neighbor | 25 |
 | Degree | 4 |
 | Subgraph | 2 |
 | Connected Component | 1 |
@@ -35,8 +35,8 @@ This chapter covers the following 23 concepts from the learning graph:
 | Graph View | 13 |
 | Orphan Note | 2 |
 | Hub Note | 1 |
-| Entity | 333 |
-| Relationship | 62 |
+| Entity | 353 |
+| Relationship | 72 |
 | Attribute | 73 |
 | Entity Type | 65 |
 | Instance | 1 |

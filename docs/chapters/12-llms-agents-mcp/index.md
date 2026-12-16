@@ -1,6 +1,6 @@
 ---
 title: "Language Models, AI Assistants, Agents and MCP"
-description: "Language models, embeddings and retrieval-augmented generation, AI agents, instruction files and skills, and the Model Context Protocol"
+description: "Language models, embeddings and retrieval-augmented generation, personal agents working together through a PKG, instruction files and skills, and the Model Context Protocol"
 generated_by: claude skill chapter-content-generator
 date: "2026-12-15 16:58:35"
 version: 1.11
@@ -10,17 +10,17 @@ version: 1.11
 
 ## Summary
 
-This chapter explains language models, prompts, context windows, embeddings and semantic search, and how retrieval-augmented generation and source-grounded chat tie answers to sources. It then covers AI agents, agent instruction files, skills, and the Model Context Protocol. After it, students can describe how an agent reaches a set of notes and what limits its answers.
+This chapter explains language models, prompts, context windows, embeddings and semantic search, and how retrieval-augmented generation and source-grounded chat tie answers to sources. Students trace how a personal agent uses tools and the Model Context Protocol to reach notes, explain how several agents coordinate through a shared graph and identify what limits their answers.
 
 ## Concepts Covered
 
-This chapter covers the following 22 concepts from the learning graph:
+This chapter covers the following 27 concepts from the learning graph:
 
 | Concept | Concept Impact Score |
 |---------|-----------------------|
-| Large Language Model | 146 |
-| Prompt | 35 |
-| AI Assistant | 34 |
+| Large Language Model | 216 |
+| Prompt | 59 |
+| AI Assistant | 57 |
 | Context Window | 1 |
 | Embedding | 5 |
 | Semantic Search | 4 |
@@ -28,8 +28,8 @@ This chapter covers the following 22 concepts from the learning graph:
 | Grounding | 2 |
 | Source-Grounded Chat | 1 |
 | Hallucination | 1 |
-| Tool Calling | 37 |
-| AI Agent | 30 |
+| Tool Calling | 60 |
+| AI Agent | 53 |
 | Agent Instruction File | 10 |
 | Agent Skill | 2 |
 | Model Context Protocol | 6 |
@@ -40,12 +40,19 @@ This chapter covers the following 22 concepts from the learning graph:
 | Model Router | 1 |
 | Bring Your Own AI | 1 |
 | AI Credits | 1 |
+| Personal Agent | 10 |
+| Centralized Notes | 5 |
+| Connected Notes | 5 |
+| Personal Agent Role | 9 |
+| Agent Coordination via a PKG | 4 |
 
 ## Prerequisites
 
 This chapter builds on concepts from:
 
 - [Chapter 1: Foundations of Personal Knowledge Management](../01-foundations-of-pkm/index.md)
+- [Chapter 2: Note-Taking Methods and Linked Notes](../02-note-taking-methods/index.md)
+- [Chapter 4: Knowledge Graphs and Knowledge Representation](../04-knowledge-graphs/index.md)
 - [Chapter 5: Property Graphs, Cypher and GQL, and the Legacy Semantic Web](../05-property-graphs-queries/index.md)
 - [Chapter 6: Open Formats and Local-First Storage](../06-open-formats-storage/index.md)
 - [Chapter 10: APIs, NLP Services and Autocomplete](../10-apis-nlp-autocomplete/index.md)
@@ -193,6 +200,51 @@ An **agent instruction file** is a text file, often Markdown, that tells agents 
 
 An **agent skill** is a packaged, reusable set of instructions, sometimes with scripts, that an agent loads when a task calls for it, such as "file a meeting note" or "run a weekly review." The instruction file sets standing rules; a skill teaches a procedure.
 
+## Personal Agents and the PKG
+
+A **personal agent** is an AI agent that works on one person's behalf across tasks and over time. Suppose Sam asks every Monday, “What should I bring up with Maria this week?” The answer changes as people make promises, finish tasks and reschedule meetings. Where can the agent look on Monday to find out what happened on Friday?
+
+### One Record, Many Paths
+
+On Friday, Maria wrote, “I'll check the reporting job on the replica by Tuesday.” Sam's calendar lists a Monday meeting with Maria Chen. Sam also works with a Maria Ortiz. A search for *Maria* finds both people, and a search for *Monday* misses the promise entirely.
+
+Sam keeps **centralized notes** by giving each task one authoritative record. The original email can stay in the inbox. The task in Sam's PKG holds its status and a link to that email. A [local folder of Markdown files](../06-open-formats-storage/index.md) can serve as this common record.
+
+Sam creates **connected notes** by linking the meeting and the task to the same person. After checking the sender's address, Sam can follow the first two links to the task. From there, one link leads to the evidence and another to the project.
+
+| Start | Follow this relationship | Arrive at |
+|---|---|---|
+| Monday review | Has attendee | Maria Chen |
+| Maria Chen | Owns | Check reporting job |
+| Check reporting job | Has source | Friday's email |
+| Check reporting job | Concerns | Reporting project |
+
+The calendar agent can now put “Ask Maria Chen about Tuesday's check” in Sam's brief. If Maria finishes early and Sam marks the task done, the next brief can omit it. The email and calendar agents can use the same task status. If the owner link is missing, a brief built along this path can miss the promise even when every file is in one folder.
+
+!!! mascot-thinking "Whooo’s linked to whom?"
+    ![Zettel pondering with one wing on their chin](../../img/mascot/thinking.png){ class="mascot-admonition-img" }
+    Imagine that Maria Ortiz also attends on Monday. Both people now have an attendee link, but only the owner link tells you who made the promise.
+
+Explore [A Folder of Files, a Graph of Knowledge](../../posters/folder-of-files-graph-of-knowledge/index.md). Pick a question that needs two links and name the intermediate record that makes the answer possible.
+
+### Who Keeps the Graph Current?
+
+Filing, linking and checking for duplicates take time. A **personal agent role** defines a job, the sources the agent may consult and the changes it can propose. One program can play several roles.
+
+| Role | What it reads | What it proposes |
+|---|---|---|
+| Contacts | Approved contact details and signatures | Update an employer or flag a possible duplicate |
+| Calendar | Invitations and project dates | Link a meeting to attendees and flag a conflict |
+| Email | Selected messages | Record a commitment with its due date and source |
+| Meeting | A transcript and existing tasks | Update an action item or draft a decision record |
+| Gardening | Note titles and links | Connect an orphan note or suggest a merge |
+
+**Agent coordination via a PKG** means that agents use shared records and links to pick up where another agent left off. For example, a meeting agent can attach a transcript to Monday's review and follow the attendee link Sam already checked. It can look up the open task before proposing a second copy.
+
+In [Meet Your Agent Team](../../posters/your-agent-team/index.md), use **Explore** to find who prepares a travel estimate and who tracks spending. Switch to **Quiz** and match the tasks to their owners. Which record should both agents consult if the travel estimate changes?
+
+The roles tell Sam which tools each agent needs. The next section shows how an agent can reach those tools. [Chapter 13](../13-agent-access-llm-wiki/index.md#many-readers-one-writer) follows two proposals all the way back into the graph.
+
 ## The Model Context Protocol
 
 Without a standard, every assistant needs a custom connection to every data source. The **Model Context Protocol** (MCP) is an open standard, introduced by Anthropic in November 2024, for connecting AI applications to data sources and tools. An **MCP server** exposes capabilities: tools that can be called, data that can be read and prompt templates. An **MCP client** is the part of an AI application that connects to servers and passes their tools to the model.
@@ -249,6 +301,7 @@ When an answer about your notes is weak, check these in order: whether the agent
 - Embeddings let search match meaning; keywords still win for exact strings.
 - RAG and grounding tie answers to sources but do not guarantee them.
 - Agents call tools in a loop; instruction files and skills guide them.
+- Personal agents can coordinate across days by following links to the same people, tasks and sources in a PKG.
 - MCP connects clients to servers, and a server's tools bound what an agent can do.
 
 !!! mascot-celebration "Introductions made"

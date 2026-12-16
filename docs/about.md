@@ -34,7 +34,7 @@ No graph database experience is assumed. Readers should be comfortable with basi
 
 ## What Makes This Book Different
 
-This is an intelligent textbook. It is built on a **learning graph of 361 concepts** sorted into 14 categories, and the chapters introduce each concept only after the concepts it depends on. The book includes:
+This is an intelligent textbook. It is built on a **learning graph of 370 concepts** sorted into 14 categories, and the chapters introduce each concept only after the concepts it depends on. The book includes:
 
 - **20 chapters**, from the history of note-taking through graph foundations, PKG tools, open formats, security, LLM agents, AI meeting notetakers, evidence grading and enterprise integration
 - **Interactive MicroSims** - browser-based simulations you can manipulate to see how linked notes, graph queries and integration pipelines behave

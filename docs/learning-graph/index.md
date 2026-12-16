@@ -44,6 +44,8 @@ format is a [JSON file](learning-graph.json) that uses the vis-network JavaScrip
 elements with edges containing `from` and `to` properties.  This makes it easy for you to view and edit the learning
 graph using an editor built with the vis-network tools.
 
+Try searching the viewer for **Single-Writer Pattern**. Follow its arrows to **Concurrent Write Conflict** and **Agent Change Proposal** in [Chapter 13](../chapters/13-agent-access-llm-wiki/index.md#many-readers-one-writer). Another arrow leads back to **Agent Coordination via a PKG** in [Chapter 12](../chapters/12-llms-agents-mcp/index.md#personal-agents-and-the-pkg). Which two kinds of notes does that coordination depend on?
+
 ## Analysis & Documentation
 
 ### Course Description Quality Assessment
@@ -51,7 +53,7 @@ graph using an editor built with the vis-network tools.
 This report rates the overall quality of the course description for the purpose of generating a learning graph.
 
 - Course description fields and content depth analysis
-- Validates that the course description has enough depth for the concept list (361 concepts)
+- Validates that the course description has enough depth for the concept list (370 concepts)
 - Compares course description against similar courses
 - Identifies content gaps and strengths
 - Suggests areas of improvement

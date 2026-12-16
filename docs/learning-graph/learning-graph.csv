@@ -356,7 +356,16 @@ ConceptID,ConceptLabel,Dependencies,TaxonomyID
 355,Study Protocol,242|245,PRAC
 356,Interview Protocol,243|355,PRAC
 357,Integration Plan,303|322|309|316|326|323|320|348|347|301|299|315|325,PRAC
-358,Prototype,357|111|167|185|216,PRAC
+358,Prototype,357|111|167|185|216|369,PRAC
 359,Capstone Project,358|264|220|110|172|209|235|354|353|233|217|210,PRAC
 360,Replication Study,252|355|356|249|269|266|267,PRAC
 361,Source-Graded Evidence Table,264|240,PRAC
+362,Personal Agent,182|69,AI
+363,Centralized Notes,18,METH
+364,Connected Notes,28|18,METH
+365,Personal Agent Role,362,AI
+366,Agent Coordination via a PKG,363|364|365|59,AI
+367,Concurrent Write Conflict,214|141,AI
+368,Agent Change Proposal,365|217|214,AI
+369,Single-Writer Pattern,366|367|368|215,AI
+370,Prompt Injection,175|182,SEC

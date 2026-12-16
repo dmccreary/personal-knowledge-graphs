@@ -19,7 +19,7 @@ This chapter covers the following 16 concepts from the learning graph:
 | Concept | Concept Impact Score |
 |---------|-----------------------|
 | Text Extraction | 6 |
-| API | 62 |
+| API | 85 |
 | Plugin | 2 |
 | Local API | 1 |
 | Response Time | 1 |
