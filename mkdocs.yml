@@ -326,7 +326,8 @@ extra:
   textbook_name: 'Personal Knowledge Graphs'
   textbook_version: '0.1'
 
-  # Google Analytics — uncomment once a property ID exists:
-  # analytics:
-  #   provider: google
-  #   property: G-XXXXXXXXXX
+  # Google Analytics. Do not also load a Tag Manager container that sends to
+  # this property, or every page view is counted twice.
+  analytics:
+    provider: google
+    property: G-F1R55BQT1K

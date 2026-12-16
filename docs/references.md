@@ -31,6 +31,13 @@ The current list is kept on
 !!! note
     Dan McCreary receives no compensation from sales of the book. All proceeds go to the publisher.
 
+## Books on Personal Knowledge Graphs
+
+Two books published in 2023 have similar titles. They are separate works.
+
+1. Tiwari, S., Scharffe, F., Ortiz-Rodríguez, F. and Gaur, M. (Eds.) (2023). [*Personal Knowledge Graphs (PKGs): Methodology, Tools and Applications*](https://digital-library.theiet.org/doi/book/10.1049/pbpc063e). The Institution of Engineering and Technology (IET), November 2023, 360 pages, ISBN 9781839537011. An edited collection. Dan McCreary is the sole author of Chapter 14, "Integrating personal knowledge graphs into the enterprise", pages 307-325.
+2. Velitchkov, I. and Anadiotis, G. (Eds.) (2023). *Personal Knowledge Graphs: Connected Thinking to Boost Productivity, Creativity and Discovery*. An edited collection. Dan McCreary wrote an endorsement for this book and did not contribute a chapter.
+
 ## Background
 
 1. [Note-taking](https://en.wikipedia.org/wiki/Note-taking) - Wikipedia - Overview of note-taking methods and their history, the tradition that PKG tools grew out of.
