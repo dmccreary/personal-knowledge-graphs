@@ -5,7 +5,7 @@ description: The concept list, dependency graph, taxonomy and quality reports fo
 
 # Learning Graph for Personal Knowledge Graphs
 
-[Open Learning Graph Viewer Fullscreen](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
+[Open the Learning Graph Viewer Fullscreen](../sims/graph-viewer/main.html){ .md-button .md-button--primary }
 
 <iframe src="../sims/graph-viewer/main.html" width="100%" height="600px" frameborder="0"></iframe>
 
