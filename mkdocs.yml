@@ -98,6 +98,22 @@ nav:
       - Content: chapters/20-practice-capstone/index.md
       - Quiz: chapters/20-practice-capstone/quiz.md
   
+  - Stories:
+      - Overview: stories/index.md
+      - Story Ideas: stories/story-ideas.md
+      - "John Locke": stories/john-locke/index.md
+      - "James Murray": stories/james-murray/index.md
+      - "Paul Otlet": stories/paul-otlet/index.md
+      - "S. R. Ranganathan": stories/sr-ranganathan/index.md
+      - "Vannevar Bush": stories/vannevar-bush/index.md
+      - "Douglas Engelbart": stories/douglas-engelbart/index.md
+      - "Ted Nelson": stories/ted-nelson/index.md
+      - "Niklas Luhmann": stories/niklas-luhmann/index.md
+      - "Bill Atkinson": stories/bill-atkinson/index.md
+      - "Wendy Hall": stories/wendy-hall/index.md
+      - "Ward Cunningham": stories/ward-cunningham/index.md
+      - "Fictional Case Study": stories/why-did-we-decide-that/index.md
+
   - MicroSims:
       - List of MicroSims: sims/index.md
       - Autocomplete Service Evaluator: sims/autocomplete-service-evaluator/index.md
