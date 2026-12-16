@@ -254,3 +254,5 @@ When an answer about your notes is weak, check these in order: whether the agent
 !!! mascot-celebration "Introductions made"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now trace a question from prompt to retrieval to answer, tell an assistant from an agent and name the parts of MCP. That well-read stranger is a little less strange.
+
+[See Annotated References](./references.md)

@@ -388,3 +388,5 @@ People keep one for reasons that map directly onto the problems above: to reduce
 !!! mascot-celebration "A first link made"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now tell data, information and knowledge apart, and you can trace a lost note back to the step that lost it. Hoot-hoot, that's a keeper!
+
+[See Annotated References](./references.md)

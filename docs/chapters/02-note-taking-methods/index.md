@@ -335,3 +335,5 @@ Whatever you choose, run it for a few weeks and watch for the failure that tells
 !!! mascot-celebration "Method acting"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now explain what folders, tags and links each do for retrieval, split a muddled note into atomic ones and pick a method for a stated purpose. That is real design work.
+
+[See Annotated References](./references.md)

@@ -260,3 +260,5 @@ Type: microsim
 !!! mascot-celebration "You read the fine print"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now compare three tools by their data models and sort an announcement into features, claims and plans. That skill will outlast every version number in this chapter.
+
+[See Annotated References](./references.md)

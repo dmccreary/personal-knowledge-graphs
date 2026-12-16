@@ -267,3 +267,5 @@ Among the tools in this book, Anytype describes itself as local-first and end-to
 !!! mascot-celebration "Built to last"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now read frontmatter, spot the features that would not survive a move and tell sync from backup. Hoot-hoot, that's a keeper, in an open format.
+
+[See Annotated References](./references.md)

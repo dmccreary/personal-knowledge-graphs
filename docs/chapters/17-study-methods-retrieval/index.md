@@ -218,3 +218,5 @@ An **evidence gap** is a question that matters and has no adequate study. Curren
 !!! mascot-celebration "Peer reviewed by one owl"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now say exactly what seven interviews do and do not show, and design the next study. Researchers who can do that are rarer than you'd think.
+
+[See Annotated References](./references.md)

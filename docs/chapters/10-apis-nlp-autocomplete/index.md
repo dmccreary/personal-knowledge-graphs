@@ -229,3 +229,5 @@ Targets: acceptance rate >= 30%; response time <= 100 ms for typing; weekly cost
 !!! mascot-celebration "Well connected"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now read an API call, separate recognizing a name from linking it and judge a suggestion service with numbers. Hoot-hoot, that's a keeper!
+
+[See Annotated References](./references.md)

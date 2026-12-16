@@ -240,3 +240,5 @@ The whole design fits on half a page, which makes it something a reviewer can ch
 !!! mascot-celebration "Gatekeeper owl approved"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now design roles for a shared subgraph, ask a service the right privacy questions and test whether a tool fits a sharing need. Your colleagues would thank you, if they knew.
+
+[See Annotated References](./references.md)

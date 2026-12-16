@@ -204,3 +204,5 @@ Type: microsim
 !!! mascot-celebration "Certified skeptic"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now grade a source, separate a shipped feature from a used one and fill in the awkward last column. Hoot-hoot, that's a keeper, and it has a citation.
+
+[See Annotated References](./references.md)

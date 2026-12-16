@@ -244,3 +244,5 @@ Whatever you choose, your submission should meet these checks:
 !!! mascot-celebration "Flight feathers earned"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     From a single note to a graph that teams, queries and agents can use, you now have the whole path, plus the good sense to check where claims come from. Whooo's linked to whom? You can answer that now, and prove it.
+
+[See Annotated References](./references.md)

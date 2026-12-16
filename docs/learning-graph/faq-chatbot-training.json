@@ -1,0 +1,3127 @@
+{
+  "faq_version": "1.0",
+  "generated_date": "2026-12-15",
+  "source_textbook": "Personal Knowledge Graphs",
+  "total_questions": 83,
+  "questions": [
+    {
+      "id": "faq-001",
+      "category": "Getting Started",
+      "question": "What is this course about?",
+      "answer": "This course is about storing what you know as connected notes. A **personal knowledge graph** (PKG) treats each idea as a vertex and each link between ideas as an edge, so your notes can be browsed, searched and queried as a network.\n\nIt also asks why tools changed between 2022 and 2026, and what that means for data privacy, data ownership and knowledge sharing at work.\n\nThe book covers note-taking methods, graph foundations, property graph queries, open formats, current tools, AI agents, meeting notetakers, decision records, evidence about practice and enterprise integration. It teaches you to build a small graph, query it, judge claims about tools and plan how personal graphs can connect to a shared one. The [course description](course-description.md) lists every topic and learning outcome.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Note",
+        "Note-Taking",
+        "Link",
+        "Graph",
+        "Vertex",
+        "Edge",
+        "Network",
+        "Graph Query",
+        "Knowledge Graph",
+        "Personal Knowledge Graph",
+        "Property",
+        "Open Format",
+        "AI Agent",
+        "Decision Record",
+        "Evidence",
+        "Integration",
+        "Enterprise Integration",
+        "Knowledge Sharing",
+        "Data Ownership",
+        "Data Privacy"
+      ],
+      "keywords": [
+        "about",
+        "ai agent",
+        "course",
+        "data",
+        "data ownership",
+        "data privacy",
+        "decision record",
+        "edge",
+        "enterprise integration",
+        "evidence",
+        "graph",
+        "graph query",
+        "integration",
+        "knowledge",
+        "knowledge graph",
+        "knowledge sharing",
+        "link",
+        "network",
+        "note",
+        "note-taking",
+        "open format",
+        "personal knowledge graph",
+        "property",
+        "this",
+        "vertex"
+      ],
+      "source_links": [
+        "docs/course-description.md"
+      ],
+      "has_example": false,
+      "word_count": 126
+    },
+    {
+      "id": "faq-002",
+      "category": "Getting Started",
+      "question": "Who is this course for?",
+      "answer": "It is for professional development and for upper-level undergraduate or graduate students. Typical readers are knowledge workers, researchers, students, writers, solution architects, developers and knowledge managers.\n\nEach of these readers is a knowledge worker: someone whose main output depends on finding, combining and creating knowledge.\n\n**Example:** a solution architect who wants design decisions to stay findable a year later, or a graduate student who wants reading notes that connect across papers, would both fit. So would a knowledge manager planning how a department's notes could feed a company knowledge graph. See the [course description](course-description.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Knowledge",
+        "Knowledge Worker",
+        "Note",
+        "Graph",
+        "Knowledge Graph"
+      ],
+      "keywords": [
+        "course",
+        "graph",
+        "knowledge",
+        "knowledge graph",
+        "knowledge worker",
+        "note",
+        "this"
+      ],
+      "source_links": [
+        "docs/course-description.md"
+      ],
+      "has_example": true,
+      "word_count": 94
+    },
+    {
+      "id": "faq-003",
+      "category": "Getting Started",
+      "question": "What do I need to know before I start?",
+      "answer": "You should be comfortable reading and writing Markdown and have a general idea of what a database is. No experience with graph databases, RDF or machine learning is assumed. Having used a note tool such as Obsidian, Roam Research or Notion helps but is not required.\n\nIf Markdown is new to you, it takes only a few minutes to learn the basics: `#` starts a heading, `-` starts a list item and double asterisks make text bold. [Chapter 6](chapters/06-open-formats-storage/index.md) explains Markdown and frontmatter.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Graph",
+        "Graph Database",
+        "Markdown",
+        "Frontmatter",
+        "Heading",
+        "Obsidian",
+        "Roam Research",
+        "Notion"
+      ],
+      "keywords": [
+        "before",
+        "frontmatter",
+        "graph",
+        "graph database",
+        "heading",
+        "know",
+        "markdown",
+        "need",
+        "note",
+        "notion",
+        "obsidian",
+        "roam research",
+        "start"
+      ],
+      "source_links": [
+        "docs/chapters/06-open-formats-storage/index.md"
+      ],
+      "has_example": false,
+      "word_count": 81
+    },
+    {
+      "id": "faq-004",
+      "category": "Getting Started",
+      "question": "What will I be able to do after finishing the book?",
+      "answer": "You will be able to define a personal knowledge graph in both of its meanings, write simple queries in Cypher and GQL, move notes between tools and check what was lost, set up an agent to read a note vault, write linked decision records and grade the evidence behind a claim.\n\nYou will also practice data import and data export between tools, and design a study protocol of your own.\n\n**Example:** you could take a meeting transcript, produce a summary with action items and decisions, file them as linked notes and later ask which decisions depend on one that was reversed. The full list of outcomes, arranged by Bloom's Taxonomy, is in the [course description](course-description.md).",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Note",
+        "Graph",
+        "Knowledge Graph",
+        "Personal Knowledge Graph",
+        "Taxonomy",
+        "Cypher",
+        "GQL",
+        "Vault",
+        "Meeting Transcript",
+        "Decision Record",
+        "Evidence",
+        "Data Import",
+        "Data Export",
+        "Study Protocol"
+      ],
+      "keywords": [
+        "able",
+        "after",
+        "book",
+        "cypher",
+        "data",
+        "data export",
+        "data import",
+        "decision record",
+        "evidence",
+        "finishing",
+        "gql",
+        "graph",
+        "knowledge",
+        "knowledge graph",
+        "meeting transcript",
+        "note",
+        "personal knowledge graph",
+        "study protocol",
+        "taxonomy",
+        "vault"
+      ],
+      "source_links": [
+        "docs/course-description.md"
+      ],
+      "has_example": true,
+      "word_count": 115
+    },
+    {
+      "id": "faq-005",
+      "category": "Getting Started",
+      "question": "How is the book organized?",
+      "answer": "The book has 20 chapters that follow concept dependencies, so each idea is introduced before it is used. Roughly, they move from note-taking and graph foundations (chapters 1 to 5), through formats, tools and integration services (6 to 11), to AI agents, meetings and decisions (12 to 15), and finally evidence, organizations and practice projects (16 to 20).\n\nEach chapter has content, a quiz and annotated references. Interactive MicroSims, a glossary and appendices on tools and integration sit alongside. Start at the [list of chapters](chapters/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Note-Taking",
+        "Graph",
+        "AI Agent",
+        "Evidence",
+        "Integration"
+      ],
+      "keywords": [
+        "ai agent",
+        "book",
+        "evidence",
+        "graph",
+        "integration",
+        "note",
+        "note-taking",
+        "organized"
+      ],
+      "source_links": [
+        "docs/chapters/index.md"
+      ],
+      "has_example": false,
+      "word_count": 85
+    },
+    {
+      "id": "faq-006",
+      "category": "Getting Started",
+      "question": "Do I need a particular note-taking tool?",
+      "answer": "No. The ideas in this book apply to any tool that lets you write notes and link them. Obsidian, Roam Research, Notion, Tana, Capacities, Anytype and NotebookLM appear as case material, not as recommendations, and the book does not rank them or compare prices.\n\n**Example:** you can do most exercises with a folder of Markdown files and a text editor, adding links written as `[[Note title]]`. A tool that computes backlinks and draws a graph view makes exploring more comfortable. See [Chapter 8](chapters/08-obsidian-roam-notion/index.md) for a comparison by data model, link type and openness.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Note",
+        "Note-Taking",
+        "Folder",
+        "Link",
+        "Backlink",
+        "Graph",
+        "Graph View",
+        "Data Model",
+        "Markdown",
+        "Obsidian",
+        "Roam Research",
+        "Notion",
+        "Type"
+      ],
+      "keywords": [
+        "backlink",
+        "data",
+        "data model",
+        "folder",
+        "graph",
+        "graph view",
+        "link",
+        "markdown",
+        "need",
+        "note",
+        "note-taking",
+        "notion",
+        "obsidian",
+        "particular",
+        "roam research",
+        "taking",
+        "tool",
+        "type"
+      ],
+      "source_links": [
+        "docs/chapters/08-obsidian-roam-notion/index.md"
+      ],
+      "has_example": true,
+      "word_count": 93
+    },
+    {
+      "id": "faq-007",
+      "category": "Getting Started",
+      "question": "What is a MicroSim?",
+      "answer": "A MicroSim is a small interactive simulation that focuses on one concept. You change an input, such as a filter, a link type or a set of records, and watch what happens. MicroSims in this book include a graph pattern matcher, a meeting summary verifier, a source grading sorter and a pilot return calculator.\n\n**Example:** the edge property versus reification MicroSim lets you see how one dated link looks in a property graph and in RDF. Browse them all in the [list of MicroSims](sims/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Link",
+        "Graph",
+        "Edge",
+        "Property",
+        "Reification",
+        "Type",
+        "Meeting Summary",
+        "Source Grading"
+      ],
+      "keywords": [
+        "edge",
+        "graph",
+        "link",
+        "meeting summary",
+        "microsim",
+        "property",
+        "reification",
+        "source grading",
+        "type"
+      ],
+      "source_links": [
+        "docs/sims/index.md"
+      ],
+      "has_example": true,
+      "word_count": 84
+    },
+    {
+      "id": "faq-008",
+      "category": "Getting Started",
+      "question": "How long does the course take, and how hard is it?",
+      "answer": "The book does not set a fixed schedule. It is long: 20 chapters, each with a quiz, plus MicroSims and practice projects. A reader who studies one or two chapters a week could use it as a semester course; a working professional might read only the chapters that answer a current problem.\n\nThe difficulty is moderate. The hardest material for most readers is likely to be graph queries, reification and evaluating predictions. None of it needs advanced mathematics. The [list of chapters](chapters/index.md) shows the order.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Graph",
+        "Graph Query",
+        "Reification"
+      ],
+      "keywords": [
+        "course",
+        "graph",
+        "graph query",
+        "hard",
+        "long",
+        "reification",
+        "take"
+      ],
+      "source_links": [
+        "docs/chapters/index.md"
+      ],
+      "has_example": false,
+      "word_count": 85
+    },
+    {
+      "id": "faq-009",
+      "category": "Getting Started",
+      "question": "Where should I start if I only care about one topic?",
+      "answer": "Read [Chapter 1](chapters/01-foundations-of-pkm/index.md) for the vocabulary, then follow your interest:\n\n- **Querying notes:** [Chapter 3](chapters/03-graph-foundations/index.md) and [Chapter 5](chapters/05-property-graphs-queries/index.md)\n- **AI and agents:** [Chapter 12](chapters/12-llms-agents-mcp/index.md) and [Chapter 13](chapters/13-agent-access-llm-wiki/index.md)\n- **Meetings and decisions:** [Chapter 14](chapters/14-ai-meeting-notetakers/index.md) and [Chapter 15](chapters/15-decision-records/index.md)\n- **Organizations:** [Chapter 18](chapters/18-km-programs-change/index.md) and [Chapter 19](chapters/19-enterprise-integration/index.md)\n\nEach chapter lists the chapters it builds on, so you can step back if a term is unfamiliar.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note"
+      ],
+      "keywords": [
+        "about",
+        "care",
+        "note",
+        "only",
+        "start",
+        "topic",
+        "where"
+      ],
+      "source_links": [
+        "docs/chapters/01-foundations-of-pkm/index.md",
+        "docs/chapters/03-graph-foundations/index.md",
+        "docs/chapters/05-property-graphs-queries/index.md",
+        "docs/chapters/12-llms-agents-mcp/index.md",
+        "docs/chapters/13-agent-access-llm-wiki/index.md",
+        "docs/chapters/14-ai-meeting-notetakers/index.md",
+        "docs/chapters/15-decision-records/index.md",
+        "docs/chapters/18-km-programs-change/index.md",
+        "docs/chapters/19-enterprise-integration/index.md"
+      ],
+      "has_example": false,
+      "word_count": 57
+    },
+    {
+      "id": "faq-010",
+      "category": "Getting Started",
+      "question": "What is the learning graph?",
+      "answer": "The learning graph is a map of the course's concepts and the order in which they depend on one another. An arrow from one concept to another means you need one before the other makes sense. It is a directed acyclic graph, so no concept can depend on itself through a chain.\n\n**Example:** you need to understand a vertex and an edge before a path, and a path before a shortest path. The book uses this structure to order its chapters and to decide which ideas need the most explanation. Explore it in the [learning graph viewer](sims/graph-viewer/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Graph",
+        "Vertex",
+        "Edge",
+        "Path",
+        "Directed Acyclic Graph",
+        "Shortest Path"
+      ],
+      "keywords": [
+        "directed acyclic graph",
+        "edge",
+        "graph",
+        "learning",
+        "path",
+        "shortest path",
+        "vertex"
+      ],
+      "source_links": [
+        "docs/sims/graph-viewer/index.md"
+      ],
+      "has_example": true,
+      "word_count": 97
+    },
+    {
+      "id": "faq-011",
+      "category": "Getting Started",
+      "question": "How do I check that I have understood a chapter?",
+      "answer": "Each chapter has a quiz and a set of key takeaways. Try the takeaways first: cover the page and explain each one aloud with your own example. Then take the quiz. Finally, apply the idea to your own notes, which is the strongest test.\n\n**Example:** after the graph foundations chapter, draw five of your notes as vertices, label each edge, and write one question the labels answer that unlabeled links cannot. [Chapter 20](chapters/20-practice-capstone/index.md) gives larger projects with criteria for judging them.",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Link",
+        "Graph",
+        "Edge"
+      ],
+      "keywords": [
+        "chapter",
+        "check",
+        "edge",
+        "graph",
+        "link",
+        "note",
+        "understood"
+      ],
+      "source_links": [
+        "docs/chapters/20-practice-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 81
+    },
+    {
+      "id": "faq-012",
+      "category": "Getting Started",
+      "question": "Is there a capstone project?",
+      "answer": "Yes. The capstone is one substantial piece of work that draws together at least three strands of the book and ends in something others can inspect. Options include a graded source review of how people use a PKG tool, a typed-link vault with a one-page guide, an integration proposal for a department of 200 people, a replication of a study of Obsidian users, a decision history with a tested prediction, a comparison of two meeting notetakers and a tool continuity plan.\n\nSmaller practice projects lead up to it, including a note quality review, a starter vault, an interview protocol, an integration plan, a prototype and a source-graded evidence table.\n\nSubmissions are checked for graded evidence, recorded decisions, consent and honesty about what did not work. See [Chapter 20](chapters/20-practice-capstone/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Link",
+        "Typed Link",
+        "Vault",
+        "Obsidian",
+        "Tool Continuity Plan",
+        "Decision History",
+        "Evidence",
+        "Replication",
+        "Evidence Table",
+        "Integration",
+        "Consent",
+        "Starter Vault",
+        "Note Quality Review",
+        "Interview Protocol",
+        "Integration Plan",
+        "Prototype",
+        "Capstone Project",
+        "Source-Graded Evidence Table"
+      ],
+      "keywords": [
+        "capstone",
+        "capstone project",
+        "consent",
+        "decision history",
+        "evidence",
+        "evidence table",
+        "integration",
+        "integration plan",
+        "interview protocol",
+        "link",
+        "note",
+        "note quality review",
+        "obsidian",
+        "project",
+        "prototype",
+        "replication",
+        "source-graded evidence table",
+        "starter vault",
+        "there",
+        "tool continuity plan",
+        "typed link",
+        "vault"
+      ],
+      "source_links": [
+        "docs/chapters/20-practice-capstone/index.md"
+      ],
+      "has_example": false,
+      "word_count": 128
+    },
+    {
+      "id": "faq-013",
+      "category": "Core Concepts",
+      "question": "What is a personal knowledge graph?",
+      "answer": "A **personal knowledge graph** is a knowledge graph that records what matters to one person and is controlled by that person. Its vertices stand for things such as people, concepts, projects and sources, and its edges say how they are related.\n\n**Example:** the statements \"Sam owns the order API\" and \"the order API reads the orders table\" form a small graph with three vertices and two edges.\n\nIt grows out of a personal knowledge base, the collection of notes you maintain, with the connections treated as data.\n\nIn everyday use, the term usually means a linked-note vault. In research it means something narrower. [Chapter 4](chapters/04-knowledge-graphs/index.md) keeps the two apart.",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Note",
+        "Personal Knowledge Base",
+        "Graph",
+        "Edge",
+        "Knowledge Graph",
+        "Personal Knowledge Graph",
+        "Knowledge Base",
+        "Vault",
+        "API"
+      ],
+      "keywords": [
+        "api",
+        "data",
+        "edge",
+        "graph",
+        "knowledge",
+        "knowledge base",
+        "knowledge graph",
+        "note",
+        "personal",
+        "personal knowledge base",
+        "personal knowledge graph",
+        "vault"
+      ],
+      "source_links": [
+        "docs/chapters/04-knowledge-graphs/index.md"
+      ],
+      "has_example": true,
+      "word_count": 109
+    },
+    {
+      "id": "faq-014",
+      "category": "Core Concepts",
+      "question": "What are the two meanings of PKG?",
+      "answer": "In **information-retrieval research**, a 2019 position paper by Balog and Kenter proposed a PKG as a structured resource about entities personally related to a user, such as family, devices or a regular restaurant. Its purpose is to let an assistant personalize what it does, and software mostly builds it.\n\nIn **note-taking practice**, a PKG is the linked-note vault a person builds by hand to think, remember and write.\n\nThe research version has a spiderweb shape, a user-centered graph with the person at the middle, which a hand-built vault usually lacks.\n\n**Example:** \"book my usual table\" is a research-style question; \"what did I decide about caching?\" is a note-taking question. The two fields have met less than you might expect. See [Chapter 4](chapters/04-knowledge-graphs/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Information",
+        "Note",
+        "Note-Taking",
+        "Retrieval",
+        "Graph",
+        "Entity",
+        "Two Meanings of PKG",
+        "Spiderweb Shape",
+        "User-Centered Graph",
+        "Vault",
+        "Position Paper"
+      ],
+      "keywords": [
+        "entity",
+        "graph",
+        "information",
+        "meanings",
+        "note",
+        "note-taking",
+        "position paper",
+        "retrieval",
+        "spiderweb shape",
+        "two meanings of pkg",
+        "user-centered graph",
+        "vault"
+      ],
+      "source_links": [
+        "docs/chapters/04-knowledge-graphs/index.md"
+      ],
+      "has_example": true,
+      "word_count": 122
+    },
+    {
+      "id": "faq-015",
+      "category": "Core Concepts",
+      "question": "What is personal knowledge management?",
+      "answer": "**Personal knowledge management** (PKM) is the set of habits and tools you use to collect, organize, connect and reuse what you learn. It can be seen as a cycle: capture, organize, connect, retrieve and use, where using knowledge produces new things to capture.\n\nIt responds to information overload, when more relevant-looking material arrives than you can evaluate. Older images of the same wish include Vannevar Bush's Memex, the extended mind thesis and the popular phrase second brain.\n\nIt differs from personal information management (PIM), which handles items such as email, files and calendar entries. PIM asks \"where is the thing?\" PKM asks \"what do I understand, and how does it connect?\" [Chapter 1](chapters/01-foundations-of-pkm/index.md) introduces both.",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Information",
+        "Knowledge",
+        "Personal Knowledge Management",
+        "Personal Information Management",
+        "Information Overload",
+        "Memex",
+        "Extended Mind",
+        "Second Brain",
+        "Capture"
+      ],
+      "keywords": [
+        "capture",
+        "extended mind",
+        "information",
+        "information overload",
+        "knowledge",
+        "management",
+        "memex",
+        "personal",
+        "personal information management",
+        "personal knowledge management",
+        "second brain"
+      ],
+      "source_links": [
+        "docs/chapters/01-foundations-of-pkm/index.md"
+      ],
+      "has_example": false,
+      "word_count": 115
+    },
+    {
+      "id": "faq-016",
+      "category": "Core Concepts",
+      "question": "What is the difference between data, information and knowledge?",
+      "answer": "**Data** are recorded symbols without an assigned meaning. **Information** is data placed in context. **Knowledge** is information a person can use to explain, decide or act because it is connected to other things they understand.\n\n**Example:** `42` is data. \"The server room was 42 °C at 03:00\" is information. \"The monthly power test stops cooling, so move the test or add a fan\" is knowledge.\n\nSome knowledge is explicit knowledge, written so others can read it. Tacit knowledge is used but not expressed, and a note system holds only what has been made explicit.\n\nThe difference lies mostly in the connections, which is why linking matters. See [Chapter 1](chapters/01-foundations-of-pkm/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Information",
+        "Knowledge",
+        "Tacit Knowledge",
+        "Explicit Knowledge",
+        "Note"
+      ],
+      "keywords": [
+        "between",
+        "data",
+        "difference",
+        "explicit knowledge",
+        "information",
+        "knowledge",
+        "note",
+        "tacit knowledge"
+      ],
+      "source_links": [
+        "docs/chapters/01-foundations-of-pkm/index.md"
+      ],
+      "has_example": true,
+      "word_count": 110
+    },
+    {
+      "id": "faq-017",
+      "category": "Core Concepts",
+      "question": "How do folders, tags and links help me find a note again?",
+      "answer": "A **folder** gives a note one location, so it helps when you remember where something belongs. A **tag** puts a note in one or more groups, so it helps when you want to filter by a facet. A **link** connects one note to another, so it helps when you remember a related thing and want to follow it to the thing you forgot.\n\nA map of content, an index note that arranges links with commentary, gives another way in, and a daily note gives you somewhere to put something right now.\n\n**Example:** a year after an incident you may not recall the project folder, but opening the note on the affected API and following its backlinks will likely find the report. They complement one another. See [Chapter 2](chapters/02-note-taking-methods/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Folder",
+        "Tag",
+        "Link",
+        "Backlink",
+        "Daily Note",
+        "Index Note",
+        "Map of Content",
+        "API"
+      ],
+      "keywords": [
+        "again",
+        "api",
+        "backlink",
+        "daily note",
+        "find",
+        "folder",
+        "folders",
+        "help",
+        "index note",
+        "link",
+        "links",
+        "map of content",
+        "note",
+        "tag",
+        "tags"
+      ],
+      "source_links": [
+        "docs/chapters/02-note-taking-methods/index.md"
+      ],
+      "has_example": true,
+      "word_count": 128
+    },
+    {
+      "id": "faq-018",
+      "category": "Core Concepts",
+      "question": "What is a backlink?",
+      "answer": "A **backlink** is the reverse view of a link: the list, shown on a note, of all the other notes that link to it. You do not write backlinks; the tool computes them from the links you did write.\n\n**Example:** if an incident note, a meeting note and a design proposal each contain `[[Order API]]`, opening the Order API note shows all three, although you never edited it.\n\nA bidirectional link is the name for a link that the tool lets you follow from both ends.\n\nBacklinks let relationships be discovered from both ends. The stored link is still directed, which matters when notes move to another tool. See [Chapter 7](chapters/07-links-blocks-properties/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Link",
+        "Backlink",
+        "Relationship",
+        "Bidirectional Link",
+        "API"
+      ],
+      "keywords": [
+        "api",
+        "backlink",
+        "bidirectional link",
+        "link",
+        "note",
+        "relationship"
+      ],
+      "source_links": [
+        "docs/chapters/07-links-blocks-properties/index.md"
+      ],
+      "has_example": true,
+      "word_count": 111
+    },
+    {
+      "id": "faq-019",
+      "category": "Core Concepts",
+      "question": "What is an atomic note?",
+      "answer": "An **atomic note** holds exactly one idea, stated so that it can be understood and linked on its own. The quick test is the title: if you need \"and\" to name the note, it probably holds two ideas.\n\n**Example:** \"Reports should not run on the primary database\" is atomic. \"Database notes from Tuesday\" is not, because a link to it does not say which point you meant.\n\nHow much goes into one note is called note granularity. An evergreen note goes further: it is atomic and revised over a long time.\n\nSmaller notes make more precise links but need more titles and connections. See [Chapter 2](chapters/02-note-taking-methods/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Atomic Note",
+        "Evergreen Note",
+        "Link",
+        "Note Granularity"
+      ],
+      "keywords": [
+        "atomic",
+        "atomic note",
+        "evergreen note",
+        "link",
+        "note",
+        "note granularity"
+      ],
+      "source_links": [
+        "docs/chapters/02-note-taking-methods/index.md"
+      ],
+      "has_example": true,
+      "word_count": 106
+    },
+    {
+      "id": "faq-020",
+      "category": "Core Concepts",
+      "question": "What is a knowledge graph?",
+      "answer": "A **knowledge graph** is a graph whose vertices stand for entities, whose edges stand for meaningful relationships and in which both carry enough description for a person or program to interpret them. Its vertices refer to real things, its edges state something that can be true or false, and the meaning is recorded in the data and not only in someone's head.\n\nEach thing of a given entity type, such as Vendor, is an instance of it, described by attributes and connected by relationships.\n\n**Example:** `(Vendor B) -[fails]-> (EU data residency)` lets a program answer why Vendor B was rejected. A whiteboard sketch with unlabeled arrows does not. See [Chapter 4](chapters/04-knowledge-graphs/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Graph",
+        "Edge",
+        "Entity",
+        "Relationship",
+        "Attribute",
+        "Entity Type",
+        "Instance",
+        "Knowledge Graph",
+        "Type",
+        "Data Residency"
+      ],
+      "keywords": [
+        "attribute",
+        "data",
+        "data residency",
+        "edge",
+        "entity",
+        "entity type",
+        "graph",
+        "instance",
+        "knowledge",
+        "knowledge graph",
+        "relationship",
+        "type"
+      ],
+      "source_links": [
+        "docs/chapters/04-knowledge-graphs/index.md"
+      ],
+      "has_example": true,
+      "word_count": 111
+    },
+    {
+      "id": "faq-021",
+      "category": "Core Concepts",
+      "question": "Why is a wiki link untyped while a knowledge graph edge is typed?",
+      "answer": "A **wiki link** such as `[[EU data residency]]` records only that two notes are connected. The reason lives in the surrounding sentence, which software cannot reliably read. A **typed edge** names the kind of relationship, such as `fails` or `owns`, as part of the data.\n\n**Example:** in frontmatter, `fails: \"[[EU data residency]]\"` turns a link into a typed one. You can then ask which vendors fail that requirement, not merely which notes mention it.\n\nAn untyped link is never wrong about the kind of relationship, because it claims nothing.\n\nTypes make queries precise but require a choice at writing time. See [Chapter 4](chapters/04-knowledge-graphs/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Note",
+        "Link",
+        "Graph",
+        "Edge",
+        "Relationship",
+        "Knowledge Graph",
+        "Untyped Link",
+        "Frontmatter",
+        "Wiki Link",
+        "Type",
+        "Data Residency"
+      ],
+      "keywords": [
+        "data",
+        "data residency",
+        "edge",
+        "frontmatter",
+        "graph",
+        "knowledge",
+        "knowledge graph",
+        "link",
+        "note",
+        "relationship",
+        "type",
+        "typed",
+        "untyped",
+        "untyped link",
+        "while",
+        "wiki",
+        "wiki link"
+      ],
+      "source_links": [
+        "docs/chapters/04-knowledge-graphs/index.md"
+      ],
+      "has_example": true,
+      "word_count": 103
+    },
+    {
+      "id": "faq-022",
+      "category": "Core Concepts",
+      "question": "What is a labeled property graph?",
+      "answer": "A **labeled property graph** is a graph in which vertices carry labels and properties, and edges have a direction, a type and their own properties. A property is a key and a value.\n\n**Example:** `(:Person {name: 'Sam'})-[:OWNS {since: '2025-03-01'}]->(:System {name: 'Order API'})` records who owns what and since when. The date sits on the edge itself.\n\nThis book uses property graphs for querying because facts about links are common in personal notes. See [Chapter 5](chapters/05-property-graphs-queries/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Graph",
+        "Edge",
+        "Property",
+        "Labeled Property Graph",
+        "Type",
+        "API"
+      ],
+      "keywords": [
+        "api",
+        "edge",
+        "graph",
+        "labeled",
+        "labeled property graph",
+        "link",
+        "note",
+        "property",
+        "type"
+      ],
+      "source_links": [
+        "docs/chapters/05-property-graphs-queries/index.md"
+      ],
+      "has_example": true,
+      "word_count": 77
+    },
+    {
+      "id": "faq-023",
+      "category": "Core Concepts",
+      "question": "What is GQL, and how does it relate to Cypher?",
+      "answer": "**GQL**, the Graph Query Language, is an international standard, ISO/IEC 39075, published in 2024. **Cypher** is a query language that began with the Neo4j database and is supported by several other products. GQL follows the same pattern-matching style, so a simple `MATCH ... RETURN` query often looks the same in both.\n\nThey differ in places.\n\nBoth rely on graph pattern matching: you draw the shape you want and the database finds every place it occurs. A shortest path query is one example, and saving useful queries builds a query library.\n\n**Example:** Cypher creates data with `CREATE` while GQL uses `INSERT`, and \"exactly two links away\" is written `-[:LINKS_TO*2]->` in Cypher and `-[:LINKS_TO]->{2}` in GQL. See [Chapter 5](chapters/05-property-graphs-queries/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Link",
+        "Graph",
+        "Path",
+        "Shortest Path",
+        "Graph Query",
+        "Cypher",
+        "GQL",
+        "Graph Pattern Matching",
+        "Query Library"
+      ],
+      "keywords": [
+        "cypher",
+        "data",
+        "gql",
+        "graph",
+        "graph pattern matching",
+        "graph query",
+        "link",
+        "path",
+        "query library",
+        "relate",
+        "shortest path"
+      ],
+      "source_links": [
+        "docs/chapters/05-property-graphs-queries/index.md"
+      ],
+      "has_example": true,
+      "word_count": 118
+    },
+    {
+      "id": "faq-024",
+      "category": "Core Concepts",
+      "question": "What are the reification problems?",
+      "answer": "**Reification** means treating a statement as a thing so that you can say something about it. In plain RDF a statement is a bare triple with no identity, so recording the date of a link needs extra statements that describe it. The problems are more data per fact, harder queries, harder reading and the risk that the description and the original drift apart.\n\nIn triple terms, the subject predicate object form has no slot for a fact about the statement itself, which is the heart of the RDF versus property graph choice.\n\n**Example:** \"D12 supersedes D7, recorded on 1 September\" takes six triples with standard reification, and one edge with a property in a property graph. This is the main reason the course does not build on RDF. See [Chapter 5](chapters/05-property-graphs-queries/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Link",
+        "Graph",
+        "Edge",
+        "Property",
+        "Triple",
+        "Subject Predicate Object",
+        "RDF Versus Property Graph",
+        "Reification",
+        "Reification Problems"
+      ],
+      "keywords": [
+        "data",
+        "edge",
+        "graph",
+        "link",
+        "problems",
+        "property",
+        "rdf versus property graph",
+        "reification",
+        "reification problems",
+        "subject predicate object",
+        "triple"
+      ],
+      "source_links": [
+        "docs/chapters/05-property-graphs-queries/index.md"
+      ],
+      "has_example": true,
+      "word_count": 131
+    },
+    {
+      "id": "faq-025",
+      "category": "Core Concepts",
+      "question": "What is Markdown, and why does it matter for a PKG?",
+      "answer": "**Markdown** is a lightweight way of adding structure to plain text using ordinary punctuation. It matters because the files stay readable in any text editor and by many programs, so your notes do not depend on one vendor.\n\n**Example:** `## Cause` makes a heading and `- Add an alert` makes a list item, and both remain readable even as raw text.\n\nA web clipper can save web pages as Markdown, keeping the source address and date, so you have a copy if the page changes.\n\nMarkdown is not a single standard. Tools add extensions such as wiki links, callouts and embedded queries, and those may lose their behavior when moved. See [Chapter 6](chapters/06-open-formats-storage/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Markdown",
+        "Plain Text",
+        "Wiki Link",
+        "Heading",
+        "Callout",
+        "Web Clipper"
+      ],
+      "keywords": [
+        "callout",
+        "heading",
+        "link",
+        "markdown",
+        "matter",
+        "note",
+        "plain text",
+        "web clipper",
+        "wiki link"
+      ],
+      "source_links": [
+        "docs/chapters/06-open-formats-storage/index.md"
+      ],
+      "has_example": true,
+      "word_count": 111
+    },
+    {
+      "id": "faq-026",
+      "category": "Core Concepts",
+      "question": "What is local-first software?",
+      "answer": "**Local-first software** keeps the primary copy of your data on your own devices, works fully offline and adds syncing and collaboration on top. It contrasts with cloud storage, where the authoritative copy is on a provider's servers.\n\n**Example:** Obsidian stores notes as local Markdown files, and Anytype describes itself as local-first and end-to-end encrypted.\n\nEncryption protects synced data, and version history lets you restore an earlier state, but you still need a separate backup.\n\nLocal files survive a company closing, but backup becomes your job. Sync is not backup: a deletion can sync to every device. See [Chapter 6](chapters/06-open-formats-storage/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Note",
+        "Markdown",
+        "Local-First Software",
+        "Version History",
+        "Sync",
+        "Obsidian",
+        "Encryption",
+        "Cloud Storage"
+      ],
+      "keywords": [
+        "cloud storage",
+        "data",
+        "encryption",
+        "first",
+        "local",
+        "local-first software",
+        "markdown",
+        "note",
+        "obsidian",
+        "software",
+        "sync",
+        "version history"
+      ],
+      "source_links": [
+        "docs/chapters/06-open-formats-storage/index.md"
+      ],
+      "has_example": true,
+      "word_count": 99
+    },
+    {
+      "id": "faq-027",
+      "category": "Core Concepts",
+      "question": "How is a typed object different from a tagged Markdown note?",
+      "answer": "A **typed object** belongs to a declared category that defines its expected fields. A tagged note only carries a label, and its fields exist by convention or template.\n\n**Example:** a note tagged `#person` with no role looks complete. A Person object in a typed-object tool shows the missing role as an empty slot.\n\nA design in which every item is an object of some type is called object-based notes.\n\nTypes make queries dependable, but type definitions may not survive export, which ties your meaning more closely to one product. Tana, Capacities, Anytype and Heptabase offer typed objects or typed tags. See [Chapter 7](chapters/07-links-blocks-properties/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Tag",
+        "Template",
+        "Markdown",
+        "Type",
+        "Object-Based Notes"
+      ],
+      "keywords": [
+        "different",
+        "markdown",
+        "note",
+        "object",
+        "object-based notes",
+        "tag",
+        "tagged",
+        "template",
+        "type",
+        "typed"
+      ],
+      "source_links": [
+        "docs/chapters/07-links-blocks-properties/index.md"
+      ],
+      "has_example": true,
+      "word_count": 103
+    },
+    {
+      "id": "faq-028",
+      "category": "Core Concepts",
+      "question": "What is an AI agent, and how is it different from an AI assistant?",
+      "answer": "An **AI assistant** wraps a language model in a conversation and answers you. An **AI agent** uses a model to pursue a goal over several steps, choosing tools, looking at results and deciding what to do next. In short, an assistant answers and an agent acts.\n\nThe mechanism is tool calling: the model asks for a described function to be run and reads the result.\n\n**Example:** asked what was decided about a reporting job, an agent might search your vault, open a decision note, follow its link to a proposal and then answer. What it can do is bounded by its tools and permissions. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Link",
+        "Vault",
+        "AI Assistant",
+        "AI Agent",
+        "Tool Calling"
+      ],
+      "keywords": [
+        "agent",
+        "ai agent",
+        "ai assistant",
+        "assistant",
+        "different",
+        "link",
+        "note",
+        "tool calling",
+        "vault"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 107
+    },
+    {
+      "id": "faq-029",
+      "category": "Core Concepts",
+      "question": "What is the Model Context Protocol?",
+      "answer": "The **Model Context Protocol** (MCP) is an open standard, introduced by Anthropic in November 2024, for connecting AI applications to data sources and tools. The application contains an MCP client; an MCP server exposes operations on a source such as your notes.\n\n**Example:** a server offering only `search_notes` and `read_note` cannot delete anything, whatever the model asks.\n\nYou can bring your own agent to a tool through an MCP server, a command-line interface or plain files.\n\nThe server therefore defines the boundary of agent access. Files, command-line tools and URI schemes are other routes to notes. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Note",
+        "URI",
+        "Bring Your Own Agent",
+        "Model Context Protocol",
+        "MCP Server",
+        "MCP Client",
+        "Command-Line Interface",
+        "URI Scheme"
+      ],
+      "keywords": [
+        "bring your own agent",
+        "command-line interface",
+        "context",
+        "data",
+        "mcp client",
+        "mcp server",
+        "model",
+        "model context protocol",
+        "note",
+        "protocol",
+        "uri",
+        "uri scheme"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 99
+    },
+    {
+      "id": "faq-030",
+      "category": "Core Concepts",
+      "question": "What is retrieval-augmented generation?",
+      "answer": "**Retrieval-augmented generation** (RAG) first retrieves relevant material and then asks a language model to write an answer from it. A typical version splits notes into pieces, computes an embedding for each, finds the pieces closest to your question and places them in the prompt.\n\n**Example:** \"why did the checkout slow down?\" can retrieve a note saying that a nightly report locks the orders table, although the two share no words.\n\nSource-grounded chat is a related design in which you choose the sources and the assistant attributes its statements to them.\n\nGrounding answers in sources lets you check them, but does not remove hallucination. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Retrieval",
+        "Attribute",
+        "Source-Grounded Chat",
+        "Prompt",
+        "Embedding",
+        "Retrieval-Augmented Generation",
+        "Grounding",
+        "Hallucination"
+      ],
+      "keywords": [
+        "attribute",
+        "augmented",
+        "embedding",
+        "generation",
+        "grounding",
+        "hallucination",
+        "note",
+        "prompt",
+        "retrieval",
+        "retrieval-augmented generation",
+        "source-grounded chat"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 106
+    },
+    {
+      "id": "faq-031",
+      "category": "Core Concepts",
+      "question": "What is an LLM wiki?",
+      "answer": "An **LLM wiki** is a pattern, described by Andrej Karpathy in April 2026, in which a language model writes and cross-links a set of Markdown pages for you. It has immutable **raw sources**, the wiki the model writes and a **schema** of rules. It is maintained by three operations: ingest, query and lint.\n\n**Example:** you drop an incident review into `raw/`; the agent writes a summary page and updates the pages it affects.\n\nAn ingest operation adds a source, a query operation answers a question and a lint operation checks for contradictions and stale claims. An index file and a log file help both agent and person navigate. The wiki schema holds the rules.\n\nYou supply sources and questions; the model does the linking. The main risk is unnoticed errors that compound. See [Chapter 13](chapters/13-agent-access-llm-wiki/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Link",
+        "Schema",
+        "Markdown",
+        "LLM Wiki",
+        "Raw Source",
+        "Wiki Schema",
+        "Ingest Operation",
+        "Query Operation",
+        "Lint Operation",
+        "Index File",
+        "Log File"
+      ],
+      "keywords": [
+        "index file",
+        "ingest operation",
+        "link",
+        "lint operation",
+        "llm wiki",
+        "log file",
+        "markdown",
+        "query operation",
+        "raw source",
+        "schema",
+        "wiki",
+        "wiki schema"
+      ],
+      "source_links": [
+        "docs/chapters/13-agent-access-llm-wiki/index.md"
+      ],
+      "has_example": true,
+      "word_count": 135
+    },
+    {
+      "id": "faq-032",
+      "category": "Core Concepts",
+      "question": "How do a decision record, a decision history and a decision prediction differ?",
+      "answer": "A **decision record** is a note about one decision: context, options considered, choice, rationale, owner, date, status and outcome. A **decision history** is the linked set of records over time, with relations such as `supersedes`, `based_on` and `affects`. A **decision prediction** uses a history to estimate a new decision or its outcome.\n\nEach depends on the one before.\n\nA decision log is simpler than a history: a dated list. A superseding link replaces an old decision without erasing it, and a decision timeline shows the order of events.\n\n**Example:** without recorded rationales there is nothing to link meaningfully, and without recorded outcomes there is nothing to predict outcomes from. See [Chapter 15](chapters/15-decision-records/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Decision Record",
+        "Decision History",
+        "Decision Prediction",
+        "Options Considered",
+        "Superseding Link",
+        "Decision Log",
+        "Decision Timeline"
+      ],
+      "keywords": [
+        "decision",
+        "decision history",
+        "decision log",
+        "decision prediction",
+        "decision record",
+        "decision timeline",
+        "differ",
+        "history",
+        "link",
+        "note",
+        "options considered",
+        "prediction",
+        "record",
+        "superseding link"
+      ],
+      "source_links": [
+        "docs/chapters/15-decision-records/index.md"
+      ],
+      "has_example": true,
+      "word_count": 112
+    },
+    {
+      "id": "faq-033",
+      "category": "Core Concepts",
+      "question": "What does an AI meeting notetaker produce?",
+      "answer": "A notetaker converts speech into a **transcript** and, from it, can produce a narrative or structured summary, action items with owners and due dates, decisions, open questions, follow-up drafts, pre-meeting briefs and a searchable archive.\n\n**Example:** from \"Could we run it on a read replica? Yes, I'll set it up by the 19th,\" a tool might record a decision and an action item with that date.\n\nMeeting transcription is automatic but imperfect, and bot-free capture records from a participant's own device.\n\nThe transcript is the evidence behind the other outputs. A tool that supplies a date nobody stated has invented it. See [Chapter 14](chapters/14-ai-meeting-notetakers/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Capture",
+        "Meeting Transcription",
+        "AI Meeting Notetaker",
+        "Follow-Up Draft",
+        "Meeting Brief",
+        "Bot-Free Capture",
+        "Evidence"
+      ],
+      "keywords": [
+        "ai meeting notetaker",
+        "bot-free capture",
+        "capture",
+        "evidence",
+        "follow-up draft",
+        "meeting",
+        "meeting brief",
+        "meeting transcription",
+        "notetaker",
+        "produce"
+      ],
+      "source_links": [
+        "docs/chapters/14-ai-meeting-notetakers/index.md"
+      ],
+      "has_example": true,
+      "word_count": 104
+    },
+    {
+      "id": "faq-034",
+      "category": "Core Concepts",
+      "question": "What are the three evidence grades?",
+      "answer": "The book grades a claim and its source as **primary**, **secondary** or **unverified**. A primary source comes from the party making the claim and was read directly. A secondary source is a third party reporting it and naming the origin, or a case where the original was not read. An unverified claim has no traceable source.\n\n**Example:** an official changelog saying a kanban view shipped is primary for that fact. A newsletter saying another vendor announced a feature is secondary.\n\nA vendor claim is primary for what the vendor says, but interested about how good the product is. A preprint has not yet had peer review.\n\nThe grade measures distance from the origin, not truth. See [Chapter 16](chapters/16-evidence-source-grading/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Changelog",
+        "Kanban View",
+        "Evidence",
+        "Primary Source",
+        "Secondary Source",
+        "Unverified Claim",
+        "Vendor Claim",
+        "Preprint",
+        "Peer Review"
+      ],
+      "keywords": [
+        "changelog",
+        "evidence",
+        "grades",
+        "kanban view",
+        "peer review",
+        "preprint",
+        "primary source",
+        "secondary source",
+        "three",
+        "unverified claim",
+        "vendor claim"
+      ],
+      "source_links": [
+        "docs/chapters/16-evidence-source-grading/index.md"
+      ],
+      "has_example": true,
+      "word_count": 118
+    },
+    {
+      "id": "faq-035",
+      "category": "Core Concepts",
+      "question": "What is an enterprise knowledge graph, and how does a PKG differ?",
+      "answer": "An **enterprise knowledge graph** records what matters to a whole organization, such as customers, products, systems, people and terms. It draws on many sources and is governed by named people. A PKG is controlled by one person, has few rules and is private by default.\n\n**Example:** a misspelled system name in your vault confuses you briefly; the same error in an enterprise graph can give wrong answers in many applications.\n\nEnterprise integration connects the organization's other systems to it, and enterprise search can use it while respecting permissions.\n\nConnecting them without losing the speed of one or the consistency of the other is the subject of [Chapter 19](chapters/19-enterprise-integration/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Knowledge",
+        "Graph",
+        "Knowledge Graph",
+        "Enterprise Knowledge Graph",
+        "Vault",
+        "Integration",
+        "Enterprise Integration",
+        "Enterprise Search"
+      ],
+      "keywords": [
+        "differ",
+        "enterprise",
+        "enterprise integration",
+        "enterprise knowledge graph",
+        "enterprise search",
+        "graph",
+        "integration",
+        "knowledge",
+        "knowledge graph",
+        "vault"
+      ],
+      "source_links": [
+        "docs/chapters/19-enterprise-integration/index.md"
+      ],
+      "has_example": true,
+      "word_count": 108
+    },
+    {
+      "id": "faq-036",
+      "category": "Core Concepts",
+      "question": "How do the core ideas of the book build on one another?",
+      "answer": "Data becomes knowledge through connection. Notes are captured and linked, and linked notes form a graph. Adding types and properties turns that graph into a knowledge graph that can be queried. Open formats keep it portable. Agents and language models read and extend it. Decision records give it history, and integration connects it to an organization.\n\n**Example:** a meeting sentence becomes a typed decision note, which links to a system, which a query or an agent can find months later. Follow the order in the [list of chapters](chapters/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Note",
+        "Link",
+        "Graph",
+        "Knowledge Graph",
+        "Property",
+        "Open Format",
+        "Type",
+        "Decision Record",
+        "Integration"
+      ],
+      "keywords": [
+        "another",
+        "book",
+        "build",
+        "core",
+        "data",
+        "decision record",
+        "graph",
+        "ideas",
+        "integration",
+        "knowledge",
+        "knowledge graph",
+        "link",
+        "note",
+        "open format",
+        "property",
+        "type"
+      ],
+      "source_links": [
+        "docs/chapters/index.md"
+      ],
+      "has_example": true,
+      "word_count": 88
+    },
+    {
+      "id": "faq-037",
+      "category": "Technical Detail",
+      "question": "What are a vertex and an edge?",
+      "answer": "A **vertex**, also called a node, is one of the things in a graph, such as a note about a person or project. An **edge** is a connection between two vertices. A **directed edge** has a start and an end; an **undirected edge** records a symmetric relationship.\n\n**Example:** \"Sam owns the Order API\" is a directed edge from Sam to the API. \"Ana and Sam work together\" is symmetric.\n\nA group of vertices all reachable from one another, and from nothing outside, is a connected component.\n\nAn edge label says what kind of connection it is. See [Chapter 3](chapters/03-graph-foundations/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Graph",
+        "Vertex",
+        "Edge",
+        "Directed Edge",
+        "Undirected Edge",
+        "Edge Label",
+        "Connected Component",
+        "Relationship",
+        "API"
+      ],
+      "keywords": [
+        "api",
+        "connected component",
+        "directed edge",
+        "edge",
+        "edge label",
+        "graph",
+        "note",
+        "relationship",
+        "undirected edge",
+        "vertex"
+      ],
+      "source_links": [
+        "docs/chapters/03-graph-foundations/index.md"
+      ],
+      "has_example": true,
+      "word_count": 99
+    },
+    {
+      "id": "faq-038",
+      "category": "Technical Detail",
+      "question": "What do path, neighbor and degree mean?",
+      "answer": "A **path** is a sequence of vertices in which each consecutive pair is joined by an edge; its length counts the edges. A **neighbor** is a vertex one edge away. The **degree** of a vertex is the number of edges touching it.\n\n**Example:** in `Sam -> Order API -> Orders table`, the path has length 2, the API is a neighbor of both ends and has degree 2.\n\nA hierarchy allows one parent per item, a network allows any connection and a directed acyclic graph has direction but no cycles.\n\nA note with degree 0 is an **orphan note**; a note with unusually many links is a **hub note**. See [Chapter 3](chapters/03-graph-foundations/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Link",
+        "Graph",
+        "Vertex",
+        "Edge",
+        "Path",
+        "Neighbor",
+        "Degree",
+        "Directed Acyclic Graph",
+        "Hierarchy",
+        "Network",
+        "Orphan Note",
+        "Hub Note",
+        "API"
+      ],
+      "keywords": [
+        "api",
+        "degree",
+        "directed acyclic graph",
+        "edge",
+        "graph",
+        "hierarchy",
+        "hub note",
+        "link",
+        "neighbor",
+        "network",
+        "note",
+        "orphan note",
+        "path",
+        "vertex"
+      ],
+      "source_links": [
+        "docs/chapters/03-graph-foundations/index.md"
+      ],
+      "has_example": true,
+      "word_count": 110
+    },
+    {
+      "id": "faq-039",
+      "category": "Technical Detail",
+      "question": "What is the difference between a registry and a repository?",
+      "answer": "A **knowledge repository** holds the content itself, such as documents, notes or records. A **knowledge registry** holds descriptions about items: names, definitions, types, owners and locations. A library catalog is a registry and the shelves are a repository.\n\n**Example:** a company glossary with a steward for each term is a registry; a folder of Markdown notes is a repository.\n\nA registry is usually small, curated and changed through review; a repository is large and changes constantly. See [Registry versus Repository](concepts/registry-vs-repository.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Knowledge",
+        "Note",
+        "Folder",
+        "Knowledge Repository",
+        "Knowledge Registry",
+        "Registry Versus Repository",
+        "Markdown",
+        "Type"
+      ],
+      "keywords": [
+        "between",
+        "difference",
+        "folder",
+        "knowledge",
+        "knowledge registry",
+        "knowledge repository",
+        "markdown",
+        "note",
+        "registry",
+        "registry versus repository",
+        "repository",
+        "type"
+      ],
+      "source_links": [
+        "docs/concepts/registry-vs-repository.md"
+      ],
+      "has_example": true,
+      "word_count": 80
+    },
+    {
+      "id": "faq-040",
+      "category": "Technical Detail",
+      "question": "What is provenance?",
+      "answer": "**Provenance** is the record of where a piece of knowledge came from: who asserted it, when, from which source and by what process. It lets you check a claim, choose between conflicting claims and find what else to re-examine when a source proves wrong.\n\n**Example:** adding `asserted_by`, `asserted_on` and `source` properties to a note takes seconds.\n\nAs AI tools write into notes, it is also worth recording whether a person or a model wrote a statement and whether a person checked it. See [Chapter 4](chapters/04-knowledge-graphs/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Knowledge",
+        "Note",
+        "Property",
+        "Provenance"
+      ],
+      "keywords": [
+        "knowledge",
+        "note",
+        "property",
+        "provenance"
+      ],
+      "source_links": [
+        "docs/chapters/04-knowledge-graphs/index.md"
+      ],
+      "has_example": true,
+      "word_count": 85
+    },
+    {
+      "id": "faq-041",
+      "category": "Technical Detail",
+      "question": "What is frontmatter?",
+      "answer": "**Frontmatter** is a block of metadata at the very top of a text file, set off by lines of three hyphens. It is usually written in YAML as `key: value` lines, and it is where a Markdown note keeps its properties.\n\n**Example:**\n\n```yaml\n---\ntype: decision\nstatus: accepted\ndate: 2026-06-12\n---\n```\n\nJSON is a stricter alternative used for program-to-program exchange, and JSON Canvas uses it to store a hand-arranged canvas.\n\nWith these fields a database view or script can list every accepted decision by date without reading any note body. See [Chapter 6](chapters/06-open-formats-storage/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Metadata",
+        "Property",
+        "Markdown",
+        "Frontmatter",
+        "YAML",
+        "JSON",
+        "JSON Canvas",
+        "Block",
+        "Database View",
+        "Canvas"
+      ],
+      "keywords": [
+        "block",
+        "canvas",
+        "database view",
+        "frontmatter",
+        "json",
+        "json canvas",
+        "markdown",
+        "metadata",
+        "note",
+        "property",
+        "yaml"
+      ],
+      "source_links": [
+        "docs/chapters/06-open-formats-storage/index.md"
+      ],
+      "has_example": true,
+      "word_count": 84
+    },
+    {
+      "id": "faq-042",
+      "category": "Technical Detail",
+      "question": "What is the difference between a controlled vocabulary, a taxonomy and an ontology?",
+      "answer": "A **controlled vocabulary** is an agreed list of terms. A **taxonomy** arranges such terms from broader to narrower. A **thesaurus** adds synonym and related-term links. An **ontology** defines classes, allowed relationships and logical rules precisely enough for software to infer new facts.\n\n**Example:** replacing `#meeting`, `#meetings` and `#mtg` with one tag is a controlled vocabulary.\n\nVocabulary reuse means adopting terms others have defined, for instance from Schema.org or Wikidata.\n\nEach step adds meaning and maintenance, so use the lightest structure that answers your questions. See [Chapter 4](chapters/04-knowledge-graphs/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Tag",
+        "Link",
+        "Relationship",
+        "Instance",
+        "Class",
+        "Schema",
+        "Taxonomy",
+        "Controlled Vocabulary",
+        "Thesaurus",
+        "Ontology",
+        "Vocabulary Reuse",
+        "Schema.org",
+        "Wikidata"
+      ],
+      "keywords": [
+        "between",
+        "class",
+        "controlled",
+        "controlled vocabulary",
+        "difference",
+        "instance",
+        "link",
+        "ontology",
+        "relationship",
+        "schema",
+        "schema.org",
+        "tag",
+        "taxonomy",
+        "thesaurus",
+        "vocabulary",
+        "vocabulary reuse",
+        "wikidata"
+      ],
+      "source_links": [
+        "docs/chapters/04-knowledge-graphs/index.md"
+      ],
+      "has_example": true,
+      "word_count": 87
+    },
+    {
+      "id": "faq-043",
+      "category": "Technical Detail",
+      "question": "What are RDF, triples and SKOS?",
+      "answer": "**RDF**, the Resource Description Framework, stores facts as **triples** of subject, predicate and object, identified by URIs. A set of triples forms an RDF graph. **SKOS** is a standard built on RDF for glossaries, thesauri and taxonomies.\n\n**Example:** `ex:SamRivera ex:owns ex:OrderAPI .` is one triple.\n\nThese ideas come from the Semantic Web vision and its Linked Data practice. A namespace prefix such as `ex:` shortens URIs, and a triple store is a database for triples.\n\nRDF suits publishing and merging shared reference data. It belongs to the legacy Semantic Web stack, along with OWL and SPARQL, which this book covers only as background. See [Chapter 5](chapters/05-property-graphs-queries/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Data",
+        "Graph",
+        "Taxonomy",
+        "Semantic Web",
+        "Legacy Semantic Web Stack",
+        "Linked Data",
+        "URI",
+        "Namespace",
+        "Triple",
+        "RDF Graph",
+        "SKOS",
+        "Triple Store"
+      ],
+      "keywords": [
+        "data",
+        "graph",
+        "legacy semantic web stack",
+        "linked data",
+        "namespace",
+        "rdf graph",
+        "semantic web",
+        "skos",
+        "taxonomy",
+        "triple",
+        "triple store",
+        "triples",
+        "uri"
+      ],
+      "source_links": [
+        "docs/chapters/05-property-graphs-queries/index.md"
+      ],
+      "has_example": true,
+      "word_count": 108
+    },
+    {
+      "id": "faq-044",
+      "category": "Technical Detail",
+      "question": "What are blocks, block references and transclusion?",
+      "answer": "A **block** is a unit smaller than a page, such as a paragraph or list item, that a tool treats as an object. A **block reference** links to one block. **Transclusion** displays a note or block inside another by reference, without copying it.\n\n**Example:** a rule written once can be transcluded into a design document and an onboarding note, so editing the source updates both.\n\nEditors built this way are often an outline, and Roam Research popularized the block-based graph.\n\nThe catch is portability: a tool without transclusion may show only the link syntax. See [Chapter 7](chapters/07-links-blocks-properties/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Graph",
+        "Transclusion",
+        "Block",
+        "Block Reference",
+        "Outline",
+        "Roam Research",
+        "Block-Based Graph",
+        "Onboarding"
+      ],
+      "keywords": [
+        "block",
+        "block reference",
+        "block-based graph",
+        "blocks",
+        "graph",
+        "link",
+        "note",
+        "onboarding",
+        "outline",
+        "references",
+        "roam research",
+        "transclusion"
+      ],
+      "source_links": [
+        "docs/chapters/07-links-blocks-properties/index.md"
+      ],
+      "has_example": true,
+      "word_count": 97
+    },
+    {
+      "id": "faq-045",
+      "category": "Technical Detail",
+      "question": "What is a database view?",
+      "answer": "A **database view** presents many notes as records in a table, list, calendar or board, filtered and sorted by their property fields. The view stores the question, not a copy of the data.\n\n**Example:** a view filtered to `status = accepted` and sorted by date picks up a new accepted decision without anyone editing the view.\n\nA query block is similar: a query written inside a note that shows its results in place.\n\nObsidian calls its database views **Bases**, and Notion databases offer similar views. A kanban view shows records as cards in columns by one property. See [Chapter 7](chapters/07-links-blocks-properties/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Note",
+        "Property",
+        "Block",
+        "Property Field",
+        "Database View",
+        "Query Block",
+        "Obsidian",
+        "Notion",
+        "Bases",
+        "Notion Database",
+        "Kanban View"
+      ],
+      "keywords": [
+        "bases",
+        "block",
+        "data",
+        "database",
+        "database view",
+        "kanban view",
+        "note",
+        "notion",
+        "notion database",
+        "obsidian",
+        "property",
+        "property field",
+        "query block",
+        "view"
+      ],
+      "source_links": [
+        "docs/chapters/07-links-blocks-properties/index.md"
+      ],
+      "has_example": true,
+      "word_count": 99
+    },
+    {
+      "id": "faq-046",
+      "category": "Technical Detail",
+      "question": "What are embeddings and semantic search?",
+      "answer": "An **embedding** is a list of numbers representing a piece of text, arranged so that texts with similar meanings get nearby numbers. **Semantic search** compares the embedding of your query with stored embeddings and returns the closest.\n\n**Example:** a search for a slow checkout can find a note about an order API timing out.\n\nSemantic search is good at paraphrase and weak at exact strings. Use keyword search for error codes, part numbers and initials. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Embedding",
+        "Semantic Search",
+        "API"
+      ],
+      "keywords": [
+        "api",
+        "embedding",
+        "embeddings",
+        "note",
+        "search",
+        "semantic",
+        "semantic search"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 78
+    },
+    {
+      "id": "faq-047",
+      "category": "Technical Detail",
+      "question": "What is a context window?",
+      "answer": "The **context window** is the maximum amount of text, measured in tokens, that a language model can consider at once. It must hold the instructions, supplied material, conversation so far and reply.\n\n**Example:** with a window of 100,000 tokens, 3,000 for instructions and about 800 per note, roughly 120 notes could fit before leaving room for conversation and answer.\n\nA large vault does not fit, and a relevant sentence can get too little weight among much material, so selection matters. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Vault",
+        "Context Window"
+      ],
+      "keywords": [
+        "context",
+        "context window",
+        "note",
+        "vault",
+        "window"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 85
+    },
+    {
+      "id": "faq-048",
+      "category": "Technical Detail",
+      "question": "What is a temporal knowledge graph?",
+      "answer": "A **temporal knowledge graph** records when each fact holds. Each relationship carries a period of validity, so a new fact can end an old one without erasing it.\n\n**Example:** Sam owns an API from March 2025 to September 2026 and Ana owns it from October 2026. \"Who owns it now?\" and \"who owned it during the June incident?\" then have different, correct answers.\n\nSuch graphs are one basis for agent memory, the information an AI system keeps across conversations. See [Chapter 13](chapters/13-agent-access-llm-wiki/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Information",
+        "Knowledge",
+        "Graph",
+        "Relationship",
+        "Knowledge Graph",
+        "Temporal Knowledge Graph",
+        "Agent Memory",
+        "API"
+      ],
+      "keywords": [
+        "agent memory",
+        "api",
+        "graph",
+        "information",
+        "knowledge",
+        "knowledge graph",
+        "relationship",
+        "temporal",
+        "temporal knowledge graph"
+      ],
+      "source_links": [
+        "docs/chapters/13-agent-access-llm-wiki/index.md"
+      ],
+      "has_example": true,
+      "word_count": 82
+    },
+    {
+      "id": "faq-049",
+      "category": "Technical Detail",
+      "question": "What are named entity recognition and entity linking?",
+      "answer": "**Named entity recognition** finds spans of text that name things and gives each a category such as person, project or location. **Entity linking** then decides which particular entity each span refers to, matching it to a note or registry entry.\n\n**Example:** in \"Ana asked whether Atlas can move to Dublin,\" recognition marks Atlas as a project or product, and linking connects it to the note \"Project Atlas\" and not to a book of maps.\n\nAliases and neighbors in your graph help linking choose well. See [Chapter 10](chapters/10-apis-nlp-autocomplete/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Graph",
+        "Neighbor",
+        "Entity",
+        "Alias",
+        "Named Entity Recognition",
+        "Entity Linking"
+      ],
+      "keywords": [
+        "alias",
+        "entity",
+        "entity linking",
+        "graph",
+        "linking",
+        "named",
+        "named entity recognition",
+        "neighbor",
+        "note",
+        "recognition"
+      ],
+      "source_links": [
+        "docs/chapters/10-apis-nlp-autocomplete/index.md"
+      ],
+      "has_example": true,
+      "word_count": 87
+    },
+    {
+      "id": "faq-050",
+      "category": "Technical Detail",
+      "question": "What are an API, a webhook and a plugin?",
+      "answer": "An **API** is a defined way for one program to request data or actions from another. A **webhook** reverses the direction: a service calls you when something happens. A **plugin** runs inside an application to extend it.\n\n**Example:** a script reads notes through a REST API; a webhook tells your pipeline that a meeting has finished; a plugin adds a new view to your editor.\n\nA REST API is a common web service style, and a local API is served from your own computer.\n\nA plugin usually inherits the application's access to your files, so install with care. See [Chapter 10](chapters/10-apis-nlp-autocomplete/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Note",
+        "Plugin",
+        "Local API",
+        "API",
+        "REST API",
+        "Web Service",
+        "Webhook"
+      ],
+      "keywords": [
+        "api",
+        "data",
+        "local api",
+        "note",
+        "plugin",
+        "rest api",
+        "web service",
+        "webhook"
+      ],
+      "source_links": [
+        "docs/chapters/10-apis-nlp-autocomplete/index.md"
+      ],
+      "has_example": true,
+      "word_count": 101
+    },
+    {
+      "id": "faq-051",
+      "category": "Technical Detail",
+      "question": "What is the difference between authentication and authorization?",
+      "answer": "**Authentication** establishes who you are, using a password, hardware key or single sign-on. **Authorization** decides what that identity may do. Together they form access control.\n\n**Example:** signing in proves you are Ana; a rule that Ana may read but not edit the incident notes is authorization.\n\nFollow least privilege, make revocation cover accounts, links and tokens, and keep an audit log of who accessed what.\n\nBoth apply to programs as well as people: an agent is a user of your notes and needs a role. Role-based access control grants permissions to roles, not individuals. See [Chapter 11](chapters/11-security-privacy-ownership/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Access Control",
+        "Role-Based Access Control",
+        "Authentication",
+        "Authorization",
+        "Least Privilege",
+        "Audit Log",
+        "Revocation"
+      ],
+      "keywords": [
+        "access control",
+        "audit log",
+        "authentication",
+        "authorization",
+        "between",
+        "difference",
+        "least privilege",
+        "link",
+        "note",
+        "revocation",
+        "role-based access control"
+      ],
+      "source_links": [
+        "docs/chapters/11-security-privacy-ownership/index.md"
+      ],
+      "has_example": true,
+      "word_count": 97
+    },
+    {
+      "id": "faq-052",
+      "category": "Technical Detail",
+      "question": "What is a canonical entity?",
+      "answer": "A **canonical entity** is the single agreed record that stands for a real-world thing, with a stable identifier that other records point to. It draws on **master data**, the core shared data about people, products, systems and locations.\n\n**Example:** \"Order API\", \"orders service\" and \"OAPI\" in three vaults can all carry a `canonical:` property pointing to the same identifier.\n\nData stewardship keeps these records accurate, under governance that says who may define and change them.\n\nAuthors keep their own wording while the shared graph knows which system is meant. See [Chapter 19](chapters/19-enterprise-integration/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Graph",
+        "Entity",
+        "Property",
+        "Identifier",
+        "Vault",
+        "API",
+        "Canonical Entity",
+        "Master Data",
+        "Data Stewardship",
+        "Governance"
+      ],
+      "keywords": [
+        "api",
+        "canonical",
+        "canonical entity",
+        "data",
+        "data stewardship",
+        "entity",
+        "governance",
+        "graph",
+        "identifier",
+        "master data",
+        "property",
+        "vault"
+      ],
+      "source_links": [
+        "docs/chapters/19-enterprise-integration/index.md"
+      ],
+      "has_example": true,
+      "word_count": 92
+    },
+    {
+      "id": "faq-053",
+      "category": "Common Challenge",
+      "question": "Why does my graph view look like a tangle that tells me nothing?",
+      "answer": "A graph view is drawn from your links, and position in it usually carries no meaning. With many notes and untyped links, everything looks related to everything.\n\nTry narrowing the question. Show the local graph around one note to depth 1 or 2, filter by tag or folder, or write a query instead of looking at a picture.\n\nAlso look for a hub note, such as a general meetings page, that connects unrelated things.\n\n**Example:** \"which systems have no owner?\" is answered in a line by a query and is nearly impossible to see in a full graph. Use the view to spot orphans, clusters and bridges. See [Chapter 3](chapters/03-graph-foundations/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Folder",
+        "Tag",
+        "Link",
+        "Graph",
+        "Graph View",
+        "Hub Note",
+        "Untyped Link"
+      ],
+      "keywords": [
+        "folder",
+        "graph",
+        "graph view",
+        "hub note",
+        "like",
+        "link",
+        "look",
+        "note",
+        "nothing",
+        "tag",
+        "tangle",
+        "tells",
+        "untyped link",
+        "view"
+      ],
+      "source_links": [
+        "docs/chapters/03-graph-foundations/index.md"
+      ],
+      "has_example": true,
+      "word_count": 110
+    },
+    {
+      "id": "faq-054",
+      "category": "Common Challenge",
+      "question": "Why do I have several notes about the same thing?",
+      "answer": "This happens when one thing has several names, such as `Ana`, `Ana Silva` and `Silva, Ana`. Each becomes its own vertex, so each looks less connected than the real person.\n\nFix it in three steps. Pick one title, add the other names as **aliases**, and merge the duplicates, checking that links still resolve. Then prevent recurrence with a naming convention and by reading the autocomplete list before creating a link.\n\nThe general task is entity resolution, and duplicate detection finds the candidates.\n\n**Example:** \"Order API\" and \"order-api\" normalize to the same string and are good merge candidates, but let a person confirm. See [Chapter 9](chapters/09-import-export-mapping/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Link",
+        "Naming Convention",
+        "Vertex",
+        "Entity",
+        "Entity Resolution",
+        "Alias",
+        "Duplicate Detection",
+        "Autocomplete",
+        "API"
+      ],
+      "keywords": [
+        "about",
+        "alias",
+        "api",
+        "autocomplete",
+        "duplicate detection",
+        "entity",
+        "entity resolution",
+        "link",
+        "naming convention",
+        "note",
+        "notes",
+        "same",
+        "several",
+        "thing",
+        "vertex"
+      ],
+      "source_links": [
+        "docs/chapters/09-import-export-mapping/index.md"
+      ],
+      "has_example": true,
+      "word_count": 105
+    },
+    {
+      "id": "faq-055",
+      "category": "Common Challenge",
+      "question": "My inbox keeps filling up. What should I do?",
+      "answer": "First lower what goes in, then make processing routine. Set a regular time, perhaps in a weekly review, and give each item one of a few fates: delete it, turn it into a literature or permanent note and link it, move it to its project or make it a dated task.\n\n**Example:** \"EU residency kills vendor B?\" becomes a note saying who raised it, which regulation was meant and what is still uncertain.\n\nThis is inbox processing. A fleeting note is meant to be processed and discarded, while a permanent note is kept and linked.\n\nDeleting is a success, not a failure. If many items never get processed, you are probably capturing things you do not need. See [Chapter 2](chapters/02-note-taking-methods/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Fleeting Note",
+        "Permanent Note",
+        "Inbox",
+        "Link",
+        "Weekly Review",
+        "Inbox Processing"
+      ],
+      "keywords": [
+        "filling",
+        "fleeting note",
+        "inbox",
+        "inbox processing",
+        "keeps",
+        "link",
+        "note",
+        "permanent note",
+        "weekly review"
+      ],
+      "source_links": [
+        "docs/chapters/02-note-taking-methods/index.md"
+      ],
+      "has_example": true,
+      "word_count": 120
+    },
+    {
+      "id": "faq-056",
+      "category": "Common Challenge",
+      "question": "Should a fact be a property or a link?",
+      "answer": "Ask whether you want to follow it. If the value is a thing with its own note, such as a person or system, make it a link. If it is a plain value such as a number, date or status, keep it a property.\n\n**Example:** `owner: Sam Rivera` is just a string, and Sam's note shows nothing about it. `owner: \"[[Sam Rivera]]\"` creates a connection that appears as a backlink. `tier: 1` should stay a plain value.\n\nA note template can list which properties and which links each note type expects.\n\nCities are a judgment call: link them if you will ask who else is there. See [Chapter 3](chapters/03-graph-foundations/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Link",
+        "Backlink",
+        "Template",
+        "Property",
+        "Type"
+      ],
+      "keywords": [
+        "backlink",
+        "fact",
+        "link",
+        "note",
+        "property",
+        "template",
+        "type"
+      ],
+      "source_links": [
+        "docs/chapters/03-graph-foundations/index.md"
+      ],
+      "has_example": true,
+      "word_count": 109
+    },
+    {
+      "id": "faq-057",
+      "category": "Common Challenge",
+      "question": "I switched tools and my links broke. What went wrong?",
+      "answer": "The usual causes are that targets were renamed or left behind, the new tool reads a different link syntax, or relationships were exported as plain text. Block references and embedded queries often lose their behavior even when the words survive.\n\nTo diagnose, count notes, links and attachments before and after, list unresolved links, and open a sample by hand.\n\nThis is a test of link integrity. Look for a broken link and also for one that now resolves to the wrong note. A written data mapping and schema mapping, made before conversion, prevent many losses.\n\n**Example:** a round trip showing 200 notes before and after can still hide 38 lost links and every alias. Compare more than the note count. See [Chapter 9](chapters/09-import-export-mapping/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Note",
+        "Link",
+        "Relationship",
+        "Schema",
+        "Plain Text",
+        "Alias",
+        "Block",
+        "Block Reference",
+        "Attachment",
+        "Round Trip",
+        "Link Integrity",
+        "Broken Link",
+        "Data Mapping",
+        "Schema Mapping"
+      ],
+      "keywords": [
+        "alias",
+        "attachment",
+        "block",
+        "block reference",
+        "broke",
+        "broken link",
+        "data",
+        "data mapping",
+        "link",
+        "link integrity",
+        "links",
+        "note",
+        "plain text",
+        "relationship",
+        "round trip",
+        "schema",
+        "schema mapping",
+        "switched",
+        "tools",
+        "went",
+        "wrong"
+      ],
+      "source_links": [
+        "docs/chapters/09-import-export-mapping/index.md"
+      ],
+      "has_example": true,
+      "word_count": 123
+    },
+    {
+      "id": "faq-058",
+      "category": "Common Challenge",
+      "question": "Why does my AI agent give incomplete or wrong answers about my notes?",
+      "answer": "Check five things in order: could it **access** the right notes, did it **retrieve** them, did they **fit** in the context window, do the notes actually **say** what you need, and only then did the model **reason** well.\n\n**Example:** a decision recorded only in a note titled \"Misc, June\" may never be retrieved, so the agent reports the matter as still pending.\n\nClear titles, note types and links help at almost every step. An instruction to say \"not stated\" instead of guessing also helps. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Type",
+        "Context Window",
+        "AI Agent"
+      ],
+      "keywords": [
+        "about",
+        "agent",
+        "ai agent",
+        "answers",
+        "context window",
+        "give",
+        "incomplete",
+        "link",
+        "note",
+        "notes",
+        "type",
+        "wrong"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 87
+    },
+    {
+      "id": "faq-059",
+      "category": "Common Challenge",
+      "question": "How can I tell whether an AI meeting summary is wrong?",
+      "answer": "Compare it with the transcript and look for four faults: a **missing item**, an **invented item**, a **wrong attribution** and **changed certainty**, where a maybe becomes a yes.\n\nWork in two passes. For each decision and action item, find the line that supports it, which catches inventions. Then skim the transcript for commitments and questions that no item covers, which catches omissions.\n\n**Example:** if the transcript gives no date for Sam's note to finance, \"Sam will send it by Friday\" is invented. See [Chapter 14](chapters/14-ai-meeting-notetakers/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Meeting Summary"
+      ],
+      "keywords": [
+        "meeting",
+        "meeting summary",
+        "note",
+        "summary",
+        "whether",
+        "wrong"
+      ],
+      "source_links": [
+        "docs/chapters/14-ai-meeting-notetakers/index.md"
+      ],
+      "has_example": true,
+      "word_count": 85
+    },
+    {
+      "id": "faq-060",
+      "category": "Common Challenge",
+      "question": "An agent changed my notes in ways I did not expect. How do I recover and prevent it?",
+      "answer": "This is **edit corruption**: text truncated, frontmatter that no longer parses, block identifiers lost or meaning quietly changed. To recover, restore from version history or a snapshot and compare before and after.\n\nTo prevent it, use three defenses together: make changes reversible, make them visible by reviewing differences, and check mechanically that frontmatter parses, links resolve and no note lost most of its length.\n\n**Example:** commit the vault to Git before each writing run. Grant the lowest write level that does the job. See [Chapter 13](chapters/13-agent-access-llm-wiki/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Link",
+        "Identifier",
+        "Frontmatter",
+        "Block",
+        "Vault",
+        "Version History",
+        "Edit Corruption"
+      ],
+      "keywords": [
+        "agent",
+        "block",
+        "changed",
+        "edit corruption",
+        "expect",
+        "frontmatter",
+        "identifier",
+        "link",
+        "note",
+        "notes",
+        "prevent",
+        "recover",
+        "vault",
+        "version history",
+        "ways"
+      ],
+      "source_links": [
+        "docs/chapters/13-agent-access-llm-wiki/index.md"
+      ],
+      "has_example": true,
+      "word_count": 86
+    },
+    {
+      "id": "faq-061",
+      "category": "Common Challenge",
+      "question": "Why is publishing a personal note to a team graph harder than copying it?",
+      "answer": "A note carries links, and each link raises a question. This is the **merge problem**: some targets already exist in the shared graph, some are private notes, some names are ambiguous and some titles reveal opinions you would not share.\n\n**Example:** publishing a fix that links to a read replica, a private \"month close\" note, a person called Sam and a note on your doubts about a vendor needs four different decisions.\n\nWhen sources then disagree, conflict resolution needs a stated rule for each property.\n\nShow the author exactly what will leave before anything is sent. See [Chapter 19](chapters/19-enterprise-integration/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Link",
+        "Graph",
+        "Property",
+        "Merge Problem",
+        "Conflict Resolution"
+      ],
+      "keywords": [
+        "conflict resolution",
+        "copying",
+        "graph",
+        "harder",
+        "link",
+        "merge problem",
+        "note",
+        "personal",
+        "property",
+        "publishing",
+        "team",
+        "than"
+      ],
+      "source_links": [
+        "docs/chapters/19-enterprise-integration/index.md"
+      ],
+      "has_example": true,
+      "word_count": 99
+    },
+    {
+      "id": "faq-062",
+      "category": "Common Challenge",
+      "question": "A vendor reports millions of users. Does that show the tool works well?",
+      "answer": "No. Ask what was counted: downloads, accounts ever created, monthly active users or paying customers. Even a sound count shows that people took up the tool, not how they use it or whether it helps them.\n\nThis is the gap between **feature and adoption** and between adoption and benefit.\n\nA user count estimate is often secondhand, and telemetry, the data software collects about its own use, raises consent questions.\n\n**Example:** a changelog proves a feature shipped; it proves nothing about anyone using it. Trace the figure to its origin and grade it before repeating it. See [Chapter 16](chapters/16-evidence-source-grading/index.md).",
+      "bloom_level": "Understand",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Changelog",
+        "User Count Estimate",
+        "Adoption",
+        "Telemetry",
+        "Consent"
+      ],
+      "keywords": [
+        "adoption",
+        "changelog",
+        "consent",
+        "data",
+        "millions",
+        "reports",
+        "show",
+        "telemetry",
+        "tool",
+        "user count estimate",
+        "users",
+        "vendor",
+        "well",
+        "works"
+      ],
+      "source_links": [
+        "docs/chapters/16-evidence-source-grading/index.md"
+      ],
+      "has_example": true,
+      "word_count": 98
+    },
+    {
+      "id": "faq-063",
+      "category": "Common Challenge",
+      "question": "My note system is full but I still cannot find things. Why?",
+      "answer": "Retrieval was probably not planned at capture time. Search needs the words you will later think of, folders need you to remember the location, and links need you to have made them.\n\nTest with real questions. Write five things you might need and try each route: the search field, the tag list, tags inside a note and links inside a note. These four routes come from a small study of seven Obsidian users.\n\nA retrieval strategy is your plan for how you will find things; write notes to suit it.\n\n**Example:** if \"why did we reject vendor B?\" fails, add the vendor's name to the title and link the decision to the requirement. See [Chapter 17](chapters/17-study-methods-retrieval/index.md).",
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "concepts": [
+        "Note",
+        "Capture",
+        "Retrieval",
+        "Folder",
+        "Tag",
+        "Link",
+        "Obsidian",
+        "Retrieval Strategy",
+        "Search Field",
+        "Tag List"
+      ],
+      "keywords": [
+        "cannot",
+        "capture",
+        "find",
+        "folder",
+        "full",
+        "link",
+        "note",
+        "obsidian",
+        "retrieval",
+        "retrieval strategy",
+        "search field",
+        "still",
+        "system",
+        "tag",
+        "tag list",
+        "things"
+      ],
+      "source_links": [
+        "docs/chapters/17-study-methods-retrieval/index.md"
+      ],
+      "has_example": true,
+      "word_count": 116
+    },
+    {
+      "id": "faq-064",
+      "category": "Best Practice",
+      "question": "How should I write a note so that it is still useful later?",
+      "answer": "Give it a title that says what it is about, a body in your own words, a source if the content came from elsewhere and at least one connection. Write so that a reader without your memory of the moment can follow it.\n\n**Example:** \"db issue, check w/ Ana\" will mean little in a month. \"Reporting queries lock the orders table,\" with what happens, when and a link to the reporting job, will still make sense.\n\nThe extra minute is the trade between speed of capture and ease of reuse. See [Chapter 1](chapters/01-foundations-of-pkm/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Capture",
+        "Link"
+      ],
+      "keywords": [
+        "capture",
+        "later",
+        "link",
+        "note",
+        "still",
+        "useful",
+        "write"
+      ],
+      "source_links": [
+        "docs/chapters/01-foundations-of-pkm/index.md"
+      ],
+      "has_example": true,
+      "word_count": 93
+    },
+    {
+      "id": "faq-065",
+      "category": "Best Practice",
+      "question": "Which note-taking method should I use?",
+      "answer": "Choose by purpose. If you mainly need project material to stay findable, start with PARA folders and a naming convention. To develop ideas and write, use atomic permanent notes and links, as in a Zettelkasten. To remember what happened, use daily notes linked to people and projects. To memorize facts, use spaced repetition.\n\nProgressive summarization adds highlights only to notes you return to, and a weekly review keeps the whole system honest.\n\nTry one for a few weeks and watch for the failure that says to change: searches that return nothing, an inbox that never empties or notes nothing links to. Evidence does not show that one method is best for everyone. See [Chapter 2](chapters/02-note-taking-methods/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Note-Taking",
+        "Zettelkasten",
+        "Permanent Note",
+        "Inbox",
+        "Folder",
+        "Link",
+        "Daily Note",
+        "Progressive Summarization",
+        "Spaced Repetition",
+        "Weekly Review",
+        "Naming Convention",
+        "Evidence"
+      ],
+      "keywords": [
+        "daily note",
+        "evidence",
+        "folder",
+        "inbox",
+        "link",
+        "method",
+        "naming convention",
+        "note",
+        "note-taking",
+        "permanent note",
+        "progressive summarization",
+        "spaced repetition",
+        "taking",
+        "weekly review",
+        "zettelkasten"
+      ],
+      "source_links": [
+        "docs/chapters/02-note-taking-methods/index.md"
+      ],
+      "has_example": false,
+      "word_count": 115
+    },
+    {
+      "id": "faq-066",
+      "category": "Best Practice",
+      "question": "How do I design a typed-link convention?",
+      "answer": "Start from the questions you want to ask. Choose a small set of link properties, state for each which note types it connects and how it reads as a sentence, and keep the whole thing to one page.\n\n**Example:** `owns` goes from a Person to a System, `affects` from a Decision to a System and `supersedes` from a Decision to a Decision.\n\nTest it by having someone else, or an agent, write ten notes using only your page, then check that your queries find them. See [Chapter 20](chapters/20-practice-capstone/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Link",
+        "Property",
+        "Typed Link",
+        "Type",
+        "Typed-Link Convention"
+      ],
+      "keywords": [
+        "convention",
+        "design",
+        "link",
+        "note",
+        "property",
+        "type",
+        "typed",
+        "typed link",
+        "typed-link convention"
+      ],
+      "source_links": [
+        "docs/chapters/20-practice-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 88
+    },
+    {
+      "id": "faq-067",
+      "category": "Best Practice",
+      "question": "When should I move notes into a graph database?",
+      "answer": "Move when your questions need several steps or filter on facts about links, and your note tool cannot answer them. For finding backlinks or listing notes with a property, the tool is usually enough.\n\n**Example:** \"which accepted decisions rest on a decision that was later superseded?\" is a short graph query and tedious by hand.\n\nA Markdown to LPG conversion maps files to vertices and links to edges; an ETL data pipeline can run it nightly.\n\nKeep the Markdown files as the source and load the graph with a repeatable pipeline that uses `MERGE`, so a second run changes nothing. See [Chapter 9](chapters/09-import-export-mapping/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Note",
+        "Link",
+        "Backlink",
+        "Graph",
+        "Edge",
+        "Graph Query",
+        "Property",
+        "Graph Database",
+        "Markdown",
+        "ETL",
+        "Markdown to LPG",
+        "Data Pipeline"
+      ],
+      "keywords": [
+        "backlink",
+        "data",
+        "data pipeline",
+        "database",
+        "edge",
+        "etl",
+        "graph",
+        "graph database",
+        "graph query",
+        "link",
+        "markdown",
+        "markdown to lpg",
+        "move",
+        "note",
+        "notes",
+        "property"
+      ],
+      "source_links": [
+        "docs/chapters/09-import-export-mapping/index.md"
+      ],
+      "has_example": true,
+      "word_count": 103
+    },
+    {
+      "id": "faq-068",
+      "category": "Best Practice",
+      "question": "How should I give an AI agent access to my notes?",
+      "answer": "Start read-only and limit it to the folders the task needs. Add append access for filing results, keep raw sources and private folders out of scope, take a snapshot before writing runs and require approval to delete, merge, rename or share. Record what changed.\n\nAlso remember that note content read by an agent may be sent to an outside AI service, so check the terms and any employer policy first.\n\nRead-only access risks disclosure and wrong answers; agent write access adds silent damage. Keep a human in the loop where errors are hard to reverse.\n\n**Example:** a meeting-summary agent needs to read project notes and add new ones, not delete anything. See [Chapter 13](chapters/13-agent-access-llm-wiki/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Folder",
+        "AI Agent",
+        "Raw Source",
+        "Meeting Summary",
+        "Agent Write Access",
+        "Read-Only Access",
+        "Human in the Loop",
+        "Employer Policy"
+      ],
+      "keywords": [
+        "access",
+        "agent",
+        "agent write access",
+        "ai agent",
+        "employer policy",
+        "folder",
+        "give",
+        "human in the loop",
+        "meeting summary",
+        "note",
+        "notes",
+        "raw source",
+        "read-only access"
+      ],
+      "source_links": [
+        "docs/chapters/13-agent-access-llm-wiki/index.md"
+      ],
+      "has_example": true,
+      "word_count": 114
+    },
+    {
+      "id": "faq-069",
+      "category": "Best Practice",
+      "question": "How do I write a good agent instruction file?",
+      "answer": "State the structure of the folder, the conventions to follow and what the agent must not do. Be short and concrete. Put repeatable procedures, such as filing a meeting note, in a separate **agent skill**.\n\n**Example:**\n\n```markdown\n# Rules for this vault\n- One note per concept. Search before creating a note.\n- Never rename or delete files without asking.\n- Cite the source note for every claim.\n```\n\nAn instruction file guides behavior but does not enforce it, so set real limits through permissions too. See [Chapter 12](chapters/12-llms-agents-mcp/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Folder",
+        "Agent Skill",
+        "Agent Instruction File"
+      ],
+      "keywords": [
+        "agent",
+        "agent instruction file",
+        "agent skill",
+        "file",
+        "folder",
+        "good",
+        "instruction",
+        "note",
+        "write"
+      ],
+      "source_links": [
+        "docs/chapters/12-llms-agents-mcp/index.md"
+      ],
+      "has_example": true,
+      "word_count": 56
+    },
+    {
+      "id": "faq-070",
+      "category": "Best Practice",
+      "question": "How can I tell whether a tool would trap my data?",
+      "answer": "Ask two questions: can another program read the content, and can it also get the structure, meaning links, properties and relationships? Then run a round trip on a sample and list what was lost. Check attachments and dates too.\n\n**Example:** an export that gives one Markdown file per page but turns database relations into plain text has preserved your words and discarded your graph.\n\nProprietary software can still use an open format, so judge the two separately. Two flat CSV files, one of nodes and one of edges, move a graph between many tools.\n\nVendor lock-in is a matter of what leaving would cost, not only whether an export button exists. See [Chapter 6](chapters/06-open-formats-storage/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Data",
+        "Link",
+        "Graph",
+        "Edge",
+        "Relationship",
+        "Property",
+        "Markdown",
+        "Plain Text",
+        "Attachment",
+        "Open Format",
+        "Vendor Lock-In",
+        "Proprietary Software",
+        "CSV",
+        "Round Trip"
+      ],
+      "keywords": [
+        "attachment",
+        "csv",
+        "data",
+        "edge",
+        "graph",
+        "link",
+        "markdown",
+        "open format",
+        "plain text",
+        "property",
+        "proprietary software",
+        "relationship",
+        "round trip",
+        "tool",
+        "trap",
+        "vendor lock-in",
+        "whether"
+      ],
+      "source_links": [
+        "docs/chapters/06-open-formats-storage/index.md"
+      ],
+      "has_example": true,
+      "word_count": 114
+    },
+    {
+      "id": "faq-071",
+      "category": "Best Practice",
+      "question": "How do I plan for a tool shutting down?",
+      "answer": "Write a **tool continuity plan** while the tool still works. Inventory notes, attachments, links and automations; set how you export and how often; test an import into a named alternative; keep backups and practice a restore; decide what news triggers the move; and check that it fits within a short notice period.\n\nThis risk is real: the AI note app Mem announced in November 2026 that it will shut down on January 15, 2027.\n\nRead the terms of service for the notice period and how deletion works, and confirm your export right.\n\n**Example:** a two-month notice is enough only if your export has already been tested. See [Chapter 20](chapters/20-practice-capstone/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Link",
+        "Attachment",
+        "Tool Continuity Plan",
+        "Terms of Service",
+        "Export Right"
+      ],
+      "keywords": [
+        "attachment",
+        "down",
+        "export right",
+        "link",
+        "note",
+        "plan",
+        "shutting",
+        "terms of service",
+        "tool",
+        "tool continuity plan"
+      ],
+      "source_links": [
+        "docs/chapters/20-practice-capstone/index.md"
+      ],
+      "has_example": true,
+      "word_count": 109
+    },
+    {
+      "id": "faq-072",
+      "category": "Best Practice",
+      "question": "When must I get consent to record a meeting, and what should I say?",
+      "answer": "Laws differ: some places require one participant's consent and others require everyone's, and calls cross borders. Good practice is to announce recording before it starts, say where the text goes including outside services, offer a real alternative, set retention and access, and not record what should not exist in writing.\n\nTranscripts hold personally identifiable information, and an outside transcription service is a third-party processor. Ask about data residency and watch for data leakage through share links.\n\nThis applies to **bot-free capture** too, since nothing in the attendee list warns people. The book gives no legal advice; follow your employer's policy and ask someone qualified where stakes are high. See [Chapter 14](chapters/14-ai-meeting-notetakers/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Information",
+        "Capture",
+        "Link",
+        "Bot-Free Capture",
+        "Data Leakage",
+        "Third-Party Processor",
+        "Data Residency",
+        "Consent"
+      ],
+      "keywords": [
+        "bot-free capture",
+        "capture",
+        "consent",
+        "data",
+        "data leakage",
+        "data residency",
+        "information",
+        "link",
+        "meeting",
+        "must",
+        "record",
+        "third-party processor"
+      ],
+      "source_links": [
+        "docs/chapters/14-ai-meeting-notetakers/index.md"
+      ],
+      "has_example": false,
+      "word_count": 111
+    },
+    {
+      "id": "faq-073",
+      "category": "Best Practice",
+      "question": "How do I judge whether an autocomplete feature is worth using?",
+      "answer": "Measure three things together: **suggestion acceptance rate** (accepted divided by shown), **response time** and **cost per request**. A high acceptance rate does not help if suggestions arrive too late, and a fast service that is usually ignored only interrupts.\n\n**Example:** in the chapter's illustration, one service accepts 18 percent at 40 milliseconds and another 45 percent at 600 milliseconds. Neither is good enough as it stands.\n\nWorking targets of about 30 percent and 100 milliseconds are practitioner heuristics, not established thresholds. See [Chapter 10](chapters/10-apis-nlp-autocomplete/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Autocomplete",
+        "Suggestion Acceptance Rate",
+        "Response Time",
+        "Cost per Request"
+      ],
+      "keywords": [
+        "autocomplete",
+        "cost per request",
+        "feature",
+        "judge",
+        "response time",
+        "suggestion acceptance rate",
+        "using",
+        "whether",
+        "worth"
+      ],
+      "source_links": [
+        "docs/chapters/10-apis-nlp-autocomplete/index.md"
+      ],
+      "has_example": true,
+      "word_count": 84
+    },
+    {
+      "id": "faq-074",
+      "category": "Best Practice",
+      "question": "How should I separate work notes from personal notes?",
+      "answer": "Keep separate vaults or clearly separate areas so that the default is safe, let nothing flow to shared systems without an explicit action and do not index personal areas in enterprise search. Find out what your employment agreement and policy say about ownership and departure.\n\n**Example:** a meeting note with a private reflection about a colleague should have the reflection moved to your private space before the note is shared.\n\nEmployer policy and intellectual property terms decide much of this, so read them before the first work note goes into a personal tool.\n\nPossession of files is not the same as legal ownership. See [Chapter 19](chapters/19-enterprise-integration/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Note",
+        "Property",
+        "Vault",
+        "Enterprise Search",
+        "Employer Policy",
+        "Intellectual Property"
+      ],
+      "keywords": [
+        "employer policy",
+        "enterprise search",
+        "intellectual property",
+        "note",
+        "notes",
+        "personal",
+        "property",
+        "separate",
+        "vault",
+        "work"
+      ],
+      "source_links": [
+        "docs/chapters/19-enterprise-integration/index.md"
+      ],
+      "has_example": true,
+      "word_count": 106
+    },
+    {
+      "id": "faq-075",
+      "category": "Best Practice",
+      "question": "How should a team start sharing knowledge from personal graphs?",
+      "answer": "Run a small pilot with one team, a real problem and a willing lead. Take a baseline, agree on a few outcome metrics, set a fixed period and write a stop rule in advance. Involve the team in choosing templates.\n\n**Example:** eight operations staff write one linked note per incident for 12 weeks; the measure is minutes to find a prior fix, and the pilot stops if writing takes over an hour per person per week.\n\nExpect each adoption barrier, such as fear of being judged on rough notes, and answer it with change management and a useful incentive. Without sharing, employee turnover takes tribal knowledge with it and knowledge silos persist.\n\nMake the practice useful to the person doing the writing. See [Chapter 18](chapters/18-km-programs-change/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Knowledge",
+        "Note",
+        "Template",
+        "Graph",
+        "Adoption",
+        "Knowledge Silo",
+        "Employee Turnover",
+        "Tribal Knowledge",
+        "Change Management",
+        "Adoption Barrier",
+        "Incentive"
+      ],
+      "keywords": [
+        "adoption",
+        "adoption barrier",
+        "change management",
+        "employee turnover",
+        "graph",
+        "graphs",
+        "incentive",
+        "knowledge",
+        "knowledge silo",
+        "note",
+        "personal",
+        "sharing",
+        "start",
+        "team",
+        "template",
+        "tribal knowledge"
+      ],
+      "source_links": [
+        "docs/chapters/18-km-programs-change/index.md"
+      ],
+      "has_example": true,
+      "word_count": 125
+    },
+    {
+      "id": "faq-076",
+      "category": "Advanced Topic",
+      "question": "How would I design an integration between many personal graphs and an enterprise knowledge graph?",
+      "answer": "Flow data in two directions, in order. First send official names, types and identifiers **to** writers, for example through autocomplete. Later let authors **publish by choice** a selected subgraph with provenance.\n\nYour plan should cover the sponsor, roles and sharing permissions, canonical entities and their stewards, the data pipeline and what it never touches, the work and personal boundary, conflict rules, enterprise search filtered by permission and a pilot with a stop rule.\n\n**Example:** a skeptical employee should find \"what happens to my private notes?\" answered in under a minute. See [Chapter 19](chapters/19-enterprise-integration/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Knowledge",
+        "Note",
+        "Graph",
+        "Subgraph",
+        "Entity",
+        "Knowledge Graph",
+        "Enterprise Knowledge Graph",
+        "Identifier",
+        "Provenance",
+        "Type",
+        "Integration",
+        "Autocomplete",
+        "Data Pipeline",
+        "Enterprise Search",
+        "Canonical Entity",
+        "Sharing Permission"
+      ],
+      "keywords": [
+        "autocomplete",
+        "between",
+        "canonical entity",
+        "data",
+        "data pipeline",
+        "design",
+        "enterprise",
+        "enterprise knowledge graph",
+        "enterprise search",
+        "entity",
+        "graph",
+        "graphs",
+        "identifier",
+        "integration",
+        "knowledge",
+        "knowledge graph",
+        "note",
+        "personal",
+        "provenance",
+        "sharing permission",
+        "subgraph",
+        "type"
+      ],
+      "source_links": [
+        "docs/chapters/19-enterprise-integration/index.md"
+      ],
+      "has_example": true,
+      "word_count": 93
+    },
+    {
+      "id": "faq-077",
+      "category": "Advanced Topic",
+      "question": "Can a small decision history predict future decisions?",
+      "answer": "Sometimes, weakly. A prediction must beat a **baseline** such as always guessing the most common answer, and must be tested on decisions that were not used to build it, ideally later ones, without information recorded after each decision.\n\n**Example:** on 10 held-back \"build or buy\" decisions, a method scoring 8 against a baseline of 7 is ahead by one decision, which is very weak evidence.\n\nPrediction evaluation on later records guards against leaked hindsight, and a prediction explanation can list the most similar past decisions.\n\nHistories also record only what people wrote down. Predictions about people raise privacy and fairness risks, so give an explanation that a person can reject. See [Chapter 15](chapters/15-decision-records/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Information",
+        "Decision History",
+        "Prediction Evaluation",
+        "Prediction Explanation",
+        "Evidence"
+      ],
+      "keywords": [
+        "decision",
+        "decision history",
+        "decisions",
+        "evidence",
+        "future",
+        "history",
+        "information",
+        "predict",
+        "prediction evaluation",
+        "prediction explanation",
+        "small"
+      ],
+      "source_links": [
+        "docs/chapters/15-decision-records/index.md"
+      ],
+      "has_example": true,
+      "word_count": 113
+    },
+    {
+      "id": "faq-078",
+      "category": "Advanced Topic",
+      "question": "When is RDF a better choice than a property graph?",
+      "answer": "RDF is attractive when you publish or merge data across organizations, because global URIs and shared vocabularies such as SKOS and Schema.org reduce translation. A property graph is attractive when you need facts on edges, such as dates, sources or confidence, and simple application queries.\n\n**Example:** publishing a public glossary fits RDF and SKOS; recording when and why one decision replaced another fits a property graph.\n\nMarkdown to RDF conversion should build URIs from stable identifiers, not titles.\n\nExtensions such as RDF-star address edge annotation but are outside this book. Choose from the questions you must answer. See [Chapter 5](chapters/05-property-graphs-queries/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Graph",
+        "Edge",
+        "Property",
+        "Identifier",
+        "Schema",
+        "Schema.org",
+        "URI",
+        "SKOS",
+        "Markdown",
+        "Markdown to RDF"
+      ],
+      "keywords": [
+        "better",
+        "choice",
+        "data",
+        "edge",
+        "graph",
+        "identifier",
+        "markdown",
+        "markdown to rdf",
+        "property",
+        "schema",
+        "schema.org",
+        "skos",
+        "than",
+        "uri"
+      ],
+      "source_links": [
+        "docs/chapters/05-property-graphs-queries/index.md"
+      ],
+      "has_example": true,
+      "word_count": 100
+    },
+    {
+      "id": "faq-079",
+      "category": "Advanced Topic",
+      "question": "Should I let a language model maintain my knowledge base for me?",
+      "answer": "It depends on what you want from the notes. If you want a reference built from many sources, a model-maintained wiki can save much work. If writing is how you learn, handing it over removes much of that benefit.\n\nA middle course keeps your own permanent notes human-written and lets the model maintain a separate, marked area built from immutable sources. Budget time for checking and run lint operations.\n\n**Example:** an agent summarizes papers into `wiki/`, while your own conclusions stay in notes it can read but not edit. See [Chapter 13](chapters/13-agent-access-llm-wiki/index.md).",
+      "bloom_level": "Evaluate",
+      "difficulty": "hard",
+      "concepts": [
+        "Knowledge",
+        "Note",
+        "Permanent Note",
+        "Knowledge Base",
+        "Lint Operation"
+      ],
+      "keywords": [
+        "base",
+        "knowledge",
+        "knowledge base",
+        "language",
+        "lint operation",
+        "maintain",
+        "model",
+        "note",
+        "permanent note"
+      ],
+      "source_links": [
+        "docs/chapters/13-agent-access-llm-wiki/index.md"
+      ],
+      "has_example": true,
+      "word_count": 92
+    },
+    {
+      "id": "faq-080",
+      "category": "Advanced Topic",
+      "question": "How would I design a study of how a group uses a PKG tool?",
+      "answer": "Write the protocol before collecting data: the question, who will be studied, how they are chosen, what they will do, how data will be analyzed and how consent and privacy are handled. Match the design to the question: interviews for how and why, a survey for how common, a controlled study for cause.\n\n**Example:** ask \"show me the last note you went looking for\" instead of \"do you find your notes easily?\", which invites a self-report.\n\nContent analysis assigns codes to interview excerpts, and a replication study repeats earlier work with a new group. State your study limitations.\n\nInclude people who stopped using the tool to reduce self-selection bias. See [Chapter 17](chapters/17-study-methods-retrieval/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Data",
+        "Note",
+        "Self-Selection Bias",
+        "Content Analysis",
+        "Replication",
+        "Study Limitations",
+        "Controlled Study",
+        "Consent",
+        "Replication Study"
+      ],
+      "keywords": [
+        "consent",
+        "content analysis",
+        "controlled study",
+        "data",
+        "design",
+        "group",
+        "note",
+        "replication",
+        "replication study",
+        "self-selection bias",
+        "study",
+        "study limitations",
+        "tool",
+        "uses"
+      ],
+      "source_links": [
+        "docs/chapters/17-study-methods-retrieval/index.md"
+      ],
+      "has_example": true,
+      "word_count": 112
+    },
+    {
+      "id": "faq-081",
+      "category": "Advanced Topic",
+      "question": "What can a study of seven Obsidian users actually tell us?",
+      "answer": "It can show that certain practices exist and suggest why. The study by Ferreira and colleagues, a 2025 preprint, interviewed seven computer-science researchers at one lab and reported four retrieval routes and a link between retrieval plans and note maintenance.\n\nIt cannot show how common those practices are, whether they apply to novelists or lawyers, why people abandon the tool or whether linking improves recall. A larger sample reduces chance error but does not remove bias; a replication with a different group would test how far the findings travel. See [Chapter 17](chapters/17-study-methods-retrieval/index.md).",
+      "bloom_level": "Analyze",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Retrieval",
+        "Link",
+        "Obsidian",
+        "Preprint",
+        "Replication",
+        "Retrieval Route"
+      ],
+      "keywords": [
+        "actually",
+        "link",
+        "note",
+        "obsidian",
+        "preprint",
+        "replication",
+        "retrieval",
+        "retrieval route",
+        "seven",
+        "study",
+        "users"
+      ],
+      "source_links": [
+        "docs/chapters/17-study-methods-retrieval/index.md"
+      ],
+      "has_example": false,
+      "word_count": 92
+    },
+    {
+      "id": "faq-082",
+      "category": "Advanced Topic",
+      "question": "How do I decide whether a knowledge management program is worth the cost?",
+      "answer": "Estimate return on investment as annual benefit minus annual cost, divided by cost, and show every assumption. Then test the assumptions in a pilot.\n\n**Example:** for 50 people, saving 30 minutes a week each at 70 per hour over 46 weeks is worth 80,500; against a cost of 60,000 that is about 34 percent. At 20 minutes the return turns negative.\n\nAn executive sponsor and someone accountable, sometimes a Chief Knowledge Officer, keep it funded. State the business value in the organization's own terms and agree success metrics early.\n\nBecause one assumption can flip the result, judge the program also on measured outcomes such as time to find a fix, onboarding time and risk reduced. See [Chapter 18](chapters/18-km-programs-change/index.md).",
+      "bloom_level": "Apply",
+      "difficulty": "medium",
+      "concepts": [
+        "Knowledge",
+        "Chief Knowledge Officer",
+        "Knowledge Management Program",
+        "Executive Sponsor",
+        "Business Value",
+        "Return on Investment",
+        "Success Metrics",
+        "Onboarding"
+      ],
+      "keywords": [
+        "business value",
+        "chief knowledge officer",
+        "cost",
+        "decide",
+        "executive sponsor",
+        "knowledge",
+        "knowledge management program",
+        "management",
+        "onboarding",
+        "program",
+        "return on investment",
+        "success metrics",
+        "whether",
+        "worth"
+      ],
+      "source_links": [
+        "docs/chapters/18-km-programs-change/index.md"
+      ],
+      "has_example": true,
+      "word_count": 120
+    },
+    {
+      "id": "faq-083",
+      "category": "Advanced Topic",
+      "question": "How could these ideas be combined in a meeting-to-graph workflow?",
+      "answer": "Announce recording, capture a transcript, have a tool draft the summary, decisions, action items and open questions, then have a person verify each against the transcript. File the results as typed notes linked to people, projects and systems, with the source line recorded. Load decisions into a graph and query them.\n\n**Example:** a decision note carries `type: decision`, an owner, a date, `meeting:` and `affects:` links, so a later query finds every accepted decision that touches the Order API.\n\nAction item extraction and summary verification are the two steps where mistakes are most likely to reach other people, so follow-up drafts also need a human reader.\n\nPut the human check before anything is shared. See [Chapter 14](chapters/14-ai-meeting-notetakers/index.md).",
+      "bloom_level": "Create",
+      "difficulty": "hard",
+      "concepts": [
+        "Note",
+        "Capture",
+        "Link",
+        "Graph",
+        "Type",
+        "Action Item Extraction",
+        "Follow-Up Draft",
+        "Summary Verification",
+        "API"
+      ],
+      "keywords": [
+        "action item extraction",
+        "api",
+        "capture",
+        "combined",
+        "could",
+        "follow-up draft",
+        "graph",
+        "ideas",
+        "link",
+        "meeting",
+        "note",
+        "summary verification",
+        "these",
+        "type",
+        "workflow"
+      ],
+      "source_links": [
+        "docs/chapters/14-ai-meeting-notetakers/index.md"
+      ],
+      "has_example": true,
+      "word_count": 117
+    }
+  ]
+}

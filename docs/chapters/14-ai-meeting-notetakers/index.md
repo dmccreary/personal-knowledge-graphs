@@ -202,3 +202,5 @@ Label choices: Supported, Invented item, Wrong attribution, Changed certainty. A
 !!! mascot-celebration "Minutes well spent"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now turn a transcript into linked decisions and actions, and catch a summary that made something up. No invented Fridays get past you.
+
+[See Annotated References](./references.md)

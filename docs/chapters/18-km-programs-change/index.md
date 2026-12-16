@@ -202,3 +202,5 @@ An **incentive** is a reason to do something. It can be money, recognition or, m
 !!! mascot-celebration "Ready to pitch"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now outline a pilot, question your own ROI and name what would stop people joining. Sponsors love someone who brings the awkward numbers first.
+
+[See Annotated References](./references.md)

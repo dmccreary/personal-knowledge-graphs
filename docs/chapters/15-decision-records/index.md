@@ -257,3 +257,5 @@ A personal or team history is small, so predictions from it are uncertain. It al
 !!! mascot-celebration "Institutional memory, installed"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now write a record someone will thank you for, trace what depends on what and call out a prediction that only beats guessing by luck. Very wise, and I should know.
+
+[See Annotated References](./references.md)

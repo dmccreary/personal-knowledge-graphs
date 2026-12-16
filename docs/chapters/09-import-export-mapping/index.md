@@ -307,3 +307,5 @@ The figures are illustrative. The pattern is general: scope, inventory, map, sam
 !!! mascot-celebration "Arrived with all the furniture"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now write a mapping, convert notes and prove with a round trip what survived. Nobody's links are sleeping on the pavement tonight.
+
+[See Annotated References](./references.md)

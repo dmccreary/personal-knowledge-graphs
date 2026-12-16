@@ -240,3 +240,5 @@ A typed object is the closest note-taking equivalent of the labeled vertex in Ch
 !!! mascot-celebration "Blocks and tackled"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now tell a link from a transclusion, read a JSON Canvas file and explain what a type adds that a tag does not. That is the structure layer handled.
+
+[See Annotated References](./references.md)

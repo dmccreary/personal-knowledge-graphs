@@ -432,3 +432,5 @@ The link: D12 supersedes D7. Facts added in order: recordedOn 2026-09-01; meetin
 !!! mascot-celebration "You speak graph"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now write backlink, two-hop, orphan and shortest-path queries, and explain reification problems without your feathers ruffling. That is a serious new tool.
+
+[See Annotated References](./references.md)

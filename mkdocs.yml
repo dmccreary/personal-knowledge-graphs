@@ -40,63 +40,83 @@ nav:
     - 1. Foundations of Personal Knowledge Management:
       - Content: chapters/01-foundations-of-pkm/index.md
       - Quiz: chapters/01-foundations-of-pkm/quiz.md
+      - Annotated References: chapters/01-foundations-of-pkm/references.md
     - 2. Note-Taking Methods and Linked Notes:
       - Content: chapters/02-note-taking-methods/index.md
       - Quiz: chapters/02-note-taking-methods/quiz.md
+      - Annotated References: chapters/02-note-taking-methods/references.md
     - 3. Graph Foundations for Linked Notes:
       - Content: chapters/03-graph-foundations/index.md
       - Quiz: chapters/03-graph-foundations/quiz.md
+      - Annotated References: chapters/03-graph-foundations/references.md
     - 4. Knowledge Graphs and Knowledge Representation:
       - Content: chapters/04-knowledge-graphs/index.md
       - Quiz: chapters/04-knowledge-graphs/quiz.md
+      - Annotated References: chapters/04-knowledge-graphs/references.md
     - 5. Property Graphs, Cypher and GQL, and the Legacy Semantic Web:
       - Content: chapters/05-property-graphs-queries/index.md
       - Quiz: chapters/05-property-graphs-queries/quiz.md
+      - Annotated References: chapters/05-property-graphs-queries/references.md
     - 6. Open Formats and Local-First Storage:
       - Content: chapters/06-open-formats-storage/index.md
       - Quiz: chapters/06-open-formats-storage/quiz.md
+      - Annotated References: chapters/06-open-formats-storage/references.md
     - 7. Links, Blocks, Properties and Canvases:
       - Content: chapters/07-links-blocks-properties/index.md
       - Quiz: chapters/07-links-blocks-properties/quiz.md
+      - Annotated References: chapters/07-links-blocks-properties/references.md
     - 8. Obsidian, Roam Research, Notion and Tool Releases:
       - Content: chapters/08-obsidian-roam-notion/index.md
       - Quiz: chapters/08-obsidian-roam-notion/quiz.md
+      - Annotated References: chapters/08-obsidian-roam-notion/references.md
     - 9. Importing, Exporting and Mapping Notes:
       - Content: chapters/09-import-export-mapping/index.md
       - Quiz: chapters/09-import-export-mapping/quiz.md
+      - Annotated References: chapters/09-import-export-mapping/references.md
     - 10. APIs, NLP Services and Autocomplete:
       - Content: chapters/10-apis-nlp-autocomplete/index.md
       - Quiz: chapters/10-apis-nlp-autocomplete/quiz.md
+      - Annotated References: chapters/10-apis-nlp-autocomplete/references.md
     - 11. Security, Privacy and Ownership of Personal Knowledge:
       - Content: chapters/11-security-privacy-ownership/index.md
       - Quiz: chapters/11-security-privacy-ownership/quiz.md
+      - Annotated References: chapters/11-security-privacy-ownership/references.md
     - 12. Language Models, AI Assistants, Agents and MCP:
       - Content: chapters/12-llms-agents-mcp/index.md
       - Quiz: chapters/12-llms-agents-mcp/quiz.md
+      - Annotated References: chapters/12-llms-agents-mcp/references.md
     - 13. Agent Access, the LLM Wiki and Agent Memory:
       - Content: chapters/13-agent-access-llm-wiki/index.md
       - Quiz: chapters/13-agent-access-llm-wiki/quiz.md
+      - Annotated References: chapters/13-agent-access-llm-wiki/references.md
     - 14. AI Meeting Notetakers:
       - Content: chapters/14-ai-meeting-notetakers/index.md
       - Quiz: chapters/14-ai-meeting-notetakers/quiz.md
+      - Annotated References: chapters/14-ai-meeting-notetakers/references.md
     - 15. Decision Records, Decision History and Decision Prediction:
       - Content: chapters/15-decision-records/index.md
       - Quiz: chapters/15-decision-records/quiz.md
+      - Annotated References: chapters/15-decision-records/references.md
     - 16. Evidence and Source Grading:
       - Content: chapters/16-evidence-source-grading/index.md
       - Quiz: chapters/16-evidence-source-grading/quiz.md
+      - Annotated References: chapters/16-evidence-source-grading/references.md
     - 17. Study Methods and Retrieval Routes:
       - Content: chapters/17-study-methods-retrieval/index.md
       - Quiz: chapters/17-study-methods-retrieval/quiz.md
+      - Annotated References: chapters/17-study-methods-retrieval/references.md
     - 18. Knowledge Management Programs and Change:
       - Content: chapters/18-km-programs-change/index.md
       - Quiz: chapters/18-km-programs-change/quiz.md
+      - Annotated References: chapters/18-km-programs-change/references.md
     - 19. Enterprise Integration of Personal Knowledge Graphs:
       - Content: chapters/19-enterprise-integration/index.md
       - Quiz: chapters/19-enterprise-integration/quiz.md
+      - Annotated References: chapters/19-enterprise-integration/references.md
     - 20. Practice Projects and Capstone Work:
       - Content: chapters/20-practice-capstone/index.md
       - Quiz: chapters/20-practice-capstone/quiz.md
+      - Annotated References: chapters/20-practice-capstone/references.md
   
   - Stories:
       - Overview: stories/index.md
@@ -166,6 +186,7 @@ nav:
 
   - Learning Graph and Administration:
       - Introduction: learning-graph/index.md
+      - Instructor's Guide: learning-graph/instructors-guide.md
       - Course Description Assessment: learning-graph/course-description-assessment.md
       - Concept Enumeration: learning-graph/concept-list.md
       - Graph Quality Analysis: learning-graph/quality-metrics.md
@@ -173,9 +194,12 @@ nav:
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
       - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - Quiz Generation Report: learning-graph/quiz-generation-report.md
+      - FAQ Quality Report: learning-graph/faq-quality-report.md
+      - FAQ Coverage Gaps: learning-graph/faq-coverage-gaps.md
       - Mascot Test Page: learning-graph/mascot-test.md
 
   - Glossary: glossary.md
+  - FAQ: faq.md
   - References: references.md
   - License: license.md
   - Contact: contact.md

@@ -209,3 +209,5 @@ Employment agreements and law decide the legal position, as Chapter 11 noted. A 
 !!! mascot-celebration "The big web holds"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now trace what is lost or leaked when a private note goes public, and design around it. That was the hard one, and you got to the node of the matter.
+
+[See Annotated References](./references.md)

@@ -339,3 +339,5 @@ This book does not teach formal ontology engineering. Recognize the term, and re
 !!! mascot-celebration "Both owls accounted for"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now separate the two meanings of PKG, tell a registry from a repository and say exactly what a typed link buys you. Hoot-hoot, that's a keeper!
+
+[See Annotated References](./references.md)

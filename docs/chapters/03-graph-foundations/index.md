@@ -422,3 +422,5 @@ Because `owner` is required, its absence is a defect that can be listed. Because
 !!! mascot-celebration "You read graphs now"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now spot hubs, orphans and separate components, and turn a sentence into entities, relationships and attributes. Those are the node of the matter for everything that follows.
+
+[See Annotated References](./references.md)

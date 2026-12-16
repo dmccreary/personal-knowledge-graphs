@@ -232,3 +232,5 @@ Put the chapter together as a short policy for one vault:
 !!! mascot-celebration "Trust, with an undo button"
     ![Zettel celebrating with raised wings and sparkles](../../img/mascot/celebration.png){ class="mascot-admonition-img" }
     You can now grant an agent just enough access, explain the LLM wiki and say why a memory needs dates. Hoot-hoot, that's a keeper!
+
+[See Annotated References](./references.md)
