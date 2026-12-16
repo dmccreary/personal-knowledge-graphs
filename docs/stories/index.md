@@ -1,11 +1,18 @@
 ---
 title: PKG Stories
+image: stories/cover.png
+og:image: stories/cover.png
+twitter:image: stories/cover.png
+social:
+  cards: false
 hide:
   - toc
 description: Graphic-novel stories about the people and problems behind personal knowledge graphs, from commonplace books to HyperCard and decision records.
 ---
 
 # Stories
+
+![Personal Knowledge Graphs Stories featuring John Locke, Paul Otlet, S. R. Ranganathan, Douglas Engelbart, Wendy Hall, and a modern software team](./cover.png)
 
 These stories follow one question: how can a person connect what they know so
 that it can be found and used again? Eleven are about real people, with some
