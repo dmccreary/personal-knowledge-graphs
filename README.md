@@ -1,5 +1,7 @@
 # Personal Knowledge Graphs
 
+Build a personal knowledge graph that **personal agents** can use to prepare meeting briefs, track commitments and keep your notes current. This free, interactive textbook shows how to connect agents to your graph while you control what they can read, change and share.
+
 [![Zensical](https://img.shields.io/badge/Built%20with-Zensical-526CFE)](https://zensical.org/)
 [![Material theme](https://img.shields.io/badge/Theme-Material%20(classic)-526CFE?logo=materialformkdocs&logoColor=white)](https://squidfunk.github.io/mkdocs-material/)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/personal-knowledge-graphs/)
@@ -14,18 +16,28 @@
 
 Read the textbook at **[dmccreary.github.io/personal-knowledge-graphs](https://dmccreary.github.io/personal-knowledge-graphs/)**
 
-## Overview
+## How a PKG Connects Personal Agents
 
-A personal knowledge graph (PKG) stores what one person knows as connected notes: each idea is a vertex, and each link between ideas is an edge. This free, interactive textbook covers how PKGs work and how to connect the personal graphs of many employees to an enterprise knowledge graph while respecting access control, ownership and privacy.
+A personal knowledge graph (PKG) links people, projects, tasks and decisions to the notes that document them. A personal agent works on your behalf across tasks and over time. Several agents can coordinate through the same graph, each with access to just the records it needs.
 
-It is written for individual notetakers, solution architects, knowledge managers and developers, at a professional development, upper-level undergraduate or graduate level. You should be comfortable reading and writing Markdown and have a general idea of what a database is. No graph database, RDF or machine learning experience is assumed.
+For example, an email agent can propose a task based on a promise you made. Once you confirm it, a calendar agent can find that task through the attendee list for your next meeting. A link to the original message lets you check the promise before you act.
 
-The book covers:
+### Try the Personal Agent Project
+
+1. [Define the roles in Chapter 12](https://dmccreary.github.io/personal-knowledge-graphs/chapters/12-llms-agents-mcp/#personal-agents-and-the-pkg). Choose the notes each agent needs and trace how it finds them. The chapter introduces the Model Context Protocol (MCP) for connecting agents to tools.
+2. [Design a single writer in Chapter 13](https://dmccreary.github.io/personal-knowledge-graphs/chapters/13-agent-access-llm-wiki/#many-readers-one-writer). Route proposed edits through one writer that checks the current record, logs changes and flags conflicts for review.
+3. [Test your design in Chapter 20](https://dmccreary.github.io/personal-knowledge-graphs/chapters/20-practice-capstone/#test-a-personal-agent-team). Give two agents a copy of the same contact note. Check that independent updates survive and conflicting changes come back to you. You can play both roles on paper.
+
+## Audience and Scope
+
+The book is written for individual notetakers, solution architects, knowledge managers and developers at the upper-level undergraduate, graduate and professional development levels. Familiarity with Markdown and basic database concepts helps. No experience with graph databases, RDF or machine learning is assumed.
+
+The 20 chapters also cover the foundations of personal graphs and how to share selected knowledge with an organization.
 
 - Note-taking methods, graph foundations and knowledge representation
 - Property graphs, with queries in Cypher and GQL
 - Tools such as Obsidian, Roam Research and Notion, plus newer AI-integrated tools, as of December 2026
-- LLM assistants, agents, MCP, the LLM Wiki pattern and agent memory
+- Language models, source-grounded answers, the LLM wiki pattern and agent memory
 - AI meeting notetakers, decision records and decision history
 - Evidence about practice and how to grade sources
 - Security, privacy, ownership and enterprise integration
@@ -38,8 +50,8 @@ Counts as of December 16, 2026, from [book-metrics.json](docs/learning-graph/boo
 |--------|------:|
 | Concepts in learning graph | 370 |
 | Chapters | 20 |
-| Words | 198,059 |
-| Equivalent printed pages | 812 |
+| Words | 203,321 |
+| Equivalent printed pages | 833 |
 | MicroSims | 27 |
 | Graphic-novel stories | 12 |
 | Glossary terms | 369 |
@@ -47,13 +59,14 @@ Counts as of December 16, 2026, from [book-metrics.json](docs/learning-graph/boo
 | Quiz questions | 200 |
 | Annotated references | 200 |
 | Diagrams | 26 |
-| Links | 1,478 |
+| Links | 1,510 |
 | Appendices | 1 |
 
 All 27 MicroSims are implemented and awaiting author review.
 
 ## Explore the Book
 
+- [Meet Your Agent Team](https://dmccreary.github.io/personal-knowledge-graphs/posters/your-agent-team/) is an interactive poster about seven agents and the decisions they leave to you.
 - [Chapters](https://dmccreary.github.io/personal-knowledge-graphs/chapters/): each with a quiz and annotated references
 - [MicroSims](https://dmccreary.github.io/personal-knowledge-graphs/sims/): browser-based simulations of linked notes, graph queries and integration
 - [Learning Graph Viewer](https://dmccreary.github.io/personal-knowledge-graphs/sims/graph-viewer/): how the concepts depend on each other

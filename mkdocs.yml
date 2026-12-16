@@ -199,6 +199,7 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - LinkedIn Announcement: learning-graph/linkedin-announcement.md
       - Book Metrics: learning-graph/book-metrics.md
       - Chapter Metrics: learning-graph/chapter-metrics.md
       - Glossary Quality Report: learning-graph/glossary-quality-report.md

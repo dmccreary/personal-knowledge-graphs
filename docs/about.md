@@ -1,34 +1,42 @@
 ---
 title: "About This Book"
-description: "About Personal Knowledge Graphs: how the book began, who it is for, how to use it, and the people behind it."
+description: "Learn how personal agents use a personal knowledge graph to prepare for meetings, track commitments and keep notes current under your control."
 ---
 
 # About This Book
 
 !!! mascot-welcome "Welcome!"
     ![Zettel waving welcome](./img/mascot/welcome.png){ class="mascot-admonition-img" }
-    Hoot-hoot, I'm Zettel, and I will be your guide through a book about notes that link to other notes. We start with paper index cards and end with AI agents reading your notes and company graphs asking politely to borrow them. Along the way you will learn why the links matter more than the notes. Whooo's linked to whom? Let's find out.
+    Whooo's linked to whom? I'm Zettel, and I keep my reminders on the index card behind my ear. By the end of this book, you'll be able to build a graph that helps a personal agent find the promise you made three meetings ago.
 
-Personal Knowledge Graphs (PKGs) are a relatively new technology that crosses many disparate disciplines. PKGs have evolved from paper note-cards with written links to related note-cards to advanced intelligent autocomplete systems that connect your notes to the knowledge of your whole organization. Because PKGs sit between note-taking, knowledge management, graph databases and natural language processing, no single background prepares a reader for all of them. This book introduces each idea as it is needed.
+“What do I owe Maria before tomorrow’s meeting?” You remember making a promise, but did you put it in the minutes, an email or a project note?
+
+A **personal knowledge graph (PKG)** connects your notes about people, projects, decisions and commitments. A **personal agent** is an AI system that works on your behalf over time. This book explores how the two work together and what you need to decide before an agent can read or change your notes.
+
+## How Personal Agents Use Your Graph
+
+Suppose you agreed to send Maria a revised budget. An email agent finds the promise in a message and proposes a task linked to Maria, the project and the original email. You check the wording and confirm the commitment. A calendar agent preparing tomorrow’s brief can now follow the link from the meeting to Maria and find the open task. You can follow the same path back to the exact words you used.
+
+Once you send the budget, you can mark that task complete. The next brief can leave it out. **One shared task record** lets both agents use the latest status, even if the original message stays in your inbox.
+
+That shared record raises a design question. What happens if two agents try to change it at once? In the **many readers, one writer** approach taught here, each agent sees only the information its role requires. One writer checks proposed changes against the latest record and logs what changed. You decide when to approve a change, resolve a conflict or share information with someone else.
 
 ## How This Book Began
-
-This book started with a conversation, not a plan.
 
 In 2022, Arun Batchu, then at Gartner, encouraged Dan McCreary to investigate the growing field of personal knowledge graphs. The two shared an interest in knowledge representation and in note-taking, and tools such as Roam Research and Obsidian were turning everyday notes into graphs. Arun's encouragement led Dan to ask what happens when those personal graphs meet the knowledge graph of the organization the note-taker works for.
 
 That question became a [four-part blog series](./references.md#blog-series) published on Medium in 2022. The feedback was strong. The first post, *Personal Knowledge Graphs*, published in *Towards Data Science*, drew over 1,000 claps along with comments and questions from readers working on the same problems. That response is what inspired this book.
 
-The series was revised and published as Chapter 14 of *Personal Knowledge Graphs (PKGs): Methodology, Tools and Applications* from The Institution of Engineering and Technology. That chapter is reproduced in this book as [Appendix: Chapter 14](./appendices/chapter-14/index.md). This intelligent textbook is the next step: it takes the ideas from the blogs and the chapter, brings them up to date with the tools and AI agents that have appeared since 2022, and adds a learning graph, interactive simulations and a mascot to make the material easier to learn.
+The series was revised and published as Chapter 14 of *Personal Knowledge Graphs (PKGs): Methodology, Tools and Applications* from The Institution of Engineering and Technology. That chapter is reproduced in this book as [Appendix: Chapter 14](./appendices/chapter-14/index.md). The original question about sharing knowledge with an organization now has a personal counterpart. When several agents work for you, how much of your graph should each one see, and who gets to change it?
 
 ## Audience
 
-This book is written for four kinds of reader:
+The book takes four perspectives on working with a personal graph.
 
-1. **Individual notetakers** - students, researchers and writers who want to understand what their PKG tool is doing and how to get more from it.
-2. **Solution architects** - people asked to understand the trade-offs between many isolated PKG silos and a more integrated company knowledge graph.
-3. **Knowledge managers** - including the Chief Knowledge Officer, who has to leverage the PKGs of employees without restricting the creativity that makes personal note-taking work.
-4. **Developers** - people who build the import, export, autocomplete and access-control services around PKG tools.
+1. **Students, researchers and writers** link notes so they can check an agent’s answer against the original source.
+2. **Solution architects** design how agents reach personal and enterprise graphs while keeping access boundaries clear.
+3. **Knowledge managers** decide which personal insights a team can reuse and when the author needs to approve sharing.
+4. **Developers** build tools that let agents search a vault, propose edits and record changes.
 
 No graph database experience is assumed. Readers should be comfortable with basic Markdown and with the idea of linking one document to another.
 
@@ -36,7 +44,7 @@ No graph database experience is assumed. Readers should be comfortable with basi
 
 This is an intelligent textbook. It is built on a **learning graph of 370 concepts** sorted into 14 categories, and the chapters introduce each concept only after the concepts it depends on. The book includes:
 
-- **20 chapters**, from the history of note-taking through graph foundations, PKG tools, open formats, security, LLM agents, AI meeting notetakers, evidence grading and enterprise integration
+- **20 chapters**, from the history of note-taking through graph foundations, PKG tools, open formats, security, personal agent integration, AI meeting notetakers, evidence grading and enterprise integration
 - **Interactive MicroSims** - browser-based simulations you can manipulate to see how linked notes, graph queries and integration pipelines behave
 - **A [Glossary](./glossary.md)** of the book's key terms
 - **A [Learning Graph](./learning-graph/index.md)** that shows how the concepts depend on each other
@@ -49,6 +57,8 @@ The whole book is open source and free, with no paywalls or access codes.
 
 - Start with [What is a PKG?](./intro/what-is-a-pkg.md) if the term is new to you.
 - Read the [chapters](./chapters/index.md) in order for a complete course. Each chapter lists the earlier chapters it builds on.
+- To focus on personal agents, start with [the roles in Chapter 12](./chapters/12-llms-agents-mcp/index.md#personal-agents-and-the-pkg). Explore [Meet Your Agent Team](./posters/your-agent-team/index.md) and choose two agents that need the same record.
+- Use [Chapter 13](./chapters/13-agent-access-llm-wiki/index.md#many-readers-one-writer) to decide how those agents should propose changes. Then [test your design in Chapter 20](./chapters/20-practice-capstone/index.md#test-a-personal-agent-team) with two conflicting edits.
 - Read [Integrating PKGs into the Enterprise](./integration/index.md) if your interest is architecture. The pages in that section can be read in any order, depending on which data format you need to integrate.
 - Use the search bar (top right) to jump to a specific term, and the [Glossary](./glossary.md) when a term is unfamiliar.
 - The full plan for the book is in the [Book Outline](./intro/outline.md).
