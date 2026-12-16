@@ -13,7 +13,7 @@ The current list is kept on
 
 ### Blog Series
 
-1. [Personal Knowledge Graphs](https://towardsdatascience.com/personal-knowledge-graphs-9a23a0b099af) - Dan McCreary - *Towards Data Science*, April 6, 2022 - Introduces PKGs as a new class of note-taking software that stores notes as flexible, non-linear knowledge graphs. This is the most popular post in the series, with over 1,000 claps.
+1. [Personal Knowledge Graphs](https://medium.com/data-science/personal-knowledge-graphs-9a23a0b099af) - Dan McCreary - *Towards Data Science*, April 6, 2022 - Introduces PKGs as a new class of note-taking software that stores notes as flexible, non-linear knowledge graphs. This is the most popular post in the series, with over 1,000 claps.
 
 2. [Integrating PKGs into the Enterprise](https://medium.com/p/31c913b96b94) - Dan McCreary - *Medium*, December 5, 2022 - Looks at how individual employees' PKGs could feed a company's enterprise knowledge graph and AI systems.
 

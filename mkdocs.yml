@@ -26,7 +26,7 @@ repo_url: 'https://github.com/dmccreary/personal-knowledge-graphs'
 edit_uri: 'blob/master/docs'
 
 # Copyright
-copyright: 'Copyright &copy; 2026 Dan McCreary. Licensed under <a href="license/">CC BY-NC-SA 4.0</a> for non-commercial use.'
+copyright: 'Copyright &copy; 2026 Dan McCreary. Licensed under <a href="https://dmccreary.github.io/personal-knowledge-graphs/license/">CC BY-NC-SA 4.0</a> for non-commercial use.'
 
 # Navigation
 # IMPORTANT: do NOT add `navigation.tabs` — these books use side navigation
@@ -194,6 +194,8 @@ nav:
       - Graph Quality Analysis: learning-graph/quality-metrics.md
       - Concept Taxonomy: learning-graph/concept-taxonomy.md
       - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
+      - Book Metrics: learning-graph/book-metrics.md
+      - Chapter Metrics: learning-graph/chapter-metrics.md
       - Glossary Quality Report: learning-graph/glossary-quality-report.md
       - Quiz Generation Report: learning-graph/quiz-generation-report.md
       - FAQ Quality Report: learning-graph/faq-quality-report.md

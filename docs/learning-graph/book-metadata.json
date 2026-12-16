@@ -1,0 +1,25 @@
+{
+  "metrics": {
+    "concepts": 361,
+    "chapters": 20,
+    "microsims": 27,
+    "stories": 12,
+    "labs": 0,
+    "glossaryTerms": 369,
+    "faqs": 83,
+    "quizQuestions": 200,
+    "chapterQuizzes": 20,
+    "chapterReferences": 20,
+    "references": 200,
+    "diagrams": 26,
+    "equations": 0,
+    "words": 198059,
+    "links": 1479,
+    "appendices": 1,
+    "mascotImages": 7,
+    "developmentStage": "Not specified",
+    "equivalentPages": 812
+  },
+  "metricsGeneratedBy": "Book Metrics Python Program v0.10",
+  "metricsGeneratedOn": "December 16, 2026 at 09:13 AM"
+}

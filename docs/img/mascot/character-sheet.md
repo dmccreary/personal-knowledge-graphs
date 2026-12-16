@@ -117,7 +117,7 @@ Use these sparingly (at most one per chapter) so they stay funny:
 | Encouraging | `encouraging.png` | Difficult content / struggle | Thumbs-up wing, huge grin, index card flying off |
 | Celebration | `celebration.png` | End of chapter / achievements | Wings up, dizzy with joy, dot-and-line confetti |
 
-See [`image-prompts.md`](image-prompts.md) for the full text of each pose
+See `image-prompts.md` for the full text of each pose
 prompt. The base description embedded in every pose prompt must match this
 character sheet exactly.
 
