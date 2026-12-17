@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{#
+  Custom 404 page starring Zettel the Owl (warning pose).
+  Material's own 404.html is replaced by this file because overrides/ is the
+  theme custom_dir. Image and link paths are absolute because a 404 can be
+  served from any depth of URL.
+#}
+{% block extrahead %}
+  {{ super() }}
+  <style>
+    .pkg-404 { text-align: center; padding: 2rem 1rem 3rem; max-width: 40rem; margin: 0 auto; }
+    .pkg-404 img.owl { width: 190px; height: auto; animation: pkg-404-wobble 2.4s ease-in-out infinite; transform-origin: 50% 90%; }
+    .pkg-404 .code { font-size: 4.5rem; font-weight: 800; line-height: 1; margin: .5rem 0 0; color: var(--md-primary-fg-color); letter-spacing: .05em; }
+    .pkg-404 h1 { margin: .25rem 0 1rem; font-size: 1.7rem; }
+    .pkg-404 .bubble { font-size: 1.1rem; margin: 0 auto 1.25rem; }
+    .pkg-404 .graph { max-width: 340px; width: 100%; margin: 0 auto 1rem; display: block; }
+    .pkg-404 .graph .node { fill: var(--md-primary-fg-color); }
+    .pkg-404 .graph .orphan { fill: none; stroke: var(--md-accent-fg-color); stroke-width: 3; stroke-dasharray: 5 4; }
+    .pkg-404 .graph .edge { stroke: var(--md-primary-fg-color); stroke-width: 2.5; opacity: .5; }
+    .pkg-404 .graph .broken { stroke: var(--md-accent-fg-color); stroke-width: 2.5; stroke-dasharray: 4 6; }
+    .pkg-404 .graph text { font-size: 13px; font-weight: 700; text-anchor: middle; fill: var(--md-default-fg-color); }
+    .pkg-404 .graph text.q { fill: var(--md-accent-fg-color); font-size: 22px; }
+    .pkg-404 .caption { font-size: .85rem; opacity: .75; margin-bottom: 1.5rem; }
+    .pkg-404 .actions a { display: inline-block; margin: .3rem; padding: .55rem 1.1rem; border-radius: .4rem; font-weight: 600; text-decoration: none; border: 2px solid var(--md-primary-fg-color); }
+    .pkg-404 .actions a.primary { background: var(--md-primary-fg-color); color: var(--md-primary-bg-color); }
+    .pkg-404 .actions a:hover { opacity: .85; }
+    .pkg-404 .sig { margin-top: 1.5rem; font-style: italic; opacity: .8; }
+    @keyframes pkg-404-wobble { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(3deg); } }
+    @media (prefers-reduced-motion: reduce) { .pkg-404 img.owl { animation: none; } }
+  </style>
+{% endblock %}
+
+{% block content %}
+<div class="pkg-404">
+  <img class="owl" src="/personal-knowledge-graphs/img/mascot/warning.png" alt="Zettel the owl looking nervous, with a sweat drop and an exclamation mark">
+  <p class="code">404</p>
+  <h1>Whooo took this page?</h1>
+
+  <p class="bubble">
+    Uh-oh! Zettel flipped through every card in the box and this page
+    isn't there. Either it never existed, or it's been filed under
+    "somewhere I'll never look."
+  </p>
+
+  <svg class="graph" viewBox="0 0 340 130" role="img"
+       aria-label="A small graph: two linked nodes labeled You and Home, and a dashed orphan node with a question mark that links to nothing">
+    <line class="edge" x1="50" y1="65" x2="150" y2="65"/>
+    <circle class="node" cx="50" cy="65" r="26"/>
+    <circle class="node" cx="150" cy="65" r="26"/>
+    <text x="50" y="70" style="fill:#fff">You</text>
+    <text x="150" y="70" style="fill:#fff">Home</text>
+    <line class="broken" x1="176" y1="65" x2="262" y2="65"/>
+    <circle class="orphan" cx="290" cy="65" r="26"/>
+    <text class="q" x="290" y="73">?</text>
+  </svg>
+  <p class="caption">Diagnosis: an <em>orphan note</em>. This page has no edges.<br>(Edgy, but not helpful.)</p>
+
+  <div class="actions">
+    <a class="primary" href="/personal-knowledge-graphs/">Take me home</a>
+    <a href="/personal-knowledge-graphs/chapters/">Browse the chapters</a>
+    <a href="/personal-knowledge-graphs/glossary/">Check the glossary</a>
+  </div>
+
+  <p class="sig">Whooo's linked to whom? Apparently not this URL. Hoot-hoot, try again!</p>
+</div>
+{% endblock %}
